@@ -2,72 +2,27 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 72,
+  "candidate_count": 24,
   "candidates": [
     {
-      "title": "Alabama vs Auburn",
-      "category_hint": "NCAA American Football 01:30",
-      "url": "http://www.fawanews.sc/Alabama vs Auburn.html"
+      "title": "Adelaide W vs Hobart W",
+      "category_hint": "Cricket WBBL 05:30",
+      "url": "http://www.fawanews.sc/Adelaide W vs Hobart W.html"
     },
     {
-      "title": "Arkansas State vs Troy",
-      "category_hint": "NCAA American Football 21:00",
-      "url": "http://www.fawanews.sc/Arkansas State vs Troy.html"
+      "title": "Arizona vs Arizona State",
+      "category_hint": "NCAA American Football 03:00",
+      "url": "http://www.fawanews.sc/Arizona vs Arizona State.html"
     },
     {
-      "title": "Atlas vs Toluca",
-      "category_hint": "Mexico Liga MX 02:00",
-      "url": "http://www.fawanews.sc/Atlas vs Toluca.html"
+      "title": "Australia vs England",
+      "category_hint": "Cricket 09:00",
+      "url": "http://www.fawanews.sc/Australia vs England.html"
     },
     {
-      "title": "Barcelona SC vs Aucas",
-      "category_hint": "Ecuador Liga Pro 22:30",
-      "url": "http://www.fawanews.sc/Barcelona SC vs Aucas.html"
-    },
-    {
-      "title": "Botafogo RJ vs Bahia",
-      "category_hint": "Brazil Serie A 01:00",
-      "url": "http://www.fawanews.sc/Botafogo RJ vs Bahia.html"
-    },
-    {
-      "title": "Bowling Green vs Massachusetts",
-      "category_hint": "NCAA American Football 21:30",
-      "url": "http://www.fawanews.sc/Bowling Green vs Massachusetts.html"
-    },
-    {
-      "title": "Brigham Young vs Cincinnati Bearcats",
-      "category_hint": "NCAA American Football 21:30",
-      "url": "http://www.fawanews.sc/Brigham Young vs Cincinnati Bearcats.html"
-    },
-    {
-      "title": "California vs Pittsburgh",
-      "category_hint": "NCAA American Football 01:30",
-      "url": "http://www.fawanews.sc/California vs Pittsburgh.html"
-    },
-    {
-      "title": "Carolina Hurricanes vs Ottawa Senators",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Carolina Hurricanes vs Ottawa Senators.html"
-    },
-    {
-      "title": "Charlotte Hornets vs Brooklyn Nets --- CH 2",
-      "category_hint": "NBA Basketball 00:00",
-      "url": "http://www.fawanews.sc/Charlotte Hornets vs Brooklyn Nets --- CH 2.html"
-    },
-    {
-      "title": "Charlotte Hornets vs Brooklyn Nets",
-      "category_hint": "NBA Basketball 00:00",
-      "url": "http://www.fawanews.sc/Charlotte Hornets vs Brooklyn Nets.html"
-    },
-    {
-      "title": "Chicago Bulls vs Indiana Pacers",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Chicago Bulls vs Indiana Pacers.html"
-    },
-    {
-      "title": "Clemson vs South Carolina",
-      "category_hint": "NCAA American Football 21:00",
-      "url": "http://www.fawanews.sc/Clemson vs South Carolina.html"
+      "title": "Club America vs Monterrey --- CH 2",
+      "category_hint": "Mexico Liga MX 04:10",
+      "url": "http://www.fawanews.sc/Club America vs Monterrey --- CH 2.html"
     },
     {
       "title": "Club America vs Monterrey",
@@ -75,114 +30,34 @@
       "url": "http://www.fawanews.sc/Club America vs Monterrey.html"
     },
     {
-      "title": "Colo Colo vs La Serena",
-      "category_hint": "Chile Liga de Primera 00:30",
-      "url": "http://www.fawanews.sc/Colo Colo vs La Serena.html"
-    },
-    {
       "title": "Colorado Avalanche vs San Jose Sharks",
       "category_hint": "NHL Hockey 03:00",
       "url": "http://www.fawanews.sc/Colorado Avalanche vs San Jose Sharks.html"
     },
     {
-      "title": "Colorado Buffaloes vs UCF",
-      "category_hint": "NCAA American Football 20:00",
-      "url": "http://www.fawanews.sc/Colorado Buffaloes vs UCF.html"
+      "title": "Fresno State vs Oregon State",
+      "category_hint": "NCAA American Football 04:00",
+      "url": "http://www.fawanews.sc/Fresno State vs Oregon State.html"
     },
     {
-      "title": "Colorado State Rams vs Boise State",
-      "category_hint": "NCAA American Football 00:00",
-      "url": "http://www.fawanews.sc/Colorado State Rams vs Boise State.html"
+      "title": "Houston vs Baylor",
+      "category_hint": "NCAA American Football 03:30",
+      "url": "http://www.fawanews.sc/Houston vs Baylor.html"
     },
     {
-      "title": "Coquimbo vs Limache",
-      "category_hint": "Chile Liga de Primera 22:00",
-      "url": "http://www.fawanews.sc/Coquimbo vs Limache.html"
+      "title": "Incheon vs Gangwon",
+      "category_hint": "South Korea K League 08:30",
+      "url": "http://www.fawanews.sc/Incheon vs Gangwon.html"
     },
     {
-      "title": "Dallas Stars vs Utah Mammoth",
-      "category_hint": "NHL Hockey 02:00",
-      "url": "http://www.fawanews.sc/Dallas Stars vs Utah Mammoth.html"
+      "title": "Japan W vs Brazil W",
+      "category_hint": "Friendly Match 05:55",
+      "url": "http://www.fawanews.sc/Japan W vs Brazil W.html"
     },
     {
-      "title": "Delaware Fightin vs Jacksonville State",
-      "category_hint": "NCAA American Football 21:30",
-      "url": "http://www.fawanews.sc/Delaware Fightin vs Jacksonville State.html"
-    },
-    {
-      "title": "Detroit Red Wings vs Nashville Predators",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Detroit Red Wings vs Nashville Predators.html"
-    },
-    {
-      "title": "FC Cincinnati vs Nashville SC --- CH 2",
-      "category_hint": "MLS League 00:30",
-      "url": "http://www.fawanews.sc/FC Cincinnati vs Nashville SC --- CH 2.html"
-    },
-    {
-      "title": "FC Cincinnati vs Nashville SC",
-      "category_hint": "MLS League 00:30",
-      "url": "http://www.fawanews.sc/FC Cincinnati vs Nashville SC.html"
-    },
-    {
-      "title": "Florida International vs Sam Houston State",
-      "category_hint": "NCAA American Football 20:00",
-      "url": "http://www.fawanews.sc/Florida International vs Sam Houston State.html"
-    },
-    {
-      "title": "Florida Panthers vs Tampa Bay Lightning",
-      "category_hint": "NHL Hockey 00:00",
-      "url": "http://www.fawanews.sc/Florida Panthers vs Tampa Bay Lightning.html"
-    },
-    {
-      "title": "Fortaleza vs Criciuma",
-      "category_hint": "Brazil Serie B 00:00",
-      "url": "http://www.fawanews.sc/Fortaleza vs Criciuma.html"
-    },
-    {
-      "title": "Georgia State Panthers vs Louisiana-Lafayette",
-      "category_hint": "NCAA American Football 20:00",
-      "url": "http://www.fawanews.sc/Georgia State Panthers vs Louisiana-Lafayette.html"
-    },
-    {
-      "title": "Georgia vs Georgia Tech",
-      "category_hint": "NCAA American Football 21:30",
-      "url": "http://www.fawanews.sc/Georgia vs Georgia Tech.html"
-    },
-    {
-      "title": "Guabira vs Universitario de Vinto",
-      "category_hint": "Bolivia Division Profesional 22:15",
-      "url": "http://www.fawanews.sc/Guabira vs Universitario de Vinto.html"
-    },
-    {
-      "title": "Houston Rockets vs Philadelphia 76ers",
-      "category_hint": "NBA Basketball 02:40",
-      "url": "http://www.fawanews.sc/Houston Rockets vs Philadelphia 76ers.html"
-    },
-    {
-      "title": "Indiana vs Purdue",
-      "category_hint": "NCAA American Football 01:00",
-      "url": "http://www.fawanews.sc/Indiana vs Purdue.html"
-    },
-    {
-      "title": "Instituto vs River Plate",
-      "category_hint": "Argentina Liga Profesional 02:00",
-      "url": "http://www.fawanews.sc/Instituto vs River Plate.html"
-    },
-    {
-      "title": "Iowa State vs Kansas State",
-      "category_hint": "NCAA American Football 20:00",
-      "url": "http://www.fawanews.sc/Iowa State vs Kansas State.html"
-    },
-    {
-      "title": "James Madison vs Coastal Carolina",
-      "category_hint": "NCAA American Football 20:00",
-      "url": "http://www.fawanews.sc/James Madison vs Coastal Carolina.html"
-    },
-    {
-      "title": "Los Angeles FC vs St Louis City",
-      "category_hint": "MLS League 02:30",
-      "url": "http://www.fawanews.sc/Los Angeles FC vs St Louis City.html"
+      "title": "Kawasaki Frontale vs Gamba Osaka",
+      "category_hint": "Japan J League 07:00",
+      "url": "http://www.fawanews.sc/Kawasaki Frontale vs Gamba Osaka.html"
     },
     {
       "title": "Los Angeles Kings vs Anaheim Ducks",
@@ -190,44 +65,24 @@
       "url": "http://www.fawanews.sc/Los Angeles Kings vs Anaheim Ducks.html"
     },
     {
-      "title": "Maryland vs Penn State",
-      "category_hint": "NCAA American Football 21:30",
-      "url": "http://www.fawanews.sc/Maryland vs Penn State.html"
+      "title": "Machida vs Tokyo Verdy",
+      "category_hint": "Japan J League 08:00",
+      "url": "http://www.fawanews.sc/Machida vs Tokyo Verdy.html"
     },
     {
-      "title": "Middle Tennessee St vs New Mexico State",
-      "category_hint": "NCAA American Football 20:00",
-      "url": "http://www.fawanews.sc/Middle Tennessee St vs New Mexico State.html"
+      "title": "Mito vs V-Varen Nagasaki",
+      "category_hint": "Japan J League 06:00",
+      "url": "http://www.fawanews.sc/Mito vs V-Varen Nagasaki.html"
     },
     {
-      "title": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Milwaukee Bucks vs Oklahoma City Thunder.html"
+      "title": "Nagoya Grampus vs Avispa Fukuoka",
+      "category_hint": "Japan J League 07:00",
+      "url": "http://www.fawanews.sc/Nagoya Grampus vs Avispa Fukuoka.html"
     },
     {
-      "title": "Missouri State vs Liberty Flames",
-      "category_hint": "NCAA American Football 20:00",
-      "url": "http://www.fawanews.sc/Missouri State vs Liberty Flames.html"
-    },
-    {
-      "title": "Missouri vs Oklahoma",
-      "category_hint": "NCAA American Football 22:15",
-      "url": "http://www.fawanews.sc/Missouri vs Oklahoma.html"
-    },
-    {
-      "title": "Nacional Potosi vs Oriente Petrolero",
-      "category_hint": "Bolivia Division Profesional 00:30",
-      "url": "http://www.fawanews.sc/Nacional Potosi vs Oriente Petrolero.html"
-    },
-    {
-      "title": "New Jersey Devils vs Winnipeg Jets",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/New Jersey Devils vs Winnipeg Jets.html"
-    },
-    {
-      "title": "New York Rangers vs Calgary Flames",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/New York Rangers vs Calgary Flames.html"
+      "title": "New Zealand W vs Philippines W",
+      "category_hint": "Friendly Match 04:00",
+      "url": "http://www.fawanews.sc/New Zealand W vs Philippines W.html"
     },
     {
       "title": "New Zealand vs India",
@@ -235,39 +90,9 @@
       "url": "http://www.fawanews.sc/New Zealand vs India.html"
     },
     {
-      "title": "North Texas vs UAB",
-      "category_hint": "NCAA American Football 22:00",
-      "url": "http://www.fawanews.sc/North Texas vs UAB.html"
-    },
-    {
-      "title": "Oklahoma State vs Kansas",
-      "category_hint": "NCAA American Football 00:15",
-      "url": "http://www.fawanews.sc/Oklahoma State vs Kansas.html"
-    },
-    {
-      "title": "Oregon vs Washington Huskies",
-      "category_hint": "NCAA American Football 01:30",
-      "url": "http://www.fawanews.sc/Oregon vs Washington Huskies.html"
-    },
-    {
-      "title": "Philadelphia Flyers vs New York Islanders",
-      "category_hint": "NHL Hockey 01:30",
-      "url": "http://www.fawanews.sc/Philadelphia Flyers vs New York Islanders.html"
-    },
-    {
-      "title": "Philadelphia Union vs New England Revolution --- CH 2",
-      "category_hint": "MLS League 22:30",
-      "url": "http://www.fawanews.sc/Philadelphia Union vs New England Revolution --- CH 2.html"
-    },
-    {
-      "title": "Philadelphia Union vs New England Revolution",
-      "category_hint": "MLS League 22:30",
-      "url": "http://www.fawanews.sc/Philadelphia Union vs New England Revolution.html"
-    },
-    {
-      "title": "Pittsburgh Penguins vs Toronto Maple Leafs",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Pittsburgh Penguins vs Toronto Maple Leafs.html"
+      "title": "Portland Timbers vs FC Dallas --- CH 2",
+      "category_hint": "MLS League 04:45",
+      "url": "http://www.fawanews.sc/Portland Timbers vs FC Dallas --- CH 2.html"
     },
     {
       "title": "Portland Timbers vs FC Dallas",
@@ -275,94 +100,29 @@
       "url": "http://www.fawanews.sc/Portland Timbers vs FC Dallas.html"
     },
     {
-      "title": "Rice vs Army",
-      "category_hint": "NCAA American Football 20:00",
-      "url": "http://www.fawanews.sc/Rice vs Army.html"
-    },
-    {
-      "title": "Rutgers vs Michigan State",
-      "category_hint": "NCAA American Football 22:15",
-      "url": "http://www.fawanews.sc/Rutgers vs Michigan State.html"
-    },
-    {
-      "title": "Santa Fe vs Atl Nacional",
-      "category_hint": "Colombia Primera A 01:30",
-      "url": "http://www.fawanews.sc/Santa Fe vs Atl Nacional.html"
-    },
-    {
       "title": "Seattle Kraken vs Edmonton Oilers",
       "category_hint": "NHL Hockey 04:00",
       "url": "http://www.fawanews.sc/Seattle Kraken vs Edmonton Oilers.html"
     },
     {
-      "title": "South Florida vs Tulane",
-      "category_hint": "NCAA American Football 21:30",
-      "url": "http://www.fawanews.sc/South Florida vs Tulane.html"
+      "title": "UNLV Rebels vs Nevada",
+      "category_hint": "NCAA American Football 03:00",
+      "url": "http://www.fawanews.sc/UNLV Rebels vs Nevada.html"
     },
     {
-      "title": "Sportivo Trinidense vs Recoleta",
-      "category_hint": "Paraguay Copa 00:00",
-      "url": "http://www.fawanews.sc/Sportivo Trinidense vs Recoleta.html"
+      "title": "Ulsan HD vs Jeonbuk",
+      "category_hint": "South Korea K League 06:00",
+      "url": "http://www.fawanews.sc/Ulsan HD vs Jeonbuk.html"
     },
     {
-      "title": "St Louis Blues vs Washington Capitals",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/St Louis Blues vs Washington Capitals.html"
+      "title": "Utah State vs Texas State Bobcats",
+      "category_hint": "NCAA American Football 03:30",
+      "url": "http://www.fawanews.sc/Utah State vs Texas State Bobcats.html"
     },
     {
-      "title": "Stanford vs Southern Methodist",
-      "category_hint": "NCAA American Football 21:30",
-      "url": "http://www.fawanews.sc/Stanford vs Southern Methodist.html"
-    },
-    {
-      "title": "UCLA vs USC",
-      "category_hint": "NCAA American Football 21:30",
-      "url": "http://www.fawanews.sc/UCLA vs USC.html"
-    },
-    {
-      "title": "Vanderbilt vs Tennessee",
-      "category_hint": "NCAA American Football 01:00",
-      "url": "http://www.fawanews.sc/Vanderbilt vs Tennessee.html"
-    },
-    {
-      "title": "Vegas Golden Knights vs Montreal Canadiens",
-      "category_hint": "NHL Hockey 22:00",
-      "url": "http://www.fawanews.sc/Vegas Golden Knights vs Montreal Canadiens.html"
-    },
-    {
-      "title": "Velez Sarsfield vs Independiente",
-      "category_hint": "Argentina Liga Profesional 00:00",
-      "url": "http://www.fawanews.sc/Velez Sarsfield vs Independiente.html"
-    },
-    {
-      "title": "Virginia Tech vs Virginia",
-      "category_hint": "NCAA American Football 21:00",
-      "url": "http://www.fawanews.sc/Virginia Tech vs Virginia.html"
-    },
-    {
-      "title": "Vitoria Guimaraes vs Estrela",
-      "category_hint": "Portugal Primeira Liga 21:30",
-      "url": "http://www.fawanews.sc/Vitoria Guimaraes vs Estrela.html"
-    },
-    {
-      "title": "Wake Forest vs Duke",
-      "category_hint": "NCAA American Football 21:30",
-      "url": "http://www.fawanews.sc/Wake Forest vs Duke.html"
-    },
-    {
-      "title": "Washington State vs San Diego State",
-      "category_hint": "NCAA American Football 00:30",
-      "url": "http://www.fawanews.sc/Washington State vs San Diego State.html"
-    },
-    {
-      "title": "Washington Wizards vs Orlando Magic --- CH 2",
-      "category_hint": "NBA Basketball 23:00",
-      "url": "http://www.fawanews.sc/Washington Wizards vs Orlando Magic --- CH 2.html"
-    },
-    {
-      "title": "Washington Wizards vs Orlando Magic",
-      "category_hint": "NBA Basketball 23:00",
-      "url": "http://www.fawanews.sc/Washington Wizards vs Orlando Magic.html"
+      "title": "Yokohama F Marinos vs FC Tokyo",
+      "category_hint": "Japan J League 06:00",
+      "url": "http://www.fawanews.sc/Yokohama F Marinos vs FC Tokyo.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
