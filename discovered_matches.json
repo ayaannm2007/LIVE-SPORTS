@@ -2,72 +2,77 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 13,
+  "candidate_count": 14,
   "candidates": [
     {
-      "title": "Boca Juniors vs Gimnasia LP --- CH 2",
-      "category_hint": "Argentina Liga Profesional 00:30",
-      "url": "http://www.fawanews.sc/Boca Juniors vs Gimnasia LP --- CH 2.html"
+      "title": "Belgium U17 vs Saudi Arabia U17",
+      "category_hint": "World Cup U17 14:30",
+      "url": "http://www.fawanews.sc/Belgium U17 vs Saudi Arabia U17.html"
     },
     {
-      "title": "Boca Juniors vs Gimnasia LP",
-      "category_hint": "Argentina Liga Profesional 00:30",
-      "url": "http://www.fawanews.sc/Boca Juniors vs Gimnasia LP.html"
+      "title": "Chile U17 vs Morocco U17",
+      "category_hint": "World Cup U17 16:30",
+      "url": "http://www.fawanews.sc/Chile U17 vs Morocco U17.html"
     },
     {
-      "title": "Cruz Azul vs Club Leon",
-      "category_hint": "Mexico Liga MX 04:00",
-      "url": "http://www.fawanews.sc/Cruz Azul vs Club Leon.html"
+      "title": "Chindia Targoviste vs Ramnicu Valcea",
+      "category_hint": "Romania Liga 2 16:00",
+      "url": "http://www.fawanews.sc/Chindia Targoviste vs Ramnicu Valcea.html"
     },
     {
-      "title": "Golden State Warriors vs Los Angeles Clippers --- CH 2",
-      "category_hint": "NBA Basketball 02:30",
-      "url": "http://www.fawanews.sc/Golden State Warriors vs Los Angeles Clippers --- CH 2.html"
+      "title": "Fakel Voronezh vs Spartak Moscow",
+      "category_hint": "Russia Premier League 17:30",
+      "url": "http://www.fawanews.sc/Fakel Voronezh vs Spartak Moscow.html"
     },
     {
-      "title": "Golden State Warriors vs Los Angeles Clippers",
-      "category_hint": "NBA Basketball 02:30",
-      "url": "http://www.fawanews.sc/Golden State Warriors vs Los Angeles Clippers.html"
+      "title": "Finland vs Estonia",
+      "category_hint": "Basketball World Cup 17:30",
+      "url": "http://www.fawanews.sc/Finland vs Estonia.html"
     },
     {
-      "title": "Guadalajara Chivas vs Pachuca --- CH 2",
-      "category_hint": "Mexico Liga MX 02:07",
-      "url": "http://www.fawanews.sc/Guadalajara Chivas vs Pachuca --- CH 2.html"
+      "title": "Goztepe vs Trabzonspor",
+      "category_hint": "Turkey Super Lig 17:00",
+      "url": "http://www.fawanews.sc/Goztepe vs Trabzonspor.html"
     },
     {
-      "title": "Guadalajara Chivas vs Pachuca",
-      "category_hint": "Mexico Liga MX 02:07",
-      "url": "http://www.fawanews.sc/Guadalajara Chivas vs Pachuca.html"
+      "title": "Ireland U17 vs Ivory Coast U17",
+      "category_hint": "World Cup U17 15:30",
+      "url": "http://www.fawanews.sc/Ireland U17 vs Ivory Coast U17.html"
     },
     {
-      "title": "NFL Cleveland Browns vs Las Vegas Raiders",
-      "category_hint": "NFL American Football 02:20",
-      "url": "http://www.fawanews.sc/NFL_Cleveland Browns vs Las Vegas Raiders.html"
+      "title": "Legnica vs Polonia Bytom",
+      "category_hint": "Poland Division 1 17:15",
+      "url": "http://www.fawanews.sc/Legnica vs Polonia Bytom.html"
     },
     {
-      "title": "NFL Cleveland Browns vs Las Vegas Raiders 2",
-      "category_hint": "NFL American Football 02:20",
-      "url": "http://www.fawanews.sc/NFL_Cleveland Browns vs Las Vegas Raiders_2.html"
+      "title": "Mexico U17 vs Argentina U17",
+      "category_hint": "World Cup U17 16:00",
+      "url": "http://www.fawanews.sc/Mexico U17 vs Argentina U17.html"
     },
     {
-      "title": "New Zealand vs India",
-      "category_hint": "Cricket 23:30",
-      "url": "http://www.fawanews.sc/New Zealand vs India.html"
+      "title": "North East Utd vs Punjab",
+      "category_hint": "India ISL League 15:00",
+      "url": "http://www.fawanews.sc/North East Utd vs Punjab.html"
     },
     {
-      "title": "Puerto Rico vs Uruguay",
-      "category_hint": "Basketball World Cup 01:10",
-      "url": "http://www.fawanews.sc/Puerto Rico vs Uruguay.html"
+      "title": "Sardarapat vs Ararat-Armenia",
+      "category_hint": "Armenia Premier League 16:00",
+      "url": "http://www.fawanews.sc/Sardarapat vs Ararat-Armenia.html"
     },
     {
-      "title": "Sacramento Kings vs Minnesota Timberwolves --- CH 2",
-      "category_hint": "NBA Basketball 03:00",
-      "url": "http://www.fawanews.sc/Sacramento Kings vs Minnesota Timberwolves --- CH 2.html"
+      "title": "Septemvri Sofia vs Levski Sofia",
+      "category_hint": "Bulgaria efbet League 15:00",
+      "url": "http://www.fawanews.sc/Septemvri Sofia vs Levski Sofia.html"
     },
     {
-      "title": "Sacramento Kings vs Minnesota Timberwolves",
-      "category_hint": "NBA Basketball 03:00",
-      "url": "http://www.fawanews.sc/Sacramento Kings vs Minnesota Timberwolves.html"
+      "title": "Shakhtar Donetsk vs Bukovyna",
+      "category_hint": "Ukraine Premier League 17:00",
+      "url": "http://www.fawanews.sc/Shakhtar Donetsk vs Bukovyna.html"
+    },
+    {
+      "title": "Spain U17 vs Uzbekistan U17",
+      "category_hint": "World Cup U17 16:30",
+      "url": "http://www.fawanews.sc/Spain U17 vs Uzbekistan U17.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
