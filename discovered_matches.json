@@ -2,112 +2,142 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 21,
+  "candidate_count": 27,
   "candidates": [
     {
-      "title": "Calgary Flames vs Buffalo Sabres",
-      "category_hint": "NHL Hockey 02:00",
-      "url": "http://www.fawanews.sc/Calgary Flames vs Buffalo Sabres.html"
+      "title": "Ajman vs United FC",
+      "category_hint": "UAE League 13:45",
+      "url": "http://www.fawanews.sc/Ajman vs United FC.html"
     },
     {
-      "title": "Carolina Hurricanes vs Columbus Blue Jackets",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Carolina Hurricanes vs Columbus Blue Jackets.html"
+      "title": "Al Ahli SC vs Al Faisaly",
+      "category_hint": "Saudi Premier League 16:15",
+      "url": "http://www.fawanews.sc/Al Ahli SC vs Al Faisaly.html"
     },
     {
-      "title": "Chicago Bulls vs Cleveland Cavaliers --- CH 2",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Chicago Bulls vs Cleveland Cavaliers --- CH 2.html"
+      "title": "Al Khaleej vs Al Ittihad",
+      "category_hint": "Saudi Premier League 13:55",
+      "url": "http://www.fawanews.sc/Al Khaleej vs Al Ittihad.html"
     },
     {
-      "title": "Chicago Bulls vs Cleveland Cavaliers",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Chicago Bulls vs Cleveland Cavaliers.html"
+      "title": "Al Nasr vs Shabab Al Ahli Dubai",
+      "category_hint": "UAE League 16:25",
+      "url": "http://www.fawanews.sc/Al Nasr vs Shabab Al Ahli Dubai.html"
     },
     {
-      "title": "Detroit Red Wings vs Colorado Avalanche",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Detroit Red Wings vs Colorado Avalanche.html"
+      "title": "Al Sailiya vs Al Duhail",
+      "category_hint": "Qatar QSL 16:30",
+      "url": "http://www.fawanews.sc/Al Sailiya vs Al Duhail.html"
     },
     {
-      "title": "Edmonton Oilers vs Washington Capitals",
-      "category_hint": "NHL Hockey 02:00",
-      "url": "http://www.fawanews.sc/Edmonton Oilers vs Washington Capitals.html"
+      "title": "Al Shahaniya vs Al Gharafa",
+      "category_hint": "Qatar QSL 14:00",
+      "url": "http://www.fawanews.sc/Al Shahaniya vs Al Gharafa.html"
     },
     {
-      "title": "Los Angeles Kings vs Minnesota Wild",
-      "category_hint": "NHL Hockey 04:00",
-      "url": "http://www.fawanews.sc/Los Angeles Kings vs Minnesota Wild.html"
+      "title": "Aluminij vs Mura",
+      "category_hint": "Slovenia Prva Liga 15:00",
+      "url": "http://www.fawanews.sc/Aluminij vs Mura.html"
     },
     {
-      "title": "Monterrey vs Guadalajara Chivas",
-      "category_hint": "Mexico Liga MX 04:00",
-      "url": "http://www.fawanews.sc/Monterrey vs Guadalajara Chivas.html"
+      "title": "BKMA vs FC Gandzasar",
+      "category_hint": "Armenia Premier League 16:00",
+      "url": "http://www.fawanews.sc/BKMA vs FC Gandzasar.html"
     },
     {
-      "title": "NFL Los Angeles Rams vs Kansas City Chiefs",
-      "category_hint": "NFL American Football 02:15",
-      "url": "http://www.fawanews.sc/NFL_Los Angeles Rams vs Kansas City Chiefs.html"
+      "title": "China W vs Malawi W",
+      "category_hint": "Friendly Match 12:35",
+      "url": "http://www.fawanews.sc/China W vs Malawi W.html"
     },
     {
-      "title": "NFL Los Angeles Rams vs Kansas City Chiefs 2",
-      "category_hint": "NFL American Football 02:15",
-      "url": "http://www.fawanews.sc/NFL_Los Angeles Rams vs Kansas City Chiefs_2.html"
+      "title": "Dinamo Minsk vs ML Vitebsk",
+      "category_hint": "Belarus Cup 16:00",
+      "url": "http://www.fawanews.sc/Dinamo Minsk vs ML Vitebsk.html"
     },
     {
-      "title": "Nashville Predators vs Chicago Blackhawks",
-      "category_hint": "NHL Hockey 02:00",
-      "url": "http://www.fawanews.sc/Nashville Predators vs Chicago Blackhawks.html"
+      "title": "East Bengal vs Punjab",
+      "category_hint": "India ISL Super League 15:00",
+      "url": "http://www.fawanews.sc/East Bengal vs Punjab.html"
     },
     {
-      "title": "New York Rangers vs San Jose Sharks",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/New York Rangers vs San Jose Sharks.html"
+      "title": "Greece U17 vs Senegal U17",
+      "category_hint": "World Cup U17 15:00",
+      "url": "http://www.fawanews.sc/Greece U17 vs Senegal U17.html"
     },
     {
-      "title": "New Zealand Breakers vs Melbourne United",
-      "category_hint": "Basketball NBL 07:30",
-      "url": "http://www.fawanews.sc/New Zealand Breakers vs Melbourne United.html"
+      "title": "Ho Chi Minh vs Nam Dinh",
+      "category_hint": "Vietnam V League 12:00",
+      "url": "http://www.fawanews.sc/Ho Chi Minh vs Nam Dinh.html"
     },
     {
-      "title": "Ottawa Senators vs New Jersey Devils",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Ottawa Senators vs New Jersey Devils.html"
+      "title": "Illawarra Hawks vs Sydney",
+      "category_hint": "Basketball NBL 09:30",
+      "url": "http://www.fawanews.sc/Illawarra Hawks vs Sydney.html"
     },
     {
-      "title": "Philadelphia Flyers vs New York Islanders",
-      "category_hint": "NHL Hockey 01:30",
-      "url": "http://www.fawanews.sc/Philadelphia Flyers vs New York Islanders.html"
+      "title": "Kelantan Red Warrior vs Negeri Sembilan",
+      "category_hint": "Malaysia Super League 14:00",
+      "url": "http://www.fawanews.sc/Kelantan Red Warrior vs Negeri Sembilan.html"
     },
     {
-      "title": "Portland Trail Blazers vs Utah Jazz --- CH 2",
-      "category_hint": "NBA Basketball 04:00",
-      "url": "http://www.fawanews.sc/Portland Trail Blazers vs Utah Jazz --- CH 2.html"
+      "title": "Mali U17 vs Venezuela U17",
+      "category_hint": "World Cup U17 14:00",
+      "url": "http://www.fawanews.sc/Mali U17 vs Venezuela U17.html"
     },
     {
-      "title": "Portland Trail Blazers vs Utah Jazz",
-      "category_hint": "NBA Basketball 04:00",
-      "url": "http://www.fawanews.sc/Portland Trail Blazers vs Utah Jazz.html"
+      "title": "Myanmar W vs Hong Kong W",
+      "category_hint": "Friendly Match 11:30",
+      "url": "http://www.fawanews.sc/Myanmar W vs Hong Kong W.html"
     },
     {
-      "title": "Seattle Kraken vs Dallas Stars",
-      "category_hint": "NHL Hockey 04:00",
-      "url": "http://www.fawanews.sc/Seattle Kraken vs Dallas Stars.html"
+      "title": "Neom SC vs Al Kholood",
+      "category_hint": "Saudi Premier League 13:40",
+      "url": "http://www.fawanews.sc/Neom SC vs Al Kholood.html"
     },
     {
-      "title": "Toronto Maple Leafs vs Florida Panthers",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Toronto Maple Leafs vs Florida Panthers.html"
+      "title": "Odisha FC vs Bengaluru FC",
+      "category_hint": "India ISL Super League 12:30",
+      "url": "http://www.fawanews.sc/Odisha FC vs Bengaluru FC.html"
     },
     {
-      "title": "UFC BJJ14 Tackett vs Wojcik",
-      "category_hint": "UFC Fight Night --:--",
-      "url": "http://www.fawanews.sc/UFC BJJ14 Tackett vs Wojcik.html"
+      "title": "Popesti Leordeni vs Concordia",
+      "category_hint": "Romania Liga 2 16:00",
+      "url": "http://www.fawanews.sc/Popesti Leordeni vs Concordia.html"
     },
     {
-      "title": "Vegas Golden Knights vs Utah Mammoth",
-      "category_hint": "NHL Hockey 04:00",
-      "url": "http://www.fawanews.sc/Vegas Golden Knights vs Utah Mammoth.html"
+      "title": "Preston Lions vs Sydney Utd",
+      "category_hint": "Australia Championship 09:45",
+      "url": "http://www.fawanews.sc/Preston Lions vs Sydney Utd.html"
+    },
+    {
+      "title": "Rayong FC vs Sukhothai",
+      "category_hint": "Thailand Thai league 1 13:00",
+      "url": "http://www.fawanews.sc/Rayong FC vs Sukhothai.html"
+    },
+    {
+      "title": "Serbia U17 vs France U17",
+      "category_hint": "World Cup U17 16:00",
+      "url": "http://www.fawanews.sc/Serbia U17 vs France U17.html"
+    },
+    {
+      "title": "Slavia Sofia vs Botev Vratsa",
+      "category_hint": "Bulgaria efbet League 11:30",
+      "url": "http://www.fawanews.sc/Slavia Sofia vs Botev Vratsa.html"
+    },
+    {
+      "title": "South Africa vs Bangladesh",
+      "category_hint": "Cricket 12:30",
+      "url": "http://www.fawanews.sc/South Africa vs Bangladesh.html"
+    },
+    {
+      "title": "Turkey W vs Cameroon W",
+      "category_hint": "Friendly Match 12:00",
+      "url": "http://www.fawanews.sc/Turkey W vs Cameroon W.html"
+    },
+    {
+      "title": "Zira vs Sabah FC",
+      "category_hint": "Azerbaijan Premier League 16:00",
+      "url": "http://www.fawanews.sc/Zira vs Sabah FC.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
