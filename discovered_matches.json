@@ -2,142 +2,172 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 27,
+  "candidate_count": 33,
   "candidates": [
     {
-      "title": "Ajman vs United FC",
-      "category_hint": "UAE League 13:45",
-      "url": "http://www.fawanews.sc/Ajman vs United FC.html"
+      "title": "Alaves vs Espanyol --- CH 2",
+      "category_hint": "Spanish La Liga 21:00",
+      "url": "http://www.fawanews.sc/Alaves vs Espanyol --- CH 2.html"
     },
     {
-      "title": "Al Ahli SC vs Al Faisaly",
-      "category_hint": "Saudi Premier League 16:15",
-      "url": "http://www.fawanews.sc/Al Ahli SC vs Al Faisaly.html"
+      "title": "Alaves vs Espanyol",
+      "category_hint": "Spanish La Liga 21:00",
+      "url": "http://www.fawanews.sc/Alaves vs Espanyol.html"
     },
     {
-      "title": "Al Khaleej vs Al Ittihad",
-      "category_hint": "Saudi Premier League 13:55",
-      "url": "http://www.fawanews.sc/Al Khaleej vs Al Ittihad.html"
+      "title": "Argentina W vs Uruguay W",
+      "category_hint": "Friendly Match 23:00",
+      "url": "http://www.fawanews.sc/Argentina W vs Uruguay W.html"
     },
     {
-      "title": "Al Nasr vs Shabab Al Ahli Dubai",
-      "category_hint": "UAE League 16:25",
-      "url": "http://www.fawanews.sc/Al Nasr vs Shabab Al Ahli Dubai.html"
+      "title": "Bath vs Bristol",
+      "category_hint": "English Premiership Rugby 20:45",
+      "url": "http://www.fawanews.sc/Bath vs Bristol.html"
     },
     {
-      "title": "Al Sailiya vs Al Duhail",
-      "category_hint": "Qatar QSL 16:30",
-      "url": "http://www.fawanews.sc/Al Sailiya vs Al Duhail.html"
+      "title": "Bayern Munchen vs Paderborn --- CH 2",
+      "category_hint": "German Bundesliga 20:30",
+      "url": "http://www.fawanews.sc/Bayern Munchen vs Paderborn --- CH 2.html"
     },
     {
-      "title": "Al Shahaniya vs Al Gharafa",
-      "category_hint": "Qatar QSL 14:00",
-      "url": "http://www.fawanews.sc/Al Shahaniya vs Al Gharafa.html"
+      "title": "Bayern Munchen vs Paderborn",
+      "category_hint": "German Bundesliga 20:30",
+      "url": "http://www.fawanews.sc/Bayern Munchen vs Paderborn.html"
     },
     {
-      "title": "Aluminij vs Mura",
-      "category_hint": "Slovenia Prva Liga 15:00",
-      "url": "http://www.fawanews.sc/Aluminij vs Mura.html"
+      "title": "Bologna vs AS Roma --- CH 2",
+      "category_hint": "Italy Serie A 20:45",
+      "url": "http://www.fawanews.sc/Bologna vs AS Roma --- CH 2.html"
     },
     {
-      "title": "BKMA vs FC Gandzasar",
-      "category_hint": "Armenia Premier League 16:00",
-      "url": "http://www.fawanews.sc/BKMA vs FC Gandzasar.html"
+      "title": "Bologna vs AS Roma",
+      "category_hint": "Italy Serie A 20:45",
+      "url": "http://www.fawanews.sc/Bologna vs AS Roma.html"
     },
     {
-      "title": "China W vs Malawi W",
-      "category_hint": "Friendly Match 12:35",
-      "url": "http://www.fawanews.sc/China W vs Malawi W.html"
+      "title": "Boxing Azim v Valenzuela",
+      "category_hint": "Boxing --:--",
+      "url": "http://www.fawanews.sc/Boxing_Azim v Valenzuela.html"
     },
     {
-      "title": "Dinamo Minsk vs ML Vitebsk",
-      "category_hint": "Belarus Cup 16:00",
-      "url": "http://www.fawanews.sc/Dinamo Minsk vs ML Vitebsk.html"
+      "title": "Club Brugge KV vs Beveren",
+      "category_hint": "Belgium Cup 20:30",
+      "url": "http://www.fawanews.sc/Club Brugge KV vs Beveren.html"
     },
     {
-      "title": "East Bengal vs Punjab",
-      "category_hint": "India ISL Super League 15:00",
-      "url": "http://www.fawanews.sc/East Bengal vs Punjab.html"
+      "title": "Edinburgh vs Dragons",
+      "category_hint": "United Rugby Championship 20:45",
+      "url": "http://www.fawanews.sc/Edinburgh vs Dragons.html"
     },
     {
-      "title": "Greece U17 vs Senegal U17",
-      "category_hint": "World Cup U17 15:00",
-      "url": "http://www.fawanews.sc/Greece U17 vs Senegal U17.html"
+      "title": "Envigado vs Cartagena",
+      "category_hint": "Colombia Primera B 22:00",
+      "url": "http://www.fawanews.sc/Envigado vs Cartagena.html"
     },
     {
-      "title": "Ho Chi Minh vs Nam Dinh",
-      "category_hint": "Vietnam V League 12:00",
-      "url": "http://www.fawanews.sc/Ho Chi Minh vs Nam Dinh.html"
+      "title": "Germany W vs Peru W",
+      "category_hint": "Friendly Match 22:15",
+      "url": "http://www.fawanews.sc/Germany W vs Peru W.html"
     },
     {
-      "title": "Illawarra Hawks vs Sydney",
-      "category_hint": "Basketball NBL 09:30",
-      "url": "http://www.fawanews.sc/Illawarra Hawks vs Sydney.html"
+      "title": "Livingston vs Raith",
+      "category_hint": "Scottish Championship 20:30",
+      "url": "http://www.fawanews.sc/Livingston vs Raith.html"
     },
     {
-      "title": "Kelantan Red Warrior vs Negeri Sembilan",
-      "category_hint": "Malaysia Super League 14:00",
-      "url": "http://www.fawanews.sc/Kelantan Red Warrior vs Negeri Sembilan.html"
+      "title": "Marumo Gallants vs Chippa Utd",
+      "category_hint": "South Africa Betway Premiership 18:30",
+      "url": "http://www.fawanews.sc/Marumo Gallants vs Chippa Utd.html"
     },
     {
-      "title": "Mali U17 vs Venezuela U17",
-      "category_hint": "World Cup U17 14:00",
-      "url": "http://www.fawanews.sc/Mali U17 vs Venezuela U17.html"
+      "title": "Narbonne vs Agen",
+      "category_hint": "France Rugby Pro D2 21:00",
+      "url": "http://www.fawanews.sc/Narbonne vs Agen.html"
     },
     {
-      "title": "Myanmar W vs Hong Kong W",
-      "category_hint": "Friendly Match 11:30",
-      "url": "http://www.fawanews.sc/Myanmar W vs Hong Kong W.html"
+      "title": "Netherlands W vs Czech Republic W",
+      "category_hint": "Handball EHF Euro Women 20:30",
+      "url": "http://www.fawanews.sc/Netherlands W vs Czech Republic W.html"
     },
     {
-      "title": "Neom SC vs Al Kholood",
-      "category_hint": "Saudi Premier League 13:40",
-      "url": "http://www.fawanews.sc/Neom SC vs Al Kholood.html"
+      "title": "Olimpia Asuncion vs San Lorenzo",
+      "category_hint": "Paraguay Copa 21:30",
+      "url": "http://www.fawanews.sc/Olimpia Asuncion vs San Lorenzo.html"
     },
     {
-      "title": "Odisha FC vs Bengaluru FC",
-      "category_hint": "India ISL Super League 12:30",
-      "url": "http://www.fawanews.sc/Odisha FC vs Bengaluru FC.html"
+      "title": "Ospreys vs Leinster",
+      "category_hint": "United Rugby Championship 20:45",
+      "url": "http://www.fawanews.sc/Ospreys vs Leinster.html"
     },
     {
-      "title": "Popesti Leordeni vs Concordia",
-      "category_hint": "Romania Liga 2 16:00",
-      "url": "http://www.fawanews.sc/Popesti Leordeni vs Concordia.html"
+      "title": "Pisa vs Sampdoria",
+      "category_hint": "Italy Serie B 20:30",
+      "url": "http://www.fawanews.sc/Pisa vs Sampdoria.html"
     },
     {
-      "title": "Preston Lions vs Sydney Utd",
-      "category_hint": "Australia Championship 09:45",
-      "url": "http://www.fawanews.sc/Preston Lions vs Sydney Utd.html"
+      "title": "Royale Union SG vs Westerlo",
+      "category_hint": "Belgium Cup 21:00",
+      "url": "http://www.fawanews.sc/Royale Union SG vs Westerlo.html"
     },
     {
-      "title": "Rayong FC vs Sukhothai",
-      "category_hint": "Thailand Thai league 1 13:00",
-      "url": "http://www.fawanews.sc/Rayong FC vs Sukhothai.html"
+      "title": "Sheffield United vs West Ham --- CH 2",
+      "category_hint": "English Championship 21:00",
+      "url": "http://www.fawanews.sc/Sheffield United vs West Ham --- CH 2.html"
     },
     {
-      "title": "Serbia U17 vs France U17",
-      "category_hint": "World Cup U17 16:00",
-      "url": "http://www.fawanews.sc/Serbia U17 vs France U17.html"
+      "title": "Sheffield United vs West Ham",
+      "category_hint": "English Championship 21:00",
+      "url": "http://www.fawanews.sc/Sheffield United vs West Ham.html"
     },
     {
-      "title": "Slavia Sofia vs Botev Vratsa",
-      "category_hint": "Bulgaria efbet League 11:30",
-      "url": "http://www.fawanews.sc/Slavia Sofia vs Botev Vratsa.html"
+      "title": "Slovakia W vs Serbia W",
+      "category_hint": "Handball EHF Euro Women 20:30",
+      "url": "http://www.fawanews.sc/Slovakia W vs Serbia W.html"
     },
     {
-      "title": "South Africa vs Bangladesh",
-      "category_hint": "Cricket 12:30",
-      "url": "http://www.fawanews.sc/South Africa vs Bangladesh.html"
+      "title": "Spain W vs Venezuela W",
+      "category_hint": "Friendly Match 21:00",
+      "url": "http://www.fawanews.sc/Spain W vs Venezuela W.html"
     },
     {
-      "title": "Turkey W vs Cameroon W",
-      "category_hint": "Friendly Match 12:00",
-      "url": "http://www.fawanews.sc/Turkey W vs Cameroon W.html"
+      "title": "Sporting Lisbon vs Maritimo",
+      "category_hint": "Portugal Primeira Liga 21:15",
+      "url": "http://www.fawanews.sc/Sporting Lisbon vs Maritimo.html"
     },
     {
-      "title": "Zira vs Sabah FC",
-      "category_hint": "Azerbaijan Premier League 16:00",
-      "url": "http://www.fawanews.sc/Zira vs Sabah FC.html"
+      "title": "Stal Mielec vs Arka Gdynia",
+      "category_hint": "Poland Division 1 20:30",
+      "url": "http://www.fawanews.sc/Stal Mielec vs Arka Gdynia.html"
+    },
+    {
+      "title": "Toulouse vs PSG --- CH 2",
+      "category_hint": "Ligue 1 France 20:45",
+      "url": "http://www.fawanews.sc/Toulouse vs PSG --- CH 2.html"
+    },
+    {
+      "title": "Toulouse vs PSG",
+      "category_hint": "Ligue 1 France 20:45",
+      "url": "http://www.fawanews.sc/Toulouse vs PSG.html"
+    },
+    {
+      "title": "US Oyonnax vs Grenoble FC",
+      "category_hint": "France Rugby Pro D2 21:00",
+      "url": "http://www.fawanews.sc/US Oyonnax vs Grenoble FC.html"
+    },
+    {
+      "title": "Wealdstone vs Woking",
+      "category_hint": "English National League 20:45",
+      "url": "http://www.fawanews.sc/Wealdstone vs Woking.html"
+    },
+    {
+      "title": "Wimborne vs Bradford City",
+      "category_hint": "English FA Cup 20:30",
+      "url": "http://www.fawanews.sc/Wimborne vs Bradford City.html"
+    },
+    {
+      "title": "Zaglebie vs Wisla",
+      "category_hint": "Poland Ekstraklasa 20:30",
+      "url": "http://www.fawanews.sc/Zaglebie vs Wisla.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
