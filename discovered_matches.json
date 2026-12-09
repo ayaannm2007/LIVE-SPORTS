@@ -2,102 +2,217 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 19,
+  "candidate_count": 42,
   "candidates": [
     {
-      "title": "Alabama vs Houston",
-      "category_hint": "NCAA Basketball 00:30",
-      "url": "http://www.fawanews.sc/Alabama vs Houston.html"
+      "title": "Almtuna vs Oskarshamn",
+      "category_hint": "Sweden HockeyAllsvenskan 19:00",
+      "url": "http://www.fawanews.sc/Almtuna vs Oskarshamn.html"
     },
     {
-      "title": "America De Cali vs Bucaramanga",
-      "category_hint": "Colombia Primera A 02:15",
-      "url": "http://www.fawanews.sc/America De Cali vs Bucaramanga.html"
+      "title": "Andorra vs Mallorca",
+      "category_hint": "Spanish Segunda Liga 21:00",
+      "url": "http://www.fawanews.sc/Andorra vs Mallorca.html"
     },
     {
-      "title": "Australia vs New Zealand",
-      "category_hint": "Cricket 02:30",
-      "url": "http://www.fawanews.sc/Australia vs New Zealand.html"
+      "title": "Arsenal vs Real Madrid --- CH 22",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/Arsenal vs Real Madrid --- CH 22.html"
     },
     {
-      "title": "Calgary Flames vs Nashville Predators",
-      "category_hint": "NHL Hockey 02:00",
-      "url": "http://www.fawanews.sc/Calgary Flames vs Nashville Predators.html"
+      "title": "Arsenal vs Real Madrid --- CH 3333",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/Arsenal vs Real Madrid --- CH 3333.html"
     },
     {
-      "title": "Carolina Hurricanes vs New York Rangers",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Carolina Hurricanes vs New York Rangers.html"
+      "title": "Arsenal vs Real Madrid3",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/Arsenal vs Real Madrid3.html"
     },
     {
-      "title": "Cartagena vs Envigado",
-      "category_hint": "Colombia Primera B 23:45",
-      "url": "http://www.fawanews.sc/Cartagena vs Envigado.html"
+      "title": "Borussia Dortmund vs Inter Milan --- CH 2",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/Borussia Dortmund vs Inter Milan --- CH 2.html"
     },
     {
-      "title": "Florida Panthers vs Boston Bruins",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Florida Panthers vs Boston Bruins.html"
+      "title": "Borussia Dortmund vs Inter Milan --- CH 33",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/Borussia Dortmund vs Inter Milan --- CH 33.html"
     },
     {
-      "title": "Georgia vs Duke",
-      "category_hint": "NCAA Basketball 03:00",
-      "url": "http://www.fawanews.sc/Georgia vs Duke.html"
+      "title": "Borussia Dortmund vs Inter Milan1",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/Borussia Dortmund vs Inter Milan1.html"
     },
     {
-      "title": "Memphis Grizzlies vs San Antonio Spurs --- CH 2",
-      "category_hint": "NBA Basketball 03:30",
-      "url": "http://www.fawanews.sc/Memphis Grizzlies vs San Antonio Spurs --- CH 2.html"
+      "title": "Castellon vs Eibar",
+      "category_hint": "Spanish Segunda Liga 21:00",
+      "url": "http://www.fawanews.sc/Castellon vs Eibar.html"
     },
     {
-      "title": "Memphis Grizzlies vs San Antonio Spurs",
-      "category_hint": "NBA Basketball 03:30",
-      "url": "http://www.fawanews.sc/Memphis Grizzlies vs San Antonio Spurs.html"
+      "title": "Catanzaro vs Entella",
+      "category_hint": "Italy Serie B 20:00",
+      "url": "http://www.fawanews.sc/Catanzaro vs Entella.html"
     },
     {
-      "title": "Millonarios vs Dep Cali",
-      "category_hint": "Colombia Primera A 02:15",
-      "url": "http://www.fawanews.sc/Millonarios vs Dep Cali.html"
+      "title": "Derby County vs Bristol City --- CH 22",
+      "category_hint": "English Championship 20:45",
+      "url": "http://www.fawanews.sc/Derby County vs Bristol City --- CH 22.html"
     },
     {
-      "title": "Minnesota Wild vs Edmonton Oilers",
-      "category_hint": "NHL Hockey 02:00",
-      "url": "http://www.fawanews.sc/Minnesota Wild vs Edmonton Oilers.html"
+      "title": "Derby County vs Bristol City1",
+      "category_hint": "English Championship 20:45",
+      "url": "http://www.fawanews.sc/Derby County vs Bristol City1.html"
     },
     {
-      "title": "Montreal Canadiens vs Vegas Golden Knights",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Montreal Canadiens vs Vegas Golden Knights.html"
+      "title": "Empoli vs Sudtirol",
+      "category_hint": "Italy Serie B 20:00",
+      "url": "http://www.fawanews.sc/Empoli vs Sudtirol.html"
     },
     {
-      "title": "Ottawa Senators vs Anaheim Ducks",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Ottawa Senators vs Anaheim Ducks.html"
+      "title": "Granada CF vs Tenerife",
+      "category_hint": "Spanish Segunda Liga 21:00",
+      "url": "http://www.fawanews.sc/Granada CF vs Tenerife.html"
     },
     {
-      "title": "Pittsburgh Penguins vs Chicago Blackhawks",
-      "category_hint": "NHL Hockey 01:30",
-      "url": "http://www.fawanews.sc/Pittsburgh Penguins vs Chicago Blackhawks.html"
+      "title": "LASK vs Fenerbahce --- CH 22",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/LASK vs Fenerbahce --- CH 22.html"
     },
     {
-      "title": "San Jose Sharks vs Seattle Kraken",
-      "category_hint": "NHL Hockey 04:00",
-      "url": "http://www.fawanews.sc/San Jose Sharks vs Seattle Kraken.html"
+      "title": "LASK vs Fenerbahce1",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/LASK vs Fenerbahce1.html"
     },
     {
-      "title": "St Louis Blues vs Colorado Avalanche",
-      "category_hint": "NHL Hockey 02:00",
-      "url": "http://www.fawanews.sc/St Louis Blues vs Colorado Avalanche.html"
+      "title": "Lens vs Bodo Glimt --- CH 22",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/Lens vs Bodo Glimt --- CH 22.html"
     },
     {
-      "title": "U de Deportes vs Alianza Lima",
-      "category_hint": "Peru Liga 1 Apertura 00:00",
-      "url": "http://www.fawanews.sc/U de Deportes vs Alianza Lima.html"
+      "title": "Lens vs Bodo Glimt1",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/Lens vs Bodo Glimt1.html"
     },
     {
-      "title": "Winnipeg Jets vs Philadelphia Flyers",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Winnipeg Jets vs Philadelphia Flyers.html"
+      "title": "Lincoln vs Stoke City --- CH 22",
+      "category_hint": "English Championship 20:45",
+      "url": "http://www.fawanews.sc/Lincoln vs Stoke City --- CH 22.html"
+    },
+    {
+      "title": "Lincoln vs Stoke City1",
+      "category_hint": "English Championship 20:45",
+      "url": "http://www.fawanews.sc/Lincoln vs Stoke City1.html"
+    },
+    {
+      "title": "Liverpool vs FC Porto --- CH 2",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/Liverpool vs FC Porto --- CH 2.html"
+    },
+    {
+      "title": "Liverpool vs FC Porto --- CH 33",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/Liverpool vs FC Porto --- CH 33.html"
+    },
+    {
+      "title": "Liverpool vs FC Porto3",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/Liverpool vs FC Porto3.html"
+    },
+    {
+      "title": "Mora vs AIK",
+      "category_hint": "Sweden HockeyAllsvenskan 19:00",
+      "url": "http://www.fawanews.sc/Mora vs AIK.html"
+    },
+    {
+      "title": "PSV vs Atletico Madrid --- CH 2",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/PSV vs Atletico Madrid --- CH 2.html"
+    },
+    {
+      "title": "PSV vs Atletico Madrid --- CH 33",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/PSV vs Atletico Madrid --- CH 33.html"
+    },
+    {
+      "title": "PSV vs Atletico Madrid1",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/PSV vs Atletico Madrid1.html"
+    },
+    {
+      "title": "Palermo vs Cremonese",
+      "category_hint": "Italy Serie B 20:00",
+      "url": "http://www.fawanews.sc/Palermo vs Cremonese.html"
+    },
+    {
+      "title": "Peru vs Panama",
+      "category_hint": "Friendly Match 00:00",
+      "url": "http://www.fawanews.sc/Peru vs Panama.html"
+    },
+    {
+      "title": "Plymouth vs Peterborough",
+      "category_hint": "English EFL Trophy 20:00",
+      "url": "http://www.fawanews.sc/Plymouth vs Peterborough.html"
+    },
+    {
+      "title": "Preston vs Portsmouth --- CH 22",
+      "category_hint": "English Championship 20:45",
+      "url": "http://www.fawanews.sc/Preston vs Portsmouth --- CH 22.html"
+    },
+    {
+      "title": "Preston vs Portsmouth1",
+      "category_hint": "English Championship 20:45",
+      "url": "http://www.fawanews.sc/Preston vs Portsmouth1.html"
+    },
+    {
+      "title": "Rayo Vallecano vs Athletic Bilbao",
+      "category_hint": "Spanish La Liga 20:00",
+      "url": "http://www.fawanews.sc/Rayo Vallecano vs Athletic Bilbao.html"
+    },
+    {
+      "title": "San Pablo Burgos vs Aris",
+      "category_hint": "Basketball Eurocup 20:30",
+      "url": "http://www.fawanews.sc/San Pablo Burgos vs Aris.html"
+    },
+    {
+      "title": "Sevilla FC W vs Granada CF W",
+      "category_hint": "Spanish Liga F Women 20:00",
+      "url": "http://www.fawanews.sc/Sevilla FC W vs Granada CF W.html"
+    },
+    {
+      "title": "Sodertalje vs Kalmar",
+      "category_hint": "Sweden HockeyAllsvenskan 19:00",
+      "url": "http://www.fawanews.sc/Sodertalje vs Kalmar.html"
+    },
+    {
+      "title": "Southampton vs Burnley --- CH 22",
+      "category_hint": "English Championship 21:00",
+      "url": "http://www.fawanews.sc/Southampton vs Burnley --- CH 22.html"
+    },
+    {
+      "title": "Southampton vs Burnley1",
+      "category_hint": "English Championship 21:00",
+      "url": "http://www.fawanews.sc/Southampton vs Burnley1.html"
+    },
+    {
+      "title": "Stuttgart vs Lille --- CH 22",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/Stuttgart vs Lille --- CH 22.html"
+    },
+    {
+      "title": "Stuttgart vs Lille1",
+      "category_hint": "UEFA Champions League 21:00",
+      "url": "http://www.fawanews.sc/Stuttgart vs Lille1.html"
+    },
+    {
+      "title": "Ukraine W vs France W",
+      "category_hint": "Handball EHF Euro Women 20:30",
+      "url": "http://www.fawanews.sc/Ukraine W vs France W.html"
+    },
+    {
+      "title": "Vasteras vs BIK Karlskoga",
+      "category_hint": "Sweden HockeyAllsvenskan 19:00",
+      "url": "http://www.fawanews.sc/Vasteras vs BIK Karlskoga.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
