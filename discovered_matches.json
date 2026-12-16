@@ -2,97 +2,72 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 18,
+  "candidate_count": 13,
   "candidates": [
     {
-      "title": "America De Cali vs Once Caldas",
-      "category_hint": "Colombia Copa 01:30",
-      "url": "http://www.fawanews.sc/America De Cali vs Once Caldas.html"
+      "title": "Al Fateh vs Al Kholood",
+      "category_hint": "Saudi Premier League 15:30",
+      "url": "http://www.fawanews.sc/Al Fateh vs Al Kholood.html"
     },
     {
-      "title": "Boston Bruins vs Florida Panthers",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Boston Bruins vs Florida Panthers.html"
+      "title": "Al Fayha vs Al Nassr",
+      "category_hint": "Saudi Premier League 17:00",
+      "url": "http://www.fawanews.sc/Al Fayha vs Al Nassr.html"
     },
     {
-      "title": "Buffalo Sabres vs Calgary Flames",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Buffalo Sabres vs Calgary Flames.html"
+      "title": "Al Shabab vs Neom SC",
+      "category_hint": "Saudi Premier League 15:45",
+      "url": "http://www.fawanews.sc/Al Shabab vs Neom SC.html"
     },
     {
-      "title": "Cleveland Cavaliers vs San Antonio Spurs --- CH 2",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Cleveland Cavaliers vs San Antonio Spurs --- CH 2.html"
+      "title": "Arab Contractors vs Modern Sport",
+      "category_hint": "Egypt Premier League 16:00",
+      "url": "http://www.fawanews.sc/Arab Contractors vs Modern Sport.html"
     },
     {
-      "title": "Cleveland Cavaliers vs San Antonio Spurs",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Cleveland Cavaliers vs San Antonio Spurs.html"
+      "title": "Borneo vs Ratchaburi",
+      "category_hint": "ASEAN Championship 13:00",
+      "url": "http://www.fawanews.sc/Borneo vs Ratchaburi.html"
     },
     {
-      "title": "Columbus Blue Jackets vs Carolina Hurricanes",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Columbus Blue Jackets vs Carolina Hurricanes.html"
+      "title": "Croatia W vs France W",
+      "category_hint": "Handball EHF Euro Women 15:30",
+      "url": "http://www.fawanews.sc/Croatia W vs France W.html"
     },
     {
-      "title": "Dallas Stars vs Washington Capitals",
-      "category_hint": "NHL Hockey 03:30",
-      "url": "http://www.fawanews.sc/Dallas Stars vs Washington Capitals.html"
+      "title": "India vs Sri Lanka",
+      "category_hint": "Cricket 09:30",
+      "url": "http://www.fawanews.sc/India vs Sri Lanka.html"
     },
     {
-      "title": "Detroit Red Wings vs Los Angeles Kings",
-      "category_hint": "NHL Hockey 01:30",
-      "url": "http://www.fawanews.sc/Detroit Red Wings vs Los Angeles Kings.html"
+      "title": "Odisha FC vs SC Delhi",
+      "category_hint": "India ISL League 15:00",
+      "url": "http://www.fawanews.sc/Odisha FC vs SC Delhi.html"
     },
     {
-      "title": "Minnesota Wild vs Toronto Maple Leafs",
-      "category_hint": "NHL Hockey 02:00",
-      "url": "http://www.fawanews.sc/Minnesota Wild vs Toronto Maple Leafs.html"
+      "title": "PSG vs Mamelodi Sundowns",
+      "category_hint": "FIFA Intercontinental Cup 17:00",
+      "url": "http://www.fawanews.sc/PSG vs Mamelodi Sundowns.html"
     },
     {
-      "title": "Nashville Predators vs Seattle Kraken",
-      "category_hint": "NHL Hockey 02:00",
-      "url": "http://www.fawanews.sc/Nashville Predators vs Seattle Kraken.html"
+      "title": "Polokwane vs Golden Arrows",
+      "category_hint": "South Africa Betway Premiership 17:00",
+      "url": "http://www.fawanews.sc/Polokwane vs Golden Arrows.html"
     },
     {
-      "title": "New Jersey Devils vs New York Rangers",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/New Jersey Devils vs New York Rangers.html"
+      "title": "Richards Bay vs Orlando Pirates",
+      "category_hint": "South Africa Betway Premiership 14:30",
+      "url": "http://www.fawanews.sc/Richards Bay vs Orlando Pirates.html"
     },
     {
-      "title": "North Texas vs Buffalo",
-      "category_hint": "NCAA American Football 03:00",
-      "url": "http://www.fawanews.sc/North Texas vs Buffalo.html"
+      "title": "SC Vianense vs Mafra",
+      "category_hint": "Portugal Copa 15:00",
+      "url": "http://www.fawanews.sc/SC Vianense vs Mafra.html"
     },
     {
-      "title": "Pittsburgh Penguins vs Tampa Bay Lightning",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Pittsburgh Penguins vs Tampa Bay Lightning.html"
-    },
-    {
-      "title": "Portland Trail Blazers vs Denver Nuggets --- CH 2",
-      "category_hint": "NBA Basketball 05:00",
-      "url": "http://www.fawanews.sc/Portland Trail Blazers vs Denver Nuggets --- CH 2.html"
-    },
-    {
-      "title": "Portland Trail Blazers vs Denver Nuggets",
-      "category_hint": "NBA Basketball 05:00",
-      "url": "http://www.fawanews.sc/Portland Trail Blazers vs Denver Nuggets.html"
-    },
-    {
-      "title": "St Louis Blues vs Winnipeg Jets",
-      "category_hint": "NHL Hockey 02:00",
-      "url": "http://www.fawanews.sc/St Louis Blues vs Winnipeg Jets.html"
-    },
-    {
-      "title": "Tulsa vs Kennesaw State",
-      "category_hint": "NCAA American Football 23:30",
-      "url": "http://www.fawanews.sc/Tulsa vs Kennesaw State.html"
-    },
-    {
-      "title": "Utah Mammoth vs New York Islanders",
-      "category_hint": "NHL Hockey 03:00",
-      "url": "http://www.fawanews.sc/Utah Mammoth vs New York Islanders.html"
+      "title": "South Africa W vs India W",
+      "category_hint": "Cricket 09:00",
+      "url": "http://www.fawanews.sc/South Africa W vs India W.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
