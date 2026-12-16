@@ -2,72 +2,122 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 13,
+  "candidate_count": 23,
   "candidates": [
     {
-      "title": "Al Fateh vs Al Kholood",
-      "category_hint": "Saudi Premier League 15:30",
-      "url": "http://www.fawanews.sc/Al Fateh vs Al Kholood.html"
+      "title": "AS Roma W vs Real Madrid W",
+      "category_hint": "UEFA Women Champions League 21:00",
+      "url": "http://www.fawanews.sc/AS Roma W vs Real Madrid W.html"
     },
     {
-      "title": "Al Fayha vs Al Nassr",
-      "category_hint": "Saudi Premier League 17:00",
-      "url": "http://www.fawanews.sc/Al Fayha vs Al Nassr.html"
+      "title": "Arosa SC vs Atletico Madrid",
+      "category_hint": "Spanish Copa del Rey 21:00",
+      "url": "http://www.fawanews.sc/Arosa SC vs Atletico Madrid.html"
     },
     {
-      "title": "Al Shabab vs Neom SC",
-      "category_hint": "Saudi Premier League 15:45",
-      "url": "http://www.fawanews.sc/Al Shabab vs Neom SC.html"
+      "title": "Baskonia vs Barcelona",
+      "category_hint": "Basketball Euroleague 20:30",
+      "url": "http://www.fawanews.sc/Baskonia vs Barcelona.html"
     },
     {
-      "title": "Arab Contractors vs Modern Sport",
-      "category_hint": "Egypt Premier League 16:00",
-      "url": "http://www.fawanews.sc/Arab Contractors vs Modern Sport.html"
+      "title": "Bayern Munchen W vs Barcelona W",
+      "category_hint": "UEFA Women Champions League 21:00",
+      "url": "http://www.fawanews.sc/Bayern Munchen W vs Barcelona W.html"
     },
     {
-      "title": "Borneo vs Ratchaburi",
-      "category_hint": "ASEAN Championship 13:00",
-      "url": "http://www.fawanews.sc/Borneo vs Ratchaburi.html"
+      "title": "Crystal Palace vs Sunderland --- CH 2",
+      "category_hint": "English EFL Cup 20:30",
+      "url": "http://www.fawanews.sc/Crystal Palace vs Sunderland --- CH 2.html"
     },
     {
-      "title": "Croatia W vs France W",
-      "category_hint": "Handball EHF Euro Women 15:30",
-      "url": "http://www.fawanews.sc/Croatia W vs France W.html"
+      "title": "Crystal Palace vs Sunderland",
+      "category_hint": "English EFL Cup 20:30",
+      "url": "http://www.fawanews.sc/Crystal Palace vs Sunderland.html"
     },
     {
-      "title": "India vs Sri Lanka",
-      "category_hint": "Cricket 09:30",
-      "url": "http://www.fawanews.sc/India vs Sri Lanka.html"
+      "title": "Inter Milan W vs Arsenal W",
+      "category_hint": "UEFA Women Champions League 21:00",
+      "url": "http://www.fawanews.sc/Inter Milan W vs Arsenal W.html"
     },
     {
-      "title": "Odisha FC vs SC Delhi",
-      "category_hint": "India ISL League 15:00",
-      "url": "http://www.fawanews.sc/Odisha FC vs SC Delhi.html"
+      "title": "Koge W vs SL Benfica W",
+      "category_hint": "UEFA Women Champions League 21:00",
+      "url": "http://www.fawanews.sc/Koge W vs SL Benfica W.html"
     },
     {
-      "title": "PSG vs Mamelodi Sundowns",
-      "category_hint": "FIFA Intercontinental Cup 17:00",
-      "url": "http://www.fawanews.sc/PSG vs Mamelodi Sundowns.html"
+      "title": "Leuven W vs Chelsea W",
+      "category_hint": "UEFA Women Champions League 21:00",
+      "url": "http://www.fawanews.sc/Leuven W vs Chelsea W.html"
     },
     {
-      "title": "Polokwane vs Golden Arrows",
-      "category_hint": "South Africa Betway Premiership 17:00",
-      "url": "http://www.fawanews.sc/Polokwane vs Golden Arrows.html"
+      "title": "Liverpool vs Bournemouth --- CH 2",
+      "category_hint": "English EFL Cup 21:00",
+      "url": "http://www.fawanews.sc/Liverpool vs Bournemouth --- CH 2.html"
     },
     {
-      "title": "Richards Bay vs Orlando Pirates",
-      "category_hint": "South Africa Betway Premiership 14:30",
-      "url": "http://www.fawanews.sc/Richards Bay vs Orlando Pirates.html"
+      "title": "Liverpool vs Bournemouth",
+      "category_hint": "English EFL Cup 21:00",
+      "url": "http://www.fawanews.sc/Liverpool vs Bournemouth.html"
     },
     {
-      "title": "SC Vianense vs Mafra",
-      "category_hint": "Portugal Copa 15:00",
-      "url": "http://www.fawanews.sc/SC Vianense vs Mafra.html"
+      "title": "Manchester City W vs Austria Vienna W",
+      "category_hint": "UEFA Women Champions League 21:00",
+      "url": "http://www.fawanews.sc/Manchester City W vs Austria Vienna W.html"
     },
     {
-      "title": "South Africa W vs India W",
-      "category_hint": "Cricket 09:00",
-      "url": "http://www.fawanews.sc/South Africa W vs India W.html"
+      "title": "Mirandes vs Deportivo la Coruna",
+      "category_hint": "Spanish Copa del Rey 21:00",
+      "url": "http://www.fawanews.sc/Mirandes vs Deportivo la Coruna.html"
+    },
+    {
+      "title": "Napoli vs Fiorentina",
+      "category_hint": "Coppa Italia 21:00",
+      "url": "http://www.fawanews.sc/Napoli vs Fiorentina.html"
+    },
+    {
+      "title": "OL Lyonnes W vs Hacken W",
+      "category_hint": "UEFA Women Champions League 21:00",
+      "url": "http://www.fawanews.sc/OL Lyonnes W vs Hacken W.html"
+    },
+    {
+      "title": "PSG W vs Juventus W",
+      "category_hint": "UEFA Women Champions League 21:00",
+      "url": "http://www.fawanews.sc/PSG W vs Juventus W.html"
+    },
+    {
+      "title": "PSV vs Vitesse",
+      "category_hint": "Dutch KNVB Beker 21:00",
+      "url": "http://www.fawanews.sc/PSV vs Vitesse.html"
+    },
+    {
+      "title": "Panathinaikos vs Crvena Zvezda1",
+      "category_hint": "Basketball Euroleague 20:15",
+      "url": "http://www.fawanews.sc/Panathinaikos vs Crvena Zvezda1.html"
+    },
+    {
+      "title": "Poland W vs Sweden W",
+      "category_hint": "Handball EHF Euro Women 20:30",
+      "url": "http://www.fawanews.sc/Poland W vs Sweden W.html"
+    },
+    {
+      "title": "Rayo Majadahonda vs Osasuna",
+      "category_hint": "Spanish Copa del Rey 21:00",
+      "url": "http://www.fawanews.sc/Rayo Majadahonda vs Osasuna.html"
+    },
+    {
+      "title": "Sant Andreu vs Valencia",
+      "category_hint": "Spanish Copa del Rey 21:00",
+      "url": "http://www.fawanews.sc/Sant Andreu vs Valencia.html"
+    },
+    {
+      "title": "Servette Geneve FC W vs Paris FC W",
+      "category_hint": "UEFA Women Champions League 21:00",
+      "url": "http://www.fawanews.sc/Servette Geneve FC W vs Paris FC W.html"
+    },
+    {
+      "title": "Sporting Lisbon vs Atletico CP",
+      "category_hint": "Portugal Copa 21:45",
+      "url": "http://www.fawanews.sc/Sporting Lisbon vs Atletico CP.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
