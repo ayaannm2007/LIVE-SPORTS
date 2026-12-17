@@ -2,16 +2,31 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 8,
+  "candidate_count": 10,
   "candidates": [
     {
-      "title": "Australia vs New Zealand",
-      "category_hint": "Cricket 01:30",
-      "url": "http://www.fawanews.sc/Australia vs New Zealand.html"
+      "title": "Al Hilal vs Abha",
+      "category_hint": "Saudi Premier League 17:00",
+      "url": "http://www.fawanews.sc/Al Hilal vs Abha.html"
+    },
+    {
+      "title": "Al Riyadh vs Al Ittihad",
+      "category_hint": "Saudi Premier League 15:45",
+      "url": "http://www.fawanews.sc/Al Riyadh vs Al Ittihad.html"
+    },
+    {
+      "title": "Bengaluru FC vs East Bengal",
+      "category_hint": "India ISL League 15:00",
+      "url": "http://www.fawanews.sc/Bengaluru FC vs East Bengal.html"
+    },
+    {
+      "title": "Cong An Ha Noi vs Hai Phong",
+      "category_hint": "Vietnam V League 13:15",
+      "url": "http://www.fawanews.sc/Cong An Ha Noi vs Hai Phong.html"
     },
     {
       "title": "Hobart Hurricanes vs Brisbane Heat",
-      "category_hint": "Cricket WBBL 09:15",
+      "category_hint": "Cricket Big Bash League 09:15",
       "url": "http://www.fawanews.sc/Hobart Hurricanes vs Brisbane Heat.html"
     },
     {
@@ -20,9 +35,14 @@
       "url": "http://www.fawanews.sc/Kasem Bundit vs Police Tero.html"
     },
     {
-      "title": "PSM Makassar vs Garudayaksa",
-      "category_hint": "Indonesia Liga 1 09:30",
-      "url": "http://www.fawanews.sc/PSM Makassar vs Garudayaksa.html"
+      "title": "Mardin 1969 vs Sariyer",
+      "category_hint": "Turkey Lig 1 15:00",
+      "url": "http://www.fawanews.sc/Mardin 1969 vs Sariyer.html"
+    },
+    {
+      "title": "Qarabag vs Kapaz",
+      "category_hint": "Azerbaijan Premier League 15:30",
+      "url": "http://www.fawanews.sc/Qarabag vs Kapaz.html"
     },
     {
       "title": "South Africa vs England",
@@ -30,19 +50,9 @@
       "url": "http://www.fawanews.sc/South Africa vs England.html"
     },
     {
-      "title": "Sydney vs Cairns Taipans",
-      "category_hint": "Basketball NBL 09:30",
-      "url": "http://www.fawanews.sc/Sydney vs Cairns Taipans.html"
-    },
-    {
-      "title": "Thanh Hoa vs Hanoi FC",
-      "category_hint": "Vietnam V League 11:00",
-      "url": "http://www.fawanews.sc/Thanh Hoa vs Hanoi FC.html"
-    },
-    {
-      "title": "Yala vs Udon United",
-      "category_hint": "Thailand Thai league 1 09:00",
-      "url": "http://www.fawanews.sc/Yala vs Udon United.html"
+      "title": "Svay Rieng vs Lion City",
+      "category_hint": "ASEAN Championship 13:00",
+      "url": "http://www.fawanews.sc/Svay Rieng vs Lion City.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
