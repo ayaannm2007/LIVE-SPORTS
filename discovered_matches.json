@@ -2,172 +2,47 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 33,
+  "candidate_count": 8,
   "candidates": [
-    {
-      "title": "Anaheim Ducks vs Vancouver Canucks",
-      "category_hint": "NHL Hockey 03:00",
-      "url": "http://www.fawanews.sc/Anaheim Ducks vs Vancouver Canucks.html"
-    },
     {
       "title": "Australia vs New Zealand",
       "category_hint": "Cricket 01:30",
       "url": "http://www.fawanews.sc/Australia vs New Zealand.html"
     },
     {
-      "title": "Boston Celtics vs Washington Wizards --- CH 2",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Boston Celtics vs Washington Wizards --- CH 2.html"
+      "title": "Hobart Hurricanes vs Brisbane Heat",
+      "category_hint": "Cricket WBBL 09:15",
+      "url": "http://www.fawanews.sc/Hobart Hurricanes vs Brisbane Heat.html"
     },
     {
-      "title": "Boston Celtics vs Washington Wizards",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Boston Celtics vs Washington Wizards.html"
+      "title": "Kasem Bundit vs Police Tero",
+      "category_hint": "Thailand Thai league 1 09:00",
+      "url": "http://www.fawanews.sc/Kasem Bundit vs Police Tero.html"
     },
     {
-      "title": "Brooklyn Nets vs Dallas Mavericks --- CH 2",
-      "category_hint": "NBA Basketball 01:30",
-      "url": "http://www.fawanews.sc/Brooklyn Nets vs Dallas Mavericks --- CH 2.html"
+      "title": "PSM Makassar vs Garudayaksa",
+      "category_hint": "Indonesia Liga 1 09:30",
+      "url": "http://www.fawanews.sc/PSM Makassar vs Garudayaksa.html"
     },
     {
-      "title": "Brooklyn Nets vs Dallas Mavericks",
-      "category_hint": "NBA Basketball 01:30",
-      "url": "http://www.fawanews.sc/Brooklyn Nets vs Dallas Mavericks.html"
+      "title": "South Africa vs England",
+      "category_hint": "Cricket 09:00",
+      "url": "http://www.fawanews.sc/South Africa vs England.html"
     },
     {
-      "title": "Bucaramanga vs Santa Fe",
-      "category_hint": "Colombia Primera A 01:30",
-      "url": "http://www.fawanews.sc/Bucaramanga vs Santa Fe.html"
+      "title": "Sydney vs Cairns Taipans",
+      "category_hint": "Basketball NBL 09:30",
+      "url": "http://www.fawanews.sc/Sydney vs Cairns Taipans.html"
     },
     {
-      "title": "Charlotte Hornets vs Los Angeles Clippers --- CH 2",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Charlotte Hornets vs Los Angeles Clippers --- CH 2.html"
+      "title": "Thanh Hoa vs Hanoi FC",
+      "category_hint": "Vietnam V League 11:00",
+      "url": "http://www.fawanews.sc/Thanh Hoa vs Hanoi FC.html"
     },
     {
-      "title": "Charlotte Hornets vs Los Angeles Clippers",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Charlotte Hornets vs Los Angeles Clippers.html"
-    },
-    {
-      "title": "Chicago Bulls vs Utah Jazz --- CH 2",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Chicago Bulls vs Utah Jazz --- CH 2.html"
-    },
-    {
-      "title": "Chicago Bulls vs Utah Jazz",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Chicago Bulls vs Utah Jazz.html"
-    },
-    {
-      "title": "Colorado Avalanche vs New York Islanders",
-      "category_hint": "NHL Hockey 03:00",
-      "url": "http://www.fawanews.sc/Colorado Avalanche vs New York Islanders.html"
-    },
-    {
-      "title": "Detroit Pistons vs Phoenix Suns --- CH 2",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Detroit Pistons vs Phoenix Suns --- CH 2.html"
-    },
-    {
-      "title": "Detroit Pistons vs Phoenix Suns",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Detroit Pistons vs Phoenix Suns.html"
-    },
-    {
-      "title": "Fresno State vs South Alabama",
-      "category_hint": "NCAA American Football 01:30",
-      "url": "http://www.fawanews.sc/Fresno State vs South Alabama.html"
-    },
-    {
-      "title": "Houston Rockets vs Milwaukee Bucks --- CH 2",
-      "category_hint": "NBA Basketball 02:30",
-      "url": "http://www.fawanews.sc/Houston Rockets vs Milwaukee Bucks --- CH 2.html"
-    },
-    {
-      "title": "Houston Rockets vs Milwaukee Bucks",
-      "category_hint": "NBA Basketball 02:30",
-      "url": "http://www.fawanews.sc/Houston Rockets vs Milwaukee Bucks.html"
-    },
-    {
-      "title": "Indiana Pacers vs Golden State Warriors --- CH 2",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Indiana Pacers vs Golden State Warriors --- CH 2.html"
-    },
-    {
-      "title": "Indiana Pacers vs Golden State Warriors",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Indiana Pacers vs Golden State Warriors.html"
-    },
-    {
-      "title": "Memphis Grizzlies vs Miami Heat --- CH 2",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Memphis Grizzlies vs Miami Heat --- CH 2.html"
-    },
-    {
-      "title": "Memphis Grizzlies vs Miami Heat",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Memphis Grizzlies vs Miami Heat.html"
-    },
-    {
-      "title": "Minnesota Timberwolves vs Los Angeles Lakers --- CH 2",
-      "category_hint": "NBA Basketball 03:30",
-      "url": "http://www.fawanews.sc/Minnesota Timberwolves vs Los Angeles Lakers --- CH 2.html"
-    },
-    {
-      "title": "Minnesota Timberwolves vs Los Angeles Lakers",
-      "category_hint": "NBA Basketball 03:30",
-      "url": "http://www.fawanews.sc/Minnesota Timberwolves vs Los Angeles Lakers.html"
-    },
-    {
-      "title": "New Orleans Pelicans vs New York Knicks --- CH 2",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/New Orleans Pelicans vs New York Knicks --- CH 2.html"
-    },
-    {
-      "title": "New Orleans Pelicans vs New York Knicks",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/New Orleans Pelicans vs New York Knicks.html"
-    },
-    {
-      "title": "Oklahoma City Thunder vs Sacramento Kings --- CH 2",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Oklahoma City Thunder vs Sacramento Kings --- CH 2.html"
-    },
-    {
-      "title": "Oklahoma City Thunder vs Sacramento Kings",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Oklahoma City Thunder vs Sacramento Kings.html"
-    },
-    {
-      "title": "Orlando Magic vs Cleveland Cavaliers --- CH 2",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Orlando Magic vs Cleveland Cavaliers --- CH 2.html"
-    },
-    {
-      "title": "Orlando Magic vs Cleveland Cavaliers",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Orlando Magic vs Cleveland Cavaliers.html"
-    },
-    {
-      "title": "Philadelphia Flyers vs New York Rangers",
-      "category_hint": "NHL Hockey 01:30",
-      "url": "http://www.fawanews.sc/Philadelphia Flyers vs New York Rangers.html"
-    },
-    {
-      "title": "Toronto Raptors vs San Antonio Spurs --- CH 2",
-      "category_hint": "NBA Basketball 01:30",
-      "url": "http://www.fawanews.sc/Toronto Raptors vs San Antonio Spurs --- CH 2.html"
-    },
-    {
-      "title": "Toronto Raptors vs San Antonio Spurs",
-      "category_hint": "NBA Basketball 01:30",
-      "url": "http://www.fawanews.sc/Toronto Raptors vs San Antonio Spurs.html"
-    },
-    {
-      "title": "Vegas Golden Knights vs San Jose Sharks",
-      "category_hint": "NHL Hockey 04:00",
-      "url": "http://www.fawanews.sc/Vegas Golden Knights vs San Jose Sharks.html"
+      "title": "Yala vs Udon United",
+      "category_hint": "Thailand Thai league 1 09:00",
+      "url": "http://www.fawanews.sc/Yala vs Udon United.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
