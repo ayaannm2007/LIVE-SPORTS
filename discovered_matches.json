@@ -2,17 +2,107 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 3,
+  "candidate_count": 21,
   "candidates": [
     {
-      "title": "Australia vs New Zealand",
-      "category_hint": "Cricket 01:30",
-      "url": "http://www.fawanews.sc/Australia vs New Zealand.html"
+      "title": "Al Ain vs Al Sadd",
+      "category_hint": "Super Cup UAE / Qatar 17:00",
+      "url": "http://www.fawanews.sc/Al Ain vs Al Sadd.html"
     },
     {
-      "title": "Melbourne Stars vs Adelaide Strikers",
-      "category_hint": "Cricket BBL 09:15",
-      "url": "http://www.fawanews.sc/Melbourne Stars vs Adelaide Strikers.html"
+      "title": "Al Taawon vs Al Faisaly",
+      "category_hint": "Saudi Premier League 15:45",
+      "url": "http://www.fawanews.sc/Al Taawon vs Al Faisaly.html"
+    },
+    {
+      "title": "Amedspor vs Goztepe",
+      "category_hint": "Turkey Super Lig 18:00",
+      "url": "http://www.fawanews.sc/Amedspor vs Goztepe.html"
+    },
+    {
+      "title": "Anadolu Efes vs Olimpia Milano",
+      "category_hint": "Basketball Euroleague 18:30",
+      "url": "http://www.fawanews.sc/Anadolu Efes vs Olimpia Milano.html"
+    },
+    {
+      "title": "Bursaspor vs Umraniyespor",
+      "category_hint": "Turkey Lig 1 18:00",
+      "url": "http://www.fawanews.sc/Bursaspor vs Umraniyespor.html"
+    },
+    {
+      "title": "Cottbus vs Holstein Kiel",
+      "category_hint": "German 2 Bundesliga 18:30",
+      "url": "http://www.fawanews.sc/Cottbus vs Holstein Kiel.html"
+    },
+    {
+      "title": "Denmark W vs Netherlands W",
+      "category_hint": "Handball EHF Euro Women 15:00",
+      "url": "http://www.fawanews.sc/Denmark W vs Netherlands W.html"
+    },
+    {
+      "title": "Eintracht Frankfurt W vs Freiburg W",
+      "category_hint": "German Women Bundesliga 18:30",
+      "url": "http://www.fawanews.sc/Eintracht Frankfurt W vs Freiburg W.html"
+    },
+    {
+      "title": "Farul Constanta vs FC Arges",
+      "category_hint": "Romania Superliga 16:00",
+      "url": "http://www.fawanews.sc/Farul Constanta vs FC Arges.html"
+    },
+    {
+      "title": "Florida Atlantic vs Connecticut",
+      "category_hint": "NCAA American Football 17:00",
+      "url": "http://www.fawanews.sc/Florida Atlantic vs Connecticut.html"
+    },
+    {
+      "title": "Frosinone vs Lazio",
+      "category_hint": "Italy Serie A 18:30",
+      "url": "http://www.fawanews.sc/Frosinone vs Lazio.html"
+    },
+    {
+      "title": "Hungary W vs Germany W",
+      "category_hint": "Handball EHF Euro Women 17:45",
+      "url": "http://www.fawanews.sc/Hungary W vs Germany W.html"
+    },
+    {
+      "title": "Istra 1961 vs Osijek",
+      "category_hint": "Croatia 1 HNL 18:00",
+      "url": "http://www.fawanews.sc/Istra 1961 vs Osijek.html"
+    },
+    {
+      "title": "Kasimpasa vs Fenerbahce",
+      "category_hint": "Turkey Super Lig 18:00",
+      "url": "http://www.fawanews.sc/Kasimpasa vs Fenerbahce.html"
+    },
+    {
+      "title": "Nice vs Toulouse",
+      "category_hint": "Coupe de France 18:00",
+      "url": "http://www.fawanews.sc/Nice vs Toulouse.html"
+    },
+    {
+      "title": "Nimes vs Cannes",
+      "category_hint": "Coupe de France 18:00",
+      "url": "http://www.fawanews.sc/Nimes vs Cannes.html"
+    },
+    {
+      "title": "Nurnberg vs VfL Osnabruck",
+      "category_hint": "German 2 Bundesliga 18:30",
+      "url": "http://www.fawanews.sc/Nurnberg vs VfL Osnabruck.html"
+    },
+    {
+      "title": "Oskarshamn vs Leksand",
+      "category_hint": "Sweden HockeyAllsvenskan 18:00",
+      "url": "http://www.fawanews.sc/Oskarshamn vs Leksand.html"
+    },
+    {
+      "title": "Pyramids vs Al Hilal Omdurman",
+      "category_hint": "CAF Champions League 17:00",
+      "url": "http://www.fawanews.sc/Pyramids vs Al Hilal Omdurman.html"
+    },
+    {
+      "title": "Reims vs Rouen",
+      "category_hint": "Coupe de France 18:00",
+      "url": "http://www.fawanews.sc/Reims vs Rouen.html"
     },
     {
       "title": "South Africa vs England",
