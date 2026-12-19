@@ -2,7 +2,7 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 35,
+  "candidate_count": 37,
   "candidates": [
     {
       "title": "Australia vs New Zealand",
@@ -23,6 +23,11 @@
       "title": "Brigham Young vs Indiana",
       "category_hint": "NCAA American Football 02:00",
       "url": "http://www.fawanews.sc/Brigham Young vs Indiana.html"
+    },
+    {
+      "title": "Brisbane Roar vs WS Wanderers",
+      "category_hint": "Australia A-League 07:00",
+      "url": "http://www.fawanews.sc/Brisbane Roar vs WS Wanderers.html"
     },
     {
       "title": "Brooklyn Nets vs Orlando Magic --- CH 2",
@@ -111,7 +116,7 @@
     },
     {
       "title": "Misfits Boxing DeMoor vs Arlovski",
-      "category_hint": "Boxing 23:00",
+      "category_hint": "Boxing 02:00",
       "url": "http://www.fawanews.sc/Misfits Boxing_DeMoor vs Arlovski.html"
     },
     {
@@ -178,6 +183,11 @@
       "title": "Washington Wizards vs New York Knicks",
       "category_hint": "NBA Basketball 01:00",
       "url": "http://www.fawanews.sc/Washington Wizards vs New York Knicks.html"
+    },
+    {
+      "title": "Wellington Phoenix vs Auckland FC",
+      "category_hint": "Australia A-League 05:00",
+      "url": "http://www.fawanews.sc/Wellington Phoenix vs Auckland FC.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
