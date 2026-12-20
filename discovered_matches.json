@@ -2,17 +2,17 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 20,
+  "candidate_count": 7,
   "candidates": [
     {
-      "title": "Atlanta Hawks vs Orlando Magic --- CH 2",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Atlanta Hawks vs Orlando Magic --- CH 2.html"
+      "title": "Adelaide United vs Newcastle Jets",
+      "category_hint": "Australia A-League 09:00",
+      "url": "http://www.fawanews.sc/Adelaide United vs Newcastle Jets.html"
     },
     {
-      "title": "Atlanta Hawks vs Orlando Magic",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Atlanta Hawks vs Orlando Magic.html"
+      "title": "Arema FC vs Persib Bandung",
+      "category_hint": "Indonesia Liga 1 09:30",
+      "url": "http://www.fawanews.sc/Arema FC vs Persib Bandung.html"
     },
     {
       "title": "Australia vs New Zealand",
@@ -20,89 +20,24 @@
       "url": "http://www.fawanews.sc/Australia vs New Zealand.html"
     },
     {
-      "title": "Boxing Devin Haney vs Liam Paro",
-      "category_hint": "Boxing --:--",
-      "url": "http://www.fawanews.sc/Boxing_Devin Haney vs Liam Paro.html"
+      "title": "FC Bhayangkara vs Borneo",
+      "category_hint": "Indonesia Liga 1 09:30",
+      "url": "http://www.fawanews.sc/FC Bhayangkara vs Borneo.html"
     },
     {
-      "title": "Charlotte Hornets vs Portland Trail Blazers --- CH 2",
-      "category_hint": "NBA Basketball 00:00",
-      "url": "http://www.fawanews.sc/Charlotte Hornets vs Portland Trail Blazers --- CH 2.html"
+      "title": "Perth Scorchers vs Hobart Hurricanes",
+      "category_hint": "Cricket BBL 09:15",
+      "url": "http://www.fawanews.sc/Perth Scorchers vs Hobart Hurricanes.html"
     },
     {
-      "title": "Charlotte Hornets vs Portland Trail Blazers",
-      "category_hint": "NBA Basketball 00:00",
-      "url": "http://www.fawanews.sc/Charlotte Hornets vs Portland Trail Blazers.html"
+      "title": "South Africa vs England",
+      "category_hint": "Cricket 09:00",
+      "url": "http://www.fawanews.sc/South Africa vs England.html"
     },
     {
-      "title": "Columbus Blue Jackets vs Los Angeles Kings",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Columbus Blue Jackets vs Los Angeles Kings.html"
-    },
-    {
-      "title": "Dallas Mavericks vs Chicago Bulls --- CH 2",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Dallas Mavericks vs Chicago Bulls --- CH 2.html"
-    },
-    {
-      "title": "Dallas Mavericks vs Chicago Bulls",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Dallas Mavericks vs Chicago Bulls.html"
-    },
-    {
-      "title": "Denver Nuggets vs Los Angeles Lakers --- CH 2",
-      "category_hint": "NBA Basketball 03:00",
-      "url": "http://www.fawanews.sc/Denver Nuggets vs Los Angeles Lakers --- CH 2.html"
-    },
-    {
-      "title": "Denver Nuggets vs Los Angeles Lakers",
-      "category_hint": "NBA Basketball 03:00",
-      "url": "http://www.fawanews.sc/Denver Nuggets vs Los Angeles Lakers.html"
-    },
-    {
-      "title": "Miami FL vs Texas Tech",
-      "category_hint": "NCAA American Football 01:30",
-      "url": "http://www.fawanews.sc/Miami FL vs Texas Tech.html"
-    },
-    {
-      "title": "Minnesota Wild vs Montreal Canadiens",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Minnesota Wild vs Montreal Canadiens.html"
-    },
-    {
-      "title": "NFL Buffalo Bills vs Chicago Bears",
-      "category_hint": "NFL American Football 02:20",
-      "url": "http://www.fawanews.sc/NFL_Buffalo Bills vs Chicago Bears.html"
-    },
-    {
-      "title": "NFL Buffalo Bills vs Chicago Bears 2",
-      "category_hint": "NFL American Football 02:20",
-      "url": "http://www.fawanews.sc/NFL_Buffalo Bills vs Chicago Bears_2.html"
-    },
-    {
-      "title": "RAF 16 Chimaev vs Evans",
-      "category_hint": "RAF Wrestling --:--",
-      "url": "http://www.fawanews.sc/RAF 16 Chimaev vs Evans.html"
-    },
-    {
-      "title": "Toronto Maple Leafs vs Tampa Bay Lightning",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Toronto Maple Leafs vs Tampa Bay Lightning.html"
-    },
-    {
-      "title": "Vancouver Canucks vs San Jose Sharks",
-      "category_hint": "NHL Hockey 04:00",
-      "url": "http://www.fawanews.sc/Vancouver Canucks vs San Jose Sharks.html"
-    },
-    {
-      "title": "Washington Capitals vs St Louis Blues",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Washington Capitals vs St Louis Blues.html"
-    },
-    {
-      "title": "Winnipeg Jets vs Dallas Stars",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Winnipeg Jets vs Dallas Stars.html"
+      "title": "Sydney W vs Central Coast Mariners W",
+      "category_hint": "Australia A-League 07:00",
+      "url": "http://www.fawanews.sc/Sydney W vs Central Coast Mariners W.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
