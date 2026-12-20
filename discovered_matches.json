@@ -2,13 +2,8 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 26,
+  "candidate_count": 20,
   "candidates": [
-    {
-      "title": "Arouca vs Casa Pia",
-      "category_hint": "Portugal Primeira Liga 21:30",
-      "url": "http://www.fawanews.sc/Arouca vs Casa Pia.html"
-    },
     {
       "title": "Atlanta Hawks vs Orlando Magic --- CH 2",
       "category_hint": "NBA Basketball 01:00",
@@ -20,9 +15,9 @@
       "url": "http://www.fawanews.sc/Atlanta Hawks vs Orlando Magic.html"
     },
     {
-      "title": "Boxing Anthony Cacace vs Nick Ball",
-      "category_hint": "Boxing --:--",
-      "url": "http://www.fawanews.sc/Boxing_Anthony Cacace vs Nick Ball.html"
+      "title": "Australia vs New Zealand",
+      "category_hint": "Cricket 02:00",
+      "url": "http://www.fawanews.sc/Australia vs New Zealand.html"
     },
     {
       "title": "Boxing Devin Haney vs Liam Paro",
@@ -65,11 +60,6 @@
       "url": "http://www.fawanews.sc/Denver Nuggets vs Los Angeles Lakers.html"
     },
     {
-      "title": "Edmonton Oilers vs Utah Mammoth",
-      "category_hint": "NHL Hockey 21:30",
-      "url": "http://www.fawanews.sc/Edmonton Oilers vs Utah Mammoth.html"
-    },
-    {
       "title": "Miami FL vs Texas Tech",
       "category_hint": "NCAA American Football 01:30",
       "url": "http://www.fawanews.sc/Miami FL vs Texas Tech.html"
@@ -90,29 +80,9 @@
       "url": "http://www.fawanews.sc/NFL_Buffalo Bills vs Chicago Bears_2.html"
     },
     {
-      "title": "NFL Philadelphia Eagles vs Seattle Seahawks",
-      "category_hint": "NFL American Football 23:00",
-      "url": "http://www.fawanews.sc/NFL_Philadelphia Eagles vs Seattle Seahawks.html"
-    },
-    {
-      "title": "NFL Philadelphia Eagles vs Seattle Seahawks 2",
-      "category_hint": "NFL American Football 23:00",
-      "url": "http://www.fawanews.sc/NFL_Philadelphia Eagles vs Seattle Seahawks_2.html"
-    },
-    {
-      "title": "Once Caldas vs America De Cali",
-      "category_hint": "Colombia Copa 00:00",
-      "url": "http://www.fawanews.sc/Once Caldas vs America De Cali.html"
-    },
-    {
-      "title": "River Plate vs Belgrano",
-      "category_hint": "Argentina Trofeo de Campeones 23:30",
-      "url": "http://www.fawanews.sc/River Plate vs Belgrano.html"
-    },
-    {
-      "title": "Texas vs Boise State",
-      "category_hint": "NCAA American Football 21:30",
-      "url": "http://www.fawanews.sc/Texas vs Boise State.html"
+      "title": "RAF 16 Chimaev vs Evans",
+      "category_hint": "RAF Wrestling --:--",
+      "url": "http://www.fawanews.sc/RAF 16 Chimaev vs Evans.html"
     },
     {
       "title": "Toronto Maple Leafs vs Tampa Bay Lightning",
