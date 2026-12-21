@@ -2,42 +2,112 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 7,
+  "candidate_count": 21,
   "candidates": [
     {
-      "title": "Australia vs New Zealand",
-      "category_hint": "Cricket 01:30",
-      "url": "http://www.fawanews.sc/Australia vs New Zealand.html"
+      "title": "AEL vs Apollon",
+      "category_hint": "Cyprus Basketball 18:00",
+      "url": "http://www.fawanews.sc/AEL vs Apollon.html"
     },
     {
-      "title": "Imisli FK vs Sabah FC",
-      "category_hint": "Azerbaijan Premier League 11:30",
-      "url": "http://www.fawanews.sc/Imisli FK vs Sabah FC.html"
+      "title": "Al Ittihad vs Al Shabab --- CH 2",
+      "category_hint": "Saudi Premier League 18:00",
+      "url": "http://www.fawanews.sc/Al Ittihad vs Al Shabab --- CH 2.html"
     },
     {
-      "title": "Isenmulang Kalteng vs PSM Makassar",
-      "category_hint": "Indonesia Liga 1 09:30",
-      "url": "http://www.fawanews.sc/Isenmulang Kalteng vs PSM Makassar.html"
+      "title": "Al Ittihad vs Al Shabab",
+      "category_hint": "Saudi Premier League 18:00",
+      "url": "http://www.fawanews.sc/Al Ittihad vs Al Shabab.html"
     },
     {
-      "title": "Macarthur FC vs Central Coast Mariners1",
-      "category_hint": "Australia A-League 09:00",
-      "url": "http://www.fawanews.sc/Macarthur FC vs Central Coast Mariners1.html"
+      "title": "Athletic Bilbao vs Real Betis",
+      "category_hint": "Spanish La Liga 21:00",
+      "url": "http://www.fawanews.sc/Athletic Bilbao vs Real Betis.html"
     },
     {
-      "title": "Melbourne Stars vs Brisbane Heat",
-      "category_hint": "Cricket BBL 09:15",
-      "url": "http://www.fawanews.sc/Melbourne Stars vs Brisbane Heat.html"
+      "title": "Celta Vigo B vs Eldense",
+      "category_hint": "Spanish Segunda Liga 20:30",
+      "url": "http://www.fawanews.sc/Celta Vigo B vs Eldense.html"
     },
     {
-      "title": "Southside W vs Geelong Venom W",
-      "category_hint": "Basketball WNBL 09:00",
-      "url": "http://www.fawanews.sc/Southside W vs Geelong Venom W.html"
+      "title": "Chelsea vs Aston Villa",
+      "category_hint": "English Premier League 21:00",
+      "url": "http://www.fawanews.sc/Chelsea vs Aston Villa.html"
     },
     {
-      "title": "Tasmania JackJumpers vs Adelaide",
-      "category_hint": "Basketball NBL 09:30",
-      "url": "http://www.fawanews.sc/Tasmania JackJumpers vs Adelaide.html"
+      "title": "Famalicao vs FC Porto",
+      "category_hint": "Portugal Primeira Liga 21:45",
+      "url": "http://www.fawanews.sc/Famalicao vs FC Porto.html"
+    },
+    {
+      "title": "HamKam vs Kongsvinger",
+      "category_hint": "Norway Eliteserien 18:00",
+      "url": "http://www.fawanews.sc/HamKam vs Kongsvinger.html"
+    },
+    {
+      "title": "Krasava vs Omonia Aradippou",
+      "category_hint": "Cyprus League 18:00",
+      "url": "http://www.fawanews.sc/Krasava vs Omonia Aradippou.html"
+    },
+    {
+      "title": "Maccabi Haifa vs Maccabi Tel Aviv",
+      "category_hint": "Israel Ligat ha'Al 19:30",
+      "url": "http://www.fawanews.sc/Maccabi Haifa vs Maccabi Tel Aviv.html"
+    },
+    {
+      "title": "Manisa FK vs Sariyer",
+      "category_hint": "Turkey Lig 1 18:00",
+      "url": "http://www.fawanews.sc/Manisa FK vs Sariyer.html"
+    },
+    {
+      "title": "Ol Nicosia vs Pafos",
+      "category_hint": "Cyprus League 18:00",
+      "url": "http://www.fawanews.sc/Ol Nicosia vs Pafos.html"
+    },
+    {
+      "title": "Rio Ave vs Benfica",
+      "category_hint": "Portugal Primeira Liga 19:45",
+      "url": "http://www.fawanews.sc/Rio Ave vs Benfica.html"
+    },
+    {
+      "title": "Tennessee St vs Appalachian State",
+      "category_hint": "NCAA American Football 17:00",
+      "url": "http://www.fawanews.sc/Tennessee St vs Appalachian State.html"
+    },
+    {
+      "title": "Texas State Bobcats vs Western Michigan",
+      "category_hint": "NCAA American Football 20:30",
+      "url": "http://www.fawanews.sc/Texas State Bobcats vs Western Michigan.html"
+    },
+    {
+      "title": "Toronto Maple Leafs vs Washington Capitals",
+      "category_hint": "NHL Hockey 20:00",
+      "url": "http://www.fawanews.sc/Toronto Maple Leafs vs Washington Capitals.html"
+    },
+    {
+      "title": "Trabzonspor vs Kocaelispor --- CH 2",
+      "category_hint": "Turkey Super Lig 18:00",
+      "url": "http://www.fawanews.sc/Trabzonspor vs Kocaelispor --- CH 2.html"
+    },
+    {
+      "title": "Trabzonspor vs Kocaelispor",
+      "category_hint": "Turkey Super Lig 18:00",
+      "url": "http://www.fawanews.sc/Trabzonspor vs Kocaelispor.html"
+    },
+    {
+      "title": "Univ Craiova vs Otelul --- CH 2",
+      "category_hint": "Romania Superliga 19:00",
+      "url": "http://www.fawanews.sc/Univ Craiova vs Otelul --- CH 2.html"
+    },
+    {
+      "title": "Univ Craiova vs Otelul",
+      "category_hint": "Romania Superliga 19:00",
+      "url": "http://www.fawanews.sc/Univ Craiova vs Otelul.html"
+    },
+    {
+      "title": "Wolfsburg W vs Union Berlin W",
+      "category_hint": "German Women Bundesliga 18:00",
+      "url": "http://www.fawanews.sc/Wolfsburg W vs Union Berlin W.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
