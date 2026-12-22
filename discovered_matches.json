@@ -2,137 +2,22 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 26,
+  "candidate_count": 3,
   "candidates": [
     {
-      "title": "Brooklyn Nets vs Portland Trail Blazers --- CH 2",
-      "category_hint": "NBA Basketball 01:30",
-      "url": "http://www.fawanews.sc/Brooklyn Nets vs Portland Trail Blazers --- CH 2.html"
+      "title": "Adelaide Lightning W vs Bendigo W",
+      "category_hint": "Basketball WNBL 09:00",
+      "url": "http://www.fawanews.sc/Adelaide Lightning W vs Bendigo W.html"
     },
     {
-      "title": "Brooklyn Nets vs Portland Trail Blazers",
-      "category_hint": "NBA Basketball 01:30",
-      "url": "http://www.fawanews.sc/Brooklyn Nets vs Portland Trail Blazers.html"
+      "title": "New Zealand Breakers vs Brisbane Bullets",
+      "category_hint": "Basketball NBL 07:30",
+      "url": "http://www.fawanews.sc/New Zealand Breakers vs Brisbane Bullets.html"
     },
     {
-      "title": "Charlotte Hornets vs Philadelphia 76ers --- CH 2",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Charlotte Hornets vs Philadelphia 76ers --- CH 2.html"
-    },
-    {
-      "title": "Charlotte Hornets vs Philadelphia 76ers",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Charlotte Hornets vs Philadelphia 76ers.html"
-    },
-    {
-      "title": "Cleveland Cavaliers vs New York Knicks --- CH 2",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Cleveland Cavaliers vs New York Knicks --- CH 2.html"
-    },
-    {
-      "title": "Cleveland Cavaliers vs New York Knicks",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Cleveland Cavaliers vs New York Knicks.html"
-    },
-    {
-      "title": "Florida Panthers vs St Louis Blues",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Florida Panthers vs St Louis Blues.html"
-    },
-    {
-      "title": "Los Angeles Clippers vs Denver Nuggets --- CH 2",
-      "category_hint": "NBA Basketball 04:30",
-      "url": "http://www.fawanews.sc/Los Angeles Clippers vs Denver Nuggets --- CH 2.html"
-    },
-    {
-      "title": "Los Angeles Clippers vs Denver Nuggets",
-      "category_hint": "NBA Basketball 04:30",
-      "url": "http://www.fawanews.sc/Los Angeles Clippers vs Denver Nuggets.html"
-    },
-    {
-      "title": "Los Angeles Lakers vs Indiana Pacers --- CH 2",
-      "category_hint": "NBA Basketball 04:00",
-      "url": "http://www.fawanews.sc/Los Angeles Lakers vs Indiana Pacers --- CH 2.html"
-    },
-    {
-      "title": "Los Angeles Lakers vs Indiana Pacers",
-      "category_hint": "NBA Basketball 04:00",
-      "url": "http://www.fawanews.sc/Los Angeles Lakers vs Indiana Pacers.html"
-    },
-    {
-      "title": "Miami Heat vs Chicago Bulls --- CH 2",
-      "category_hint": "NBA Basketball 01:30",
-      "url": "http://www.fawanews.sc/Miami Heat vs Chicago Bulls --- CH 2.html"
-    },
-    {
-      "title": "Miami Heat vs Chicago Bulls",
-      "category_hint": "NBA Basketball 01:30",
-      "url": "http://www.fawanews.sc/Miami Heat vs Chicago Bulls.html"
-    },
-    {
-      "title": "Minnesota Timberwolves vs Phoenix Suns --- CH 2",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Minnesota Timberwolves vs Phoenix Suns --- CH 2.html"
-    },
-    {
-      "title": "Minnesota Timberwolves vs Phoenix Suns",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Minnesota Timberwolves vs Phoenix Suns.html"
-    },
-    {
-      "title": "NFL Kansas City Chiefs vs New England Patriots",
-      "category_hint": "NFL American Football 02:15",
-      "url": "http://www.fawanews.sc/NFL_Kansas City Chiefs vs New England Patriots.html"
-    },
-    {
-      "title": "NFL Kansas City Chiefs vs New England Patriots 2",
-      "category_hint": "NFL American Football 02:15",
-      "url": "http://www.fawanews.sc/NFL_Kansas City Chiefs vs New England Patriots_2.html"
-    },
-    {
-      "title": "New Orleans Pelicans vs Memphis Grizzlies --- CH 2",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/New Orleans Pelicans vs Memphis Grizzlies --- CH 2.html"
-    },
-    {
-      "title": "New Orleans Pelicans vs Memphis Grizzlies",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/New Orleans Pelicans vs Memphis Grizzlies.html"
-    },
-    {
-      "title": "Orlando Magic vs Sacramento Kings --- CH 2",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Orlando Magic vs Sacramento Kings --- CH 2.html"
-    },
-    {
-      "title": "Orlando Magic vs Sacramento Kings",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Orlando Magic vs Sacramento Kings.html"
-    },
-    {
-      "title": "Philadelphia Flyers vs Columbus Blue Jackets",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Philadelphia Flyers vs Columbus Blue Jackets.html"
-    },
-    {
-      "title": "San Antonio Spurs vs Milwaukee Bucks --- CH 2",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/San Antonio Spurs vs Milwaukee Bucks --- CH 2.html"
-    },
-    {
-      "title": "San Antonio Spurs vs Milwaukee Bucks",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/San Antonio Spurs vs Milwaukee Bucks.html"
-    },
-    {
-      "title": "Vancouver Canucks vs Utah Mammoth",
-      "category_hint": "NHL Hockey 03:00",
-      "url": "http://www.fawanews.sc/Vancouver Canucks vs Utah Mammoth.html"
-    },
-    {
-      "title": "Vegas Golden Knights vs Carolina Hurricanes",
-      "category_hint": "NHL Hockey 04:00",
-      "url": "http://www.fawanews.sc/Vegas Golden Knights vs Carolina Hurricanes.html"
+      "title": "Sydney Sixers vs Melbourne Renegades",
+      "category_hint": "Cricket BBL 09:15",
+      "url": "http://www.fawanews.sc/Sydney Sixers vs Melbourne Renegades.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
