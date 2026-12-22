@@ -2,17 +2,72 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 3,
+  "candidate_count": 14,
   "candidates": [
     {
-      "title": "Adelaide Lightning W vs Bendigo W",
-      "category_hint": "Basketball WNBL 09:00",
-      "url": "http://www.fawanews.sc/Adelaide Lightning W vs Bendigo W.html"
+      "title": "Abu Qir Semad vs Wadi Degla",
+      "category_hint": "Egypt Premier League 16:00",
+      "url": "http://www.fawanews.sc/Abu Qir Semad vs Wadi Degla.html"
     },
     {
-      "title": "New Zealand Breakers vs Brisbane Bullets",
-      "category_hint": "Basketball NBL 07:30",
-      "url": "http://www.fawanews.sc/New Zealand Breakers vs Brisbane Bullets.html"
+      "title": "Adana vs Amedspor",
+      "category_hint": "Turkey Cup 16:00",
+      "url": "http://www.fawanews.sc/Adana vs Amedspor.html"
+    },
+    {
+      "title": "Al Raed vs Al Jandal",
+      "category_hint": "Saudi Premier League 13:15",
+      "url": "http://www.fawanews.sc/Al Raed vs Al Jandal.html"
+    },
+    {
+      "title": "Al Zulfi vs Al Okhdood",
+      "category_hint": "Saudi Premier League 13:15",
+      "url": "http://www.fawanews.sc/Al Zulfi vs Al Okhdood.html"
+    },
+    {
+      "title": "Asyut Petroleum vs Enppi",
+      "category_hint": "Egypt Premier League 16:00",
+      "url": "http://www.fawanews.sc/Asyut Petroleum vs Enppi.html"
+    },
+    {
+      "title": "Bangkok Utd vs Chiangrai Utd",
+      "category_hint": "Thailand Thai league 1 13:00",
+      "url": "http://www.fawanews.sc/Bangkok Utd vs Chiangrai Utd.html"
+    },
+    {
+      "title": "Basaksehir vs Bursaspor",
+      "category_hint": "Turkey Cup 16:30",
+      "url": "http://www.fawanews.sc/Basaksehir vs Bursaspor.html"
+    },
+    {
+      "title": "Goa vs Mohun Bagan",
+      "category_hint": "India ISL League 15:00",
+      "url": "http://www.fawanews.sc/Goa vs Mohun Bagan.html"
+    },
+    {
+      "title": "India vs Sri Lanka",
+      "category_hint": "Cricket 15:00",
+      "url": "http://www.fawanews.sc/India vs Sri Lanka.html"
+    },
+    {
+      "title": "Jeddah vs Al Anwar",
+      "category_hint": "Saudi Division 1 16:20",
+      "url": "http://www.fawanews.sc/Jeddah vs Al Anwar.html"
+    },
+    {
+      "title": "Kasimpasa vs Malatya",
+      "category_hint": "Turkey Cup 14:30",
+      "url": "http://www.fawanews.sc/Kasimpasa vs Malatya.html"
+    },
+    {
+      "title": "South Africa W vs India W",
+      "category_hint": "Cricket 15:00",
+      "url": "http://www.fawanews.sc/South Africa W vs India W.html"
+    },
+    {
+      "title": "Sumqayit vs Kapaz",
+      "category_hint": "Azerbaijan Premier League 16:00",
+      "url": "http://www.fawanews.sc/Sumqayit vs Kapaz.html"
     },
     {
       "title": "Sydney Sixers vs Melbourne Renegades",
