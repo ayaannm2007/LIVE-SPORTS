@@ -2,87 +2,57 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 16,
+  "candidate_count": 10,
   "candidates": [
     {
-      "title": "Ajman vs Al Wasl",
-      "category_hint": "UAE League 16:35",
-      "url": "http://www.fawanews.sc/Ajman vs Al Wasl.html"
+      "title": "Air Force vs UTSA",
+      "category_hint": "NCAA American Football 23:30",
+      "url": "http://www.fawanews.sc/Air Force vs UTSA.html"
     },
     {
-      "title": "Al Ahli SC vs Al Nassr",
-      "category_hint": "Saudi Super Cup 17:00",
-      "url": "http://www.fawanews.sc/Al Ahli SC vs Al Nassr.html"
+      "title": "Arbroath vs Inverness",
+      "category_hint": "Scottish Championship 20:30",
+      "url": "http://www.fawanews.sc/Arbroath vs Inverness.html"
     },
     {
-      "title": "Al Masry vs El Gouna",
-      "category_hint": "Egypt Premier League 16:00",
-      "url": "http://www.fawanews.sc/Al Masry vs El Gouna.html"
+      "title": "Ayr vs Morton",
+      "category_hint": "Scottish Championship 20:45",
+      "url": "http://www.fawanews.sc/Ayr vs Morton.html"
     },
     {
-      "title": "Alanyaspor vs Trabzon FK",
-      "category_hint": "Turkey Cup 17:00",
-      "url": "http://www.fawanews.sc/Alanyaspor vs Trabzon FK.html"
+      "title": "Crvena Zvezda vs Baskonia",
+      "category_hint": "Basketball Euroleague 20:00",
+      "url": "http://www.fawanews.sc/Crvena Zvezda vs Baskonia.html"
     },
     {
-      "title": "Berkane vs Widad Temara",
-      "category_hint": "Morocco Botola Pro 17:00",
-      "url": "http://www.fawanews.sc/Berkane vs Widad Temara.html"
+      "title": "FAR Rabat vs Amal Tiznit",
+      "category_hint": "Morocco Botola Pro 21:00",
+      "url": "http://www.fawanews.sc/FAR Rabat vs Amal Tiznit.html"
     },
     {
-      "title": "Dubai vs Panathinaikos",
-      "category_hint": "Basketball Euroleague 17:00",
-      "url": "http://www.fawanews.sc/Dubai vs Panathinaikos.html"
+      "title": "Jacksonville State vs Louisiana-Lafayette",
+      "category_hint": "NCAA American Football 20:00",
+      "url": "http://www.fawanews.sc/Jacksonville State vs Louisiana-Lafayette.html"
     },
     {
-      "title": "Erzurumspor vs Antalyaspor",
-      "category_hint": "Turkey Cup 14:00",
-      "url": "http://www.fawanews.sc/Erzurumspor vs Antalyaspor.html"
+      "title": "Maccabi Tel Aviv vs Anadolu Efes",
+      "category_hint": "Basketball Euroleague 20:05",
+      "url": "http://www.fawanews.sc/Maccabi Tel Aviv vs Anadolu Efes.html"
     },
     {
-      "title": "Galatasaray vs Musspor",
-      "category_hint": "Turkey Cup 18:30",
-      "url": "http://www.fawanews.sc/Galatasaray vs Musspor.html"
+      "title": "Olimpia Milano vs Paris",
+      "category_hint": "Basketball Euroleague 20:30",
+      "url": "http://www.fawanews.sc/Olimpia Milano vs Paris.html"
     },
     {
-      "title": "Hajer vs Damac",
-      "category_hint": "Saudi Division 1 15:35",
-      "url": "http://www.fawanews.sc/Hajer vs Damac.html"
+      "title": "Tondela vs Benfica B",
+      "category_hint": "Portugal Liga 2 21:15",
+      "url": "http://www.fawanews.sc/Tondela vs Benfica B.html"
     },
     {
-      "title": "Hatta vs United FC",
-      "category_hint": "UAE League 13:50",
-      "url": "http://www.fawanews.sc/Hatta vs United FC.html"
-    },
-    {
-      "title": "Ittihad Kalba vs Bani Yas",
-      "category_hint": "UAE League 13:50",
-      "url": "http://www.fawanews.sc/Ittihad Kalba vs Bani Yas.html"
-    },
-    {
-      "title": "Karagumruk vs Rizespor",
-      "category_hint": "Turkey Cup 15:00",
-      "url": "http://www.fawanews.sc/Karagumruk vs Rizespor.html"
-    },
-    {
-      "title": "Kifisia vs Kalamata",
-      "category_hint": "Greece Cup 16:00",
-      "url": "http://www.fawanews.sc/Kifisia vs Kalamata.html"
-    },
-    {
-      "title": "OFI Crete vs Asteras Tripolis",
-      "category_hint": "Greece Cup 16:00",
-      "url": "http://www.fawanews.sc/OFI Crete vs Asteras Tripolis.html"
-    },
-    {
-      "title": "PAOK vs AEL Larissa",
-      "category_hint": "Greece Cup 14:00",
-      "url": "http://www.fawanews.sc/PAOK vs AEL Larissa.html"
-    },
-    {
-      "title": "Terengganu vs Kuching City FC",
-      "category_hint": "Malaysia Super League 14:00",
-      "url": "http://www.fawanews.sc/Terengganu vs Kuching City FC.html"
+      "title": "UConn Huskies vs Georgetown",
+      "category_hint": "NCAA Basketball 21:00",
+      "url": "http://www.fawanews.sc/UConn Huskies vs Georgetown.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
