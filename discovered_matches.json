@@ -2,8 +2,13 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 20,
+  "candidate_count": 23,
   "candidates": [
+    {
+      "title": "Adelaide Strikers vs Sydney Thunder",
+      "category_hint": "Cricket BBL 09:15",
+      "url": "http://www.fawanews.sc/Adelaide Strikers vs Sydney Thunder.html"
+    },
     {
       "title": "Anaheim Ducks vs Vegas Golden Knights",
       "category_hint": "NHL Hockey 01:00",
@@ -43,6 +48,11 @@
       "title": "Golden State Warriors vs Dallas Mavericks",
       "category_hint": "NBA Basketball 04:30",
       "url": "http://www.fawanews.sc/Golden State Warriors vs Dallas Mavericks.html"
+    },
+    {
+      "title": "Melbourne United vs Cairns Taipans",
+      "category_hint": "Basketball NBL 10:00",
+      "url": "http://www.fawanews.sc/Melbourne United vs Cairns Taipans.html"
     },
     {
       "title": "Minnesota Wild vs Los Angeles Kings",
@@ -88,6 +98,11 @@
       "title": "Tampa Bay Lightning vs St Louis Blues",
       "category_hint": "NHL Hockey 01:00",
       "url": "http://www.fawanews.sc/Tampa Bay Lightning vs St Louis Blues.html"
+    },
+    {
+      "title": "Townsville W vs Tasmania Jewels W",
+      "category_hint": "Basketball NBL 09:00",
+      "url": "http://www.fawanews.sc/Townsville W vs Tasmania Jewels W.html"
     },
     {
       "title": "Washington Huskies vs Arizona State",
