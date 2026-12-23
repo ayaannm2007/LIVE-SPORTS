@@ -2,27 +2,32 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 25,
+  "candidate_count": 20,
   "candidates": [
     {
-      "title": "Barnet vs Leicester City --- CH 2",
-      "category_hint": "English EFL Trophy 20:00",
-      "url": "http://www.fawanews.sc/Barnet vs Leicester City --- CH 2.html"
+      "title": "Anaheim Ducks vs Vegas Golden Knights",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Anaheim Ducks vs Vegas Golden Knights.html"
     },
     {
-      "title": "Barnet vs Leicester City",
-      "category_hint": "English EFL Trophy 20:00",
-      "url": "http://www.fawanews.sc/Barnet vs Leicester City.html"
+      "title": "Canada vs Sweden",
+      "category_hint": "Hockey Junior World Cup 00:00",
+      "url": "http://www.fawanews.sc/Canada vs Sweden.html"
     },
     {
-      "title": "Bayern Munchen vs Olympiacos --- CH 2",
-      "category_hint": "Basketball Euroleague 20:00",
-      "url": "http://www.fawanews.sc/Bayern Munchen vs Olympiacos --- CH 2.html"
+      "title": "Columbus Blue Jackets vs Montreal Canadiens",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Columbus Blue Jackets vs Montreal Canadiens.html"
     },
     {
-      "title": "Bayern Munchen vs Olympiacos",
-      "category_hint": "Basketball Euroleague 20:00",
-      "url": "http://www.fawanews.sc/Bayern Munchen vs Olympiacos.html"
+      "title": "Dallas Stars vs Calgary Flames",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Dallas Stars vs Calgary Flames.html"
+    },
+    {
+      "title": "Detroit Red Wings vs Toronto Maple Leafs",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Detroit Red Wings vs Toronto Maple Leafs.html"
     },
     {
       "title": "Georgia Southern vs Toledo",
@@ -30,104 +35,74 @@
       "url": "http://www.fawanews.sc/Georgia Southern vs Toledo.html"
     },
     {
-      "title": "Hapoel Tel Aviv vs Partizan --- CH 2",
-      "category_hint": "Basketball Euroleague 19:45",
-      "url": "http://www.fawanews.sc/Hapoel Tel Aviv vs Partizan --- CH 2.html"
+      "title": "Golden State Warriors vs Dallas Mavericks --- CH 2",
+      "category_hint": "NBA Basketball 04:30",
+      "url": "http://www.fawanews.sc/Golden State Warriors vs Dallas Mavericks --- CH 2.html"
     },
     {
-      "title": "Hapoel Tel Aviv vs Partizan",
-      "category_hint": "Basketball Euroleague 19:45",
-      "url": "http://www.fawanews.sc/Hapoel Tel Aviv vs Partizan.html"
+      "title": "Golden State Warriors vs Dallas Mavericks",
+      "category_hint": "NBA Basketball 04:30",
+      "url": "http://www.fawanews.sc/Golden State Warriors vs Dallas Mavericks.html"
     },
     {
-      "title": "Inter Milan vs Lazio --- CH 2",
-      "category_hint": "Coppa Italia 21:00",
-      "url": "http://www.fawanews.sc/Inter Milan vs Lazio --- CH 2.html"
+      "title": "Minnesota Wild vs Los Angeles Kings",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Minnesota Wild vs Los Angeles Kings.html"
     },
     {
-      "title": "Inter Milan vs Lazio",
-      "category_hint": "Coppa Italia 21:00",
-      "url": "http://www.fawanews.sc/Inter Milan vs Lazio.html"
+      "title": "Nashville Predators vs Winnipeg Jets",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Nashville Predators vs Winnipeg Jets.html"
     },
     {
-      "title": "Luton vs Crystal Palace U21 --- CH 2",
-      "category_hint": "English EFL Trophy 20:00",
-      "url": "http://www.fawanews.sc/Luton vs Crystal Palace U21 --- CH 2.html"
+      "title": "New York Islanders vs Boston Bruins",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/New York Islanders vs Boston Bruins.html"
     },
     {
-      "title": "Luton vs Crystal Palace U21",
-      "category_hint": "English EFL Trophy 20:00",
-      "url": "http://www.fawanews.sc/Luton vs Crystal Palace U21.html"
+      "title": "New York Rangers vs New Jersey Devils",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/New York Rangers vs New Jersey Devils.html"
     },
     {
-      "title": "Lyon-Villeurbanne vs Barcelona",
-      "category_hint": "Basketball Euroleague 20:00",
-      "url": "http://www.fawanews.sc/Lyon-Villeurbanne vs Barcelona.html"
+      "title": "Oklahoma City Thunder vs Detroit Pistons --- CH 2",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Oklahoma City Thunder vs Detroit Pistons --- CH 2.html"
     },
     {
-      "title": "Mansfield vs Leyton Orient --- CH 2",
-      "category_hint": "English League One 20:45",
-      "url": "http://www.fawanews.sc/Mansfield vs Leyton Orient --- CH 2.html"
+      "title": "Oklahoma City Thunder vs Detroit Pistons",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Oklahoma City Thunder vs Detroit Pistons.html"
     },
     {
-      "title": "Mansfield vs Leyton Orient",
-      "category_hint": "English League One 20:45",
-      "url": "http://www.fawanews.sc/Mansfield vs Leyton Orient.html"
+      "title": "Pittsburgh Penguins vs Buffalo Sabres",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Pittsburgh Penguins vs Buffalo Sabres.html"
     },
     {
-      "title": "Miami vs Delaware Fightin",
-      "category_hint": "NCAA American Football 20:00",
-      "url": "http://www.fawanews.sc/Miami vs Delaware Fightin.html"
+      "title": "Seattle Kraken vs San Jose Sharks",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Seattle Kraken vs San Jose Sharks.html"
     },
     {
-      "title": "Notts County vs Blackpool --- CH 2",
-      "category_hint": "English EFL Trophy 20:00",
-      "url": "http://www.fawanews.sc/Notts County vs Blackpool --- CH 2.html"
+      "title": "Tampa Bay Lightning vs St Louis Blues",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Tampa Bay Lightning vs St Louis Blues.html"
     },
     {
-      "title": "Notts County vs Blackpool",
-      "category_hint": "English EFL Trophy 20:00",
-      "url": "http://www.fawanews.sc/Notts County vs Blackpool.html"
+      "title": "Washington Huskies vs Arizona State",
+      "category_hint": "NCAA American Football 02:30",
+      "url": "http://www.fawanews.sc/Washington Huskies vs Arizona State.html"
     },
     {
-      "title": "Sporting Lisbon vs Estoril --- CH 2",
-      "category_hint": "Portugal Primeira Liga 21:45",
-      "url": "http://www.fawanews.sc/Sporting Lisbon vs Estoril --- CH 2.html"
+      "title": "Washington Wizards vs Toronto Raptors --- CH 2",
+      "category_hint": "NBA Basketball 01:00",
+      "url": "http://www.fawanews.sc/Washington Wizards vs Toronto Raptors --- CH 2.html"
     },
     {
-      "title": "Sporting Lisbon vs Estoril",
-      "category_hint": "Portugal Primeira Liga 21:45",
-      "url": "http://www.fawanews.sc/Sporting Lisbon vs Estoril.html"
-    },
-    {
-      "title": "Sportng Braga vs Academico Viseu --- CH 2",
-      "category_hint": "Portugal Primeira Liga 19:45",
-      "url": "http://www.fawanews.sc/Sportng Braga vs Academico Viseu --- CH 2.html"
-    },
-    {
-      "title": "Sportng Braga vs Academico Viseu",
-      "category_hint": "Portugal Primeira Liga 19:45",
-      "url": "http://www.fawanews.sc/Sportng Braga vs Academico Viseu.html"
-    },
-    {
-      "title": "Virtus Bologna vs Real Madrid --- CH 2",
-      "category_hint": "Basketball Euroleague 20:30",
-      "url": "http://www.fawanews.sc/Virtus Bologna vs Real Madrid --- CH 2.html"
-    },
-    {
-      "title": "Virtus Bologna vs Real Madrid",
-      "category_hint": "Basketball Euroleague 20:30",
-      "url": "http://www.fawanews.sc/Virtus Bologna vs Real Madrid.html"
-    },
-    {
-      "title": "Wycombe vs Arsenal U21 --- CH 2",
-      "category_hint": "English EFL Trophy 20:00",
-      "url": "http://www.fawanews.sc/Wycombe vs Arsenal U21 --- CH 2.html"
-    },
-    {
-      "title": "Wycombe vs Arsenal U21",
-      "category_hint": "English EFL Trophy 20:00",
-      "url": "http://www.fawanews.sc/Wycombe vs Arsenal U21.html"
+      "title": "Washington Wizards vs Toronto Raptors",
+      "category_hint": "NBA Basketball 01:00",
+      "url": "http://www.fawanews.sc/Washington Wizards vs Toronto Raptors.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
