@@ -2,122 +2,87 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 23,
+  "candidate_count": 16,
   "candidates": [
     {
-      "title": "Adelaide Strikers vs Sydney Thunder",
-      "category_hint": "Cricket BBL 09:15",
-      "url": "http://www.fawanews.sc/Adelaide Strikers vs Sydney Thunder.html"
+      "title": "Ajman vs Al Wasl",
+      "category_hint": "UAE League 16:35",
+      "url": "http://www.fawanews.sc/Ajman vs Al Wasl.html"
     },
     {
-      "title": "Anaheim Ducks vs Vegas Golden Knights",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Anaheim Ducks vs Vegas Golden Knights.html"
+      "title": "Al Ahli SC vs Al Nassr",
+      "category_hint": "Saudi Super Cup 17:00",
+      "url": "http://www.fawanews.sc/Al Ahli SC vs Al Nassr.html"
     },
     {
-      "title": "Canada vs Sweden",
-      "category_hint": "Hockey Junior World Cup 00:00",
-      "url": "http://www.fawanews.sc/Canada vs Sweden.html"
+      "title": "Al Masry vs El Gouna",
+      "category_hint": "Egypt Premier League 16:00",
+      "url": "http://www.fawanews.sc/Al Masry vs El Gouna.html"
     },
     {
-      "title": "Columbus Blue Jackets vs Montreal Canadiens",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Columbus Blue Jackets vs Montreal Canadiens.html"
+      "title": "Alanyaspor vs Trabzon FK",
+      "category_hint": "Turkey Cup 17:00",
+      "url": "http://www.fawanews.sc/Alanyaspor vs Trabzon FK.html"
     },
     {
-      "title": "Dallas Stars vs Calgary Flames",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Dallas Stars vs Calgary Flames.html"
+      "title": "Berkane vs Widad Temara",
+      "category_hint": "Morocco Botola Pro 17:00",
+      "url": "http://www.fawanews.sc/Berkane vs Widad Temara.html"
     },
     {
-      "title": "Detroit Red Wings vs Toronto Maple Leafs",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Detroit Red Wings vs Toronto Maple Leafs.html"
+      "title": "Dubai vs Panathinaikos",
+      "category_hint": "Basketball Euroleague 17:00",
+      "url": "http://www.fawanews.sc/Dubai vs Panathinaikos.html"
     },
     {
-      "title": "Georgia Southern vs Toledo",
-      "category_hint": "NCAA American Football 23:00",
-      "url": "http://www.fawanews.sc/Georgia Southern vs Toledo.html"
+      "title": "Erzurumspor vs Antalyaspor",
+      "category_hint": "Turkey Cup 14:00",
+      "url": "http://www.fawanews.sc/Erzurumspor vs Antalyaspor.html"
     },
     {
-      "title": "Golden State Warriors vs Dallas Mavericks --- CH 2",
-      "category_hint": "NBA Basketball 04:30",
-      "url": "http://www.fawanews.sc/Golden State Warriors vs Dallas Mavericks --- CH 2.html"
+      "title": "Galatasaray vs Musspor",
+      "category_hint": "Turkey Cup 18:30",
+      "url": "http://www.fawanews.sc/Galatasaray vs Musspor.html"
     },
     {
-      "title": "Golden State Warriors vs Dallas Mavericks",
-      "category_hint": "NBA Basketball 04:30",
-      "url": "http://www.fawanews.sc/Golden State Warriors vs Dallas Mavericks.html"
+      "title": "Hajer vs Damac",
+      "category_hint": "Saudi Division 1 15:35",
+      "url": "http://www.fawanews.sc/Hajer vs Damac.html"
     },
     {
-      "title": "Melbourne United vs Cairns Taipans",
-      "category_hint": "Basketball NBL 10:00",
-      "url": "http://www.fawanews.sc/Melbourne United vs Cairns Taipans.html"
+      "title": "Hatta vs United FC",
+      "category_hint": "UAE League 13:50",
+      "url": "http://www.fawanews.sc/Hatta vs United FC.html"
     },
     {
-      "title": "Minnesota Wild vs Los Angeles Kings",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Minnesota Wild vs Los Angeles Kings.html"
+      "title": "Ittihad Kalba vs Bani Yas",
+      "category_hint": "UAE League 13:50",
+      "url": "http://www.fawanews.sc/Ittihad Kalba vs Bani Yas.html"
     },
     {
-      "title": "Nashville Predators vs Winnipeg Jets",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Nashville Predators vs Winnipeg Jets.html"
+      "title": "Karagumruk vs Rizespor",
+      "category_hint": "Turkey Cup 15:00",
+      "url": "http://www.fawanews.sc/Karagumruk vs Rizespor.html"
     },
     {
-      "title": "New York Islanders vs Boston Bruins",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/New York Islanders vs Boston Bruins.html"
+      "title": "Kifisia vs Kalamata",
+      "category_hint": "Greece Cup 16:00",
+      "url": "http://www.fawanews.sc/Kifisia vs Kalamata.html"
     },
     {
-      "title": "New York Rangers vs New Jersey Devils",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/New York Rangers vs New Jersey Devils.html"
+      "title": "OFI Crete vs Asteras Tripolis",
+      "category_hint": "Greece Cup 16:00",
+      "url": "http://www.fawanews.sc/OFI Crete vs Asteras Tripolis.html"
     },
     {
-      "title": "Oklahoma City Thunder vs Detroit Pistons --- CH 2",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Oklahoma City Thunder vs Detroit Pistons --- CH 2.html"
+      "title": "PAOK vs AEL Larissa",
+      "category_hint": "Greece Cup 14:00",
+      "url": "http://www.fawanews.sc/PAOK vs AEL Larissa.html"
     },
     {
-      "title": "Oklahoma City Thunder vs Detroit Pistons",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Oklahoma City Thunder vs Detroit Pistons.html"
-    },
-    {
-      "title": "Pittsburgh Penguins vs Buffalo Sabres",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Pittsburgh Penguins vs Buffalo Sabres.html"
-    },
-    {
-      "title": "Seattle Kraken vs San Jose Sharks",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Seattle Kraken vs San Jose Sharks.html"
-    },
-    {
-      "title": "Tampa Bay Lightning vs St Louis Blues",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Tampa Bay Lightning vs St Louis Blues.html"
-    },
-    {
-      "title": "Townsville W vs Tasmania Jewels W",
-      "category_hint": "Basketball NBL 09:00",
-      "url": "http://www.fawanews.sc/Townsville W vs Tasmania Jewels W.html"
-    },
-    {
-      "title": "Washington Huskies vs Arizona State",
-      "category_hint": "NCAA American Football 02:30",
-      "url": "http://www.fawanews.sc/Washington Huskies vs Arizona State.html"
-    },
-    {
-      "title": "Washington Wizards vs Toronto Raptors --- CH 2",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Washington Wizards vs Toronto Raptors --- CH 2.html"
-    },
-    {
-      "title": "Washington Wizards vs Toronto Raptors",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Washington Wizards vs Toronto Raptors.html"
+      "title": "Terengganu vs Kuching City FC",
+      "category_hint": "Malaysia Super League 14:00",
+      "url": "http://www.fawanews.sc/Terengganu vs Kuching City FC.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
