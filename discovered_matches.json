@@ -2,22 +2,47 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 3,
+  "candidate_count": 8,
   "candidates": [
     {
-      "title": "Adelaide vs Perth",
-      "category_hint": "Basketball NBL 09:00",
-      "url": "http://www.fawanews.sc/Adelaide vs Perth.html"
+      "title": "Al Ittihad vs ZED",
+      "category_hint": "Egypt Premier League 16:00",
+      "url": "http://www.fawanews.sc/Al Ittihad vs ZED.html"
     },
     {
-      "title": "Borneo vs Arema FC",
-      "category_hint": "Indonesia Liga 1 09:30",
-      "url": "http://www.fawanews.sc/Borneo vs Arema FC.html"
+      "title": "Al Nasr vs Khorfakkan",
+      "category_hint": "UAE League 13:50",
+      "url": "http://www.fawanews.sc/Al Nasr vs Khorfakkan.html"
     },
     {
-      "title": "Melbourne Renegades vs Hobart Hurricanes",
-      "category_hint": "Cricket BBL 09:15",
-      "url": "http://www.fawanews.sc/Melbourne Renegades vs Hobart Hurricanes.html"
+      "title": "Al Sharjah vs Al Ain",
+      "category_hint": "UAE League 16:35",
+      "url": "http://www.fawanews.sc/Al Sharjah vs Al Ain.html"
+    },
+    {
+      "title": "Boxing Jack Paul vs Doumbe",
+      "category_hint": "Boxing --:--",
+      "url": "http://www.fawanews.sc/Boxing_Jack Paul vs Doumbe.html"
+    },
+    {
+      "title": "Goztepe vs Corum",
+      "category_hint": "Turkey Cup 15:00",
+      "url": "http://www.fawanews.sc/Goztepe vs Corum.html"
+    },
+    {
+      "title": "India vs Sri Lanka",
+      "category_hint": "Cricket 14:30",
+      "url": "http://www.fawanews.sc/India vs Sri Lanka.html"
+    },
+    {
+      "title": "Lamphun Warrior vs Ratchaburi",
+      "category_hint": "Thailand Thai league 1 13:00",
+      "url": "http://www.fawanews.sc/Lamphun Warrior vs Ratchaburi.html"
+    },
+    {
+      "title": "Trabzonspor vs Sebat Spor",
+      "category_hint": "Turkey Cup 17:00",
+      "url": "http://www.fawanews.sc/Trabzonspor vs Sebat Spor.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
