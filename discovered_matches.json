@@ -2,17 +2,12 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 12,
+  "candidate_count": 6,
   "candidates": [
     {
-      "title": "Al Ittifaq vs Aali Club",
-      "category_hint": "Bahrain Premier League 16:00",
-      "url": "http://www.fawanews.sc/Al Ittifaq vs Aali Club.html"
-    },
-    {
-      "title": "Al Minaa Basra vs Al Golan",
-      "category_hint": "Iraq Stars League 16:00",
-      "url": "http://www.fawanews.sc/Al Minaa Basra vs Al Golan.html"
+      "title": "Boston Celtics vs Miami Heat --- CH 2",
+      "category_hint": "NBA Basketball 20:30",
+      "url": "http://www.fawanews.sc/Boston Celtics vs Miami Heat --- CH 2.html"
     },
     {
       "title": "Boston Celtics vs Miami Heat",
@@ -20,9 +15,9 @@
       "url": "http://www.fawanews.sc/Boston Celtics vs Miami Heat.html"
     },
     {
-      "title": "Kawkab Marrakech vs FUS Rabat",
-      "category_hint": "Morocco Botola Pro 17:00",
-      "url": "http://www.fawanews.sc/Kawkab Marrakech vs FUS Rabat.html"
+      "title": "Los Angeles Lakers vs Philadelphia 76ers --- CH 2",
+      "category_hint": "NBA Basketball 23:00",
+      "url": "http://www.fawanews.sc/Los Angeles Lakers vs Philadelphia 76ers --- CH 2.html"
     },
     {
       "title": "Los Angeles Lakers vs Philadelphia 76ers",
@@ -30,39 +25,14 @@
       "url": "http://www.fawanews.sc/Los Angeles Lakers vs Philadelphia 76ers.html"
     },
     {
-      "title": "Manama Club vs Al Najma",
-      "category_hint": "Bahrain Premier League 16:00",
-      "url": "http://www.fawanews.sc/Manama Club vs Al Najma.html"
-    },
-    {
-      "title": "NFL Chicago Bears vs Green Bay Packers",
-      "category_hint": "NFL American Football 19:00",
-      "url": "http://www.fawanews.sc/NFL_Chicago Bears vs Green Bay Packers.html"
-    },
-    {
       "title": "NFL Denver Broncos vs Buffalo Bills",
       "category_hint": "NFL American Football 22:30",
       "url": "http://www.fawanews.sc/NFL_Denver Broncos vs Buffalo Bills.html"
     },
     {
-      "title": "New York Knicks vs San Antonio Spurs --- CH 2",
-      "category_hint": "NBA Basketball 18:00",
-      "url": "http://www.fawanews.sc/New York Knicks vs San Antonio Spurs --- CH 2.html"
-    },
-    {
-      "title": "New York Knicks vs San Antonio Spurs",
-      "category_hint": "NBA Basketball 18:00",
-      "url": "http://www.fawanews.sc/New York Knicks vs San Antonio Spurs.html"
-    },
-    {
-      "title": "Shabab Al Ahli Dubai vs Al Wahda",
-      "category_hint": "UAE League 16:35",
-      "url": "http://www.fawanews.sc/Shabab Al Ahli Dubai vs Al Wahda.html"
-    },
-    {
-      "title": "USM Alger vs MC Alger",
-      "category_hint": "Algeria Ligue 1 18:00",
-      "url": "http://www.fawanews.sc/USM Alger vs MC Alger.html"
+      "title": "NFL Denver Broncos vs Buffalo Bills 2",
+      "category_hint": "NFL American Football 22:30",
+      "url": "http://www.fawanews.sc/NFL_Denver Broncos vs Buffalo Bills_2.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
