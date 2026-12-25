@@ -2,42 +2,22 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 8,
+  "candidate_count": 4,
   "candidates": [
     {
-      "title": "Besiktas vs Eskisehirspor",
-      "category_hint": "Turkey Cup 18:30",
-      "url": "http://www.fawanews.sc/Besiktas vs Eskisehirspor.html"
+      "title": "NFL Philadelphia Eagles vs Houston Texans",
+      "category_hint": "NFL American Football 02:15",
+      "url": "http://www.fawanews.sc/NFL_Philadelphia Eagles vs Houston Texans.html"
     },
     {
-      "title": "Boxing Jake Paul vs Doumbe",
-      "category_hint": "Boxing --:--",
-      "url": "http://www.fawanews.sc/Boxing_Jake Paul vs Doumbe.html"
+      "title": "NFL Philadelphia Eagles vs Houston Texans 2",
+      "category_hint": "NFL American Football 02:15",
+      "url": "http://www.fawanews.sc/NFL_Philadelphia Eagles vs Houston Texans_2.html"
     },
     {
-      "title": "Ceramica Cleopatra vs Al Ahly",
-      "category_hint": "Egypt Premier League 19:00",
-      "url": "http://www.fawanews.sc/Ceramica Cleopatra vs Al Ahly.html"
-    },
-    {
-      "title": "Dodoma Jiji vs Young Africans",
-      "category_hint": "Tanzania Ligi Kuu Bara 18:30",
-      "url": "http://www.fawanews.sc/Dodoma Jiji vs Young Africans.html"
-    },
-    {
-      "title": "Petrojet vs Modern Sport",
-      "category_hint": "Egypt Premier League 19:00",
-      "url": "http://www.fawanews.sc/Petrojet vs Modern Sport.html"
-    },
-    {
-      "title": "Raja Casablanca vs Wydad AC",
-      "category_hint": "Morocco Botola Pro 19:00",
-      "url": "http://www.fawanews.sc/Raja Casablanca vs Wydad AC.html"
-    },
-    {
-      "title": "Trabzonspor vs Sebat Spor",
-      "category_hint": "Turkey Cup 17:00",
-      "url": "http://www.fawanews.sc/Trabzonspor vs Sebat Spor.html"
+      "title": "San Diego State vs UNLV",
+      "category_hint": "NCAA American Football 01:00",
+      "url": "http://www.fawanews.sc/San Diego State vs UNLV.html"
     },
     {
       "title": "Tulane vs Wyoming",
