@@ -2,37 +2,42 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 6,
+  "candidate_count": 7,
   "candidates": [
     {
-      "title": "Boston Celtics vs Miami Heat --- CH 2",
-      "category_hint": "NBA Basketball 20:30",
-      "url": "http://www.fawanews.sc/Boston Celtics vs Miami Heat --- CH 2.html"
+      "title": "Australia vs New Zealand",
+      "category_hint": "Cricket 00:30",
+      "url": "http://www.fawanews.sc/Australia vs New Zealand.html"
     },
     {
-      "title": "Boston Celtics vs Miami Heat",
-      "category_hint": "NBA Basketball 20:30",
-      "url": "http://www.fawanews.sc/Boston Celtics vs Miami Heat.html"
+      "title": "Golden State Warriors vs Denver Nuggets --- CH 2",
+      "category_hint": "NBA Basketball 04:30",
+      "url": "http://www.fawanews.sc/Golden State Warriors vs Denver Nuggets --- CH 2.html"
     },
     {
-      "title": "Los Angeles Lakers vs Philadelphia 76ers --- CH 2",
-      "category_hint": "NBA Basketball 23:00",
-      "url": "http://www.fawanews.sc/Los Angeles Lakers vs Philadelphia 76ers --- CH 2.html"
+      "title": "Golden State Warriors vs Denver Nuggets",
+      "category_hint": "NBA Basketball 04:30",
+      "url": "http://www.fawanews.sc/Golden State Warriors vs Denver Nuggets.html"
     },
     {
-      "title": "Los Angeles Lakers vs Philadelphia 76ers",
-      "category_hint": "NBA Basketball 23:00",
-      "url": "http://www.fawanews.sc/Los Angeles Lakers vs Philadelphia 76ers.html"
+      "title": "Minnesota Timberwolves vs Oklahoma City Thunder --- CH 2",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Minnesota Timberwolves vs Oklahoma City Thunder --- CH 2.html"
     },
     {
-      "title": "NFL Denver Broncos vs Buffalo Bills",
-      "category_hint": "NFL American Football 22:30",
-      "url": "http://www.fawanews.sc/NFL_Denver Broncos vs Buffalo Bills.html"
+      "title": "Minnesota Timberwolves vs Oklahoma City Thunder",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Minnesota Timberwolves vs Oklahoma City Thunder.html"
     },
     {
-      "title": "NFL Denver Broncos vs Buffalo Bills 2",
-      "category_hint": "NFL American Football 22:30",
-      "url": "http://www.fawanews.sc/NFL_Denver Broncos vs Buffalo Bills_2.html"
+      "title": "NFL Seattle Seahawks vs Los Angeles Rams",
+      "category_hint": "NFL American Football 02:15",
+      "url": "http://www.fawanews.sc/NFL_Seattle Seahawks vs Los Angeles Rams.html"
+    },
+    {
+      "title": "NFL Seattle Seahawks vs Los Angeles Rams 2",
+      "category_hint": "NFL American Football 02:15",
+      "url": "http://www.fawanews.sc/NFL_Seattle Seahawks vs Los Angeles Rams_2.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
