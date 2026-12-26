@@ -2,42 +2,27 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 7,
+  "candidate_count": 4,
   "candidates": [
     {
-      "title": "Australia vs New Zealand",
-      "category_hint": "Cricket 00:30",
-      "url": "http://www.fawanews.sc/Australia vs New Zealand.html"
+      "title": "South Africa vs England",
+      "category_hint": "Cricket 09:00",
+      "url": "http://www.fawanews.sc/South Africa vs England.html"
     },
     {
-      "title": "Golden State Warriors vs Denver Nuggets --- CH 2",
-      "category_hint": "NBA Basketball 04:30",
-      "url": "http://www.fawanews.sc/Golden State Warriors vs Denver Nuggets --- CH 2.html"
+      "title": "Sydney Sixers vs Brisbane Heat",
+      "category_hint": "Cricket BBL 08:00",
+      "url": "http://www.fawanews.sc/Sydney Sixers vs Brisbane Heat.html"
     },
     {
-      "title": "Golden State Warriors vs Denver Nuggets",
-      "category_hint": "NBA Basketball 04:30",
-      "url": "http://www.fawanews.sc/Golden State Warriors vs Denver Nuggets.html"
+      "title": "Tasmania JackJumpers vs South East Melbourne",
+      "category_hint": "Basketball NBL 09:30",
+      "url": "http://www.fawanews.sc/Tasmania JackJumpers vs South East Melbourne.html"
     },
     {
-      "title": "Minnesota Timberwolves vs Oklahoma City Thunder --- CH 2",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Minnesota Timberwolves vs Oklahoma City Thunder --- CH 2.html"
-    },
-    {
-      "title": "Minnesota Timberwolves vs Oklahoma City Thunder",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Minnesota Timberwolves vs Oklahoma City Thunder.html"
-    },
-    {
-      "title": "NFL Seattle Seahawks vs Los Angeles Rams",
-      "category_hint": "NFL American Football 02:15",
-      "url": "http://www.fawanews.sc/NFL_Seattle Seahawks vs Los Angeles Rams.html"
-    },
-    {
-      "title": "NFL Seattle Seahawks vs Los Angeles Rams 2",
-      "category_hint": "NFL American Football 02:15",
-      "url": "http://www.fawanews.sc/NFL_Seattle Seahawks vs Los Angeles Rams_2.html"
+      "title": "WS Wanderers vs Newcastle Jets",
+      "category_hint": "Australia A-League 09:40",
+      "url": "http://www.fawanews.sc/WS Wanderers vs Newcastle Jets.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
