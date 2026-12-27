@@ -2,27 +2,207 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 4,
+  "candidate_count": 40,
   "candidates": [
     {
-      "title": "Adelaide United vs Central Coast Mariners",
-      "category_hint": "Australia A-League 10:00",
-      "url": "http://www.fawanews.sc/Adelaide United vs Central Coast Mariners.html"
+      "title": "AIK vs Leksand",
+      "category_hint": "Sweden HockeyAllsvenskan 18:00",
+      "url": "http://www.fawanews.sc/AIK vs Leksand.html"
     },
     {
-      "title": "Melbourne City vs Auckland FC",
-      "category_hint": "Australia A-League 08:00",
-      "url": "http://www.fawanews.sc/Melbourne City vs Auckland FC.html"
+      "title": "Al Nassr vs Al Wasl --- CH 2",
+      "category_hint": "AFC Champions League 17:00",
+      "url": "http://www.fawanews.sc/Al Nassr vs Al Wasl --- CH 2.html"
     },
     {
-      "title": "South Africa vs England",
-      "category_hint": "Cricket 08:30",
-      "url": "http://www.fawanews.sc/South Africa vs England.html"
+      "title": "Al Nassr vs Al Wasl",
+      "category_hint": "AFC Champions League 17:00",
+      "url": "http://www.fawanews.sc/Al Nassr vs Al Wasl.html"
     },
     {
-      "title": "Sydney Thunder vs Melbourne Renegades",
-      "category_hint": "Cricket BBL 09:15",
-      "url": "http://www.fawanews.sc/Sydney Thunder vs Melbourne Renegades.html"
+      "title": "Amal Tiznit vs Raja Casablanca",
+      "category_hint": "Morocco Botola Pro 17:00",
+      "url": "http://www.fawanews.sc/Amal Tiznit vs Raja Casablanca.html"
+    },
+    {
+      "title": "Bath vs Leicester Tigers",
+      "category_hint": "English Premiership Rugby 18:30",
+      "url": "http://www.fawanews.sc/Bath vs Leicester Tigers.html"
+    },
+    {
+      "title": "Castres Olympique vs Bordeaux Begles",
+      "category_hint": "France Rugby Top14 16:00",
+      "url": "http://www.fawanews.sc/Castres Olympique vs Bordeaux Begles.html"
+    },
+    {
+      "title": "Cesena vs Pisa",
+      "category_hint": "Italy Serie B 17:15",
+      "url": "http://www.fawanews.sc/Cesena vs Pisa.html"
+    },
+    {
+      "title": "Edinburgh vs Glasgow Warriors",
+      "category_hint": "United Rugby Championship 16:00",
+      "url": "http://www.fawanews.sc/Edinburgh vs Glasgow Warriors.html"
+    },
+    {
+      "title": "Enppi vs National Bank Egypt",
+      "category_hint": "Egypt Premier League 16:00",
+      "url": "http://www.fawanews.sc/Enppi vs National Bank Egypt.html"
+    },
+    {
+      "title": "Exeter Chiefs vs Saracens",
+      "category_hint": "English Premiership Rugby 16:05",
+      "url": "http://www.fawanews.sc/Exeter Chiefs vs Saracens.html"
+    },
+    {
+      "title": "Felgueiras vs Academica",
+      "category_hint": "Portugal Liga 2 19:00",
+      "url": "http://www.fawanews.sc/Felgueiras vs Academica.html"
+    },
+    {
+      "title": "Genk vs Lommel SK",
+      "category_hint": "Belgium Pro League 16:00",
+      "url": "http://www.fawanews.sc/Genk vs Lommel SK.html"
+    },
+    {
+      "title": "Gent vs Royal Antwerp",
+      "category_hint": "Belgium Pro League 18:30",
+      "url": "http://www.fawanews.sc/Gent vs Royal Antwerp.html"
+    },
+    {
+      "title": "Hapoel Tel Aviv vs Maccabi Tel Aviv",
+      "category_hint": "Israel State Cup 19:00",
+      "url": "http://www.fawanews.sc/Hapoel Tel Aviv vs Maccabi Tel Aviv.html"
+    },
+    {
+      "title": "India vs Sri Lanka",
+      "category_hint": "Cricket 14:30",
+      "url": "http://www.fawanews.sc/India vs Sri Lanka.html"
+    },
+    {
+      "title": "KV Mechelen vs Zulte Waregem",
+      "category_hint": "Belgium Pro League 19:15",
+      "url": "http://www.fawanews.sc/KV Mechelen vs Zulte Waregem.html"
+    },
+    {
+      "title": "Kalmar vs Vimmerby",
+      "category_hint": "Sweden HockeyAllsvenskan 18:00",
+      "url": "http://www.fawanews.sc/Kalmar vs Vimmerby.html"
+    },
+    {
+      "title": "Latvia U20 vs Czech Republic U20",
+      "category_hint": "Hockey World Cup U20 19:00",
+      "url": "http://www.fawanews.sc/Latvia U20 vs Czech Republic U20.html"
+    },
+    {
+      "title": "Manchester United vs Nottingham Forest --- CH 2",
+      "category_hint": "English Premier League 17:30",
+      "url": "http://www.fawanews.sc/Manchester United vs Nottingham Forest --- CH 2.html"
+    },
+    {
+      "title": "Manchester United vs Nottingham Forest1",
+      "category_hint": "English Premier League 17:30",
+      "url": "http://www.fawanews.sc/Manchester United vs Nottingham Forest1.html"
+    },
+    {
+      "title": "Modo vs Ostersund",
+      "category_hint": "Sweden HockeyAllsvenskan 18:00",
+      "url": "http://www.fawanews.sc/Modo vs Ostersund.html"
+    },
+    {
+      "title": "Montpellier vs Aviron Bayonnais",
+      "category_hint": "France Rugby Top14 16:00",
+      "url": "http://www.fawanews.sc/Montpellier vs Aviron Bayonnais.html"
+    },
+    {
+      "title": "Mora vs BIK Karlskoga",
+      "category_hint": "Sweden HockeyAllsvenskan 18:00",
+      "url": "http://www.fawanews.sc/Mora vs BIK Karlskoga.html"
+    },
+    {
+      "title": "NFL Atlanta Falcons vs Tampa Bay Buccaneers",
+      "category_hint": "NFL American Football 19:00",
+      "url": "http://www.fawanews.sc/NFL_Atlanta Falcons vs Tampa Bay Buccaneers.html"
+    },
+    {
+      "title": "NFL Baltimore Ravens vs Cleveland Browns",
+      "category_hint": "NFL American Football 19:00",
+      "url": "http://www.fawanews.sc/NFL_Baltimore Ravens vs Cleveland Browns.html"
+    },
+    {
+      "title": "NFL Miami Dolphins vs Los Angeles Chargers",
+      "category_hint": "NFL American Football 19:00",
+      "url": "http://www.fawanews.sc/NFL_Miami Dolphins vs Los Angeles Chargers.html"
+    },
+    {
+      "title": "NFL New Orleans Saints vs Arizona Cardinals",
+      "category_hint": "NFL American Football 19:00",
+      "url": "http://www.fawanews.sc/NFL_New Orleans Saints vs Arizona Cardinals.html"
+    },
+    {
+      "title": "NFL New York Jets vs New England Patriots",
+      "category_hint": "NFL American Football 19:00",
+      "url": "http://www.fawanews.sc/NFL_New York Jets vs New England Patriots.html"
+    },
+    {
+      "title": "NFL Pittsburgh Steelers vs Carolina Panthers",
+      "category_hint": "NFL American Football 19:00",
+      "url": "http://www.fawanews.sc/NFL_Pittsburgh Steelers vs Carolina Panthers.html"
+    },
+    {
+      "title": "PAOK vs Panathinaikos",
+      "category_hint": "Basketball Greece League 16:30",
+      "url": "http://www.fawanews.sc/PAOK vs Panathinaikos.html"
+    },
+    {
+      "title": "Promitheas vs AEK Athens",
+      "category_hint": "Basketball Greece League 18:30",
+      "url": "http://www.fawanews.sc/Promitheas vs AEK Athens.html"
+    },
+    {
+      "title": "Pyramids vs Zamalek",
+      "category_hint": "Egypt Premier League 19:00",
+      "url": "http://www.fawanews.sc/Pyramids vs Zamalek.html"
+    },
+    {
+      "title": "Racing 92 vs Stade Francais Paris",
+      "category_hint": "France Rugby Top14 18:05",
+      "url": "http://www.fawanews.sc/Racing 92 vs Stade Francais Paris.html"
+    },
+    {
+      "title": "Sampdoria vs Verona",
+      "category_hint": "Italy Serie B 19:30",
+      "url": "http://www.fawanews.sc/Sampdoria vs Verona.html"
+    },
+    {
+      "title": "Santa Clara vs Estrela Estrela",
+      "category_hint": "Portugal Primeira Liga 16:30",
+      "url": "http://www.fawanews.sc/Santa Clara vs Estrela Estrela.html"
+    },
+    {
+      "title": "USA Perpignan vs Lyon",
+      "category_hint": "France Rugby Top14 16:00",
+      "url": "http://www.fawanews.sc/USA Perpignan vs Lyon.html"
+    },
+    {
+      "title": "Ulster vs Connacht",
+      "category_hint": "United Rugby Championship 18:30",
+      "url": "http://www.fawanews.sc/Ulster vs Connacht.html"
+    },
+    {
+      "title": "Vannes vs Stade Rochelais",
+      "category_hint": "France Rugby Top14 16:00",
+      "url": "http://www.fawanews.sc/Vannes vs Stade Rochelais.html"
+    },
+    {
+      "title": "Widad Temara vs IR Tanger",
+      "category_hint": "Morocco Botola Pro 19:00",
+      "url": "http://www.fawanews.sc/Widad Temara vs IR Tanger.html"
+    },
+    {
+      "title": "Wydad AC vs Hassania Agadir",
+      "category_hint": "Morocco Botola Pro 19:00",
+      "url": "http://www.fawanews.sc/Wydad AC vs Hassania Agadir.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
