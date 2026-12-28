@@ -2,32 +2,87 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 5,
+  "candidate_count": 16,
   "candidates": [
     {
-      "title": "Arema FC vs Persita",
-      "category_hint": "Indonesia Liga 1 09:30",
-      "url": "http://www.fawanews.sc/Arema FC vs Persita.html"
+      "title": "Al Ahly vs Al Ittihad",
+      "category_hint": "Egypt Premier League 19:00",
+      "url": "http://www.fawanews.sc/Al Ahly vs Al Ittihad.html"
     },
     {
-      "title": "Brisbane Heat vs Adelaide Strikers",
-      "category_hint": "Cricket BBL 09:15",
-      "url": "http://www.fawanews.sc/Brisbane Heat vs Adelaide Strikers.html"
+      "title": "Al Qanah vs Petrojet",
+      "category_hint": "Egypt Premier League 19:00",
+      "url": "http://www.fawanews.sc/Al Qanah vs Petrojet.html"
     },
     {
-      "title": "South Africa vs England 2",
-      "category_hint": "Cricket 08:30",
-      "url": "http://www.fawanews.sc/South Africa vs England_2.html"
+      "title": "Arizona vs Duke",
+      "category_hint": "NCAA American Football 23:00",
+      "url": "http://www.fawanews.sc/Arizona vs Duke.html"
     },
     {
-      "title": "Sydney FC vs Macarthur FC",
-      "category_hint": "Australia A-League 09:00",
-      "url": "http://www.fawanews.sc/Sydney FC vs Macarthur FC.html"
+      "title": "Djurgarden vs HV 71",
+      "category_hint": "Sweden Hockey SHL 19:00",
+      "url": "http://www.fawanews.sc/Djurgarden vs HV 71.html"
     },
     {
-      "title": "WS Wanderers W vs Canberra W",
-      "category_hint": "Australia A-League 07:00",
-      "url": "http://www.fawanews.sc/WS Wanderers W vs Canberra W.html"
+      "title": "FC Porto vs Nacional",
+      "category_hint": "Portugal Primeira Liga 21:45",
+      "url": "http://www.fawanews.sc/FC Porto vs Nacional.html"
+    },
+    {
+      "title": "Gil Vicente vs Arouca",
+      "category_hint": "Portugal Primeira Liga 19:45",
+      "url": "http://www.fawanews.sc/Gil Vicente vs Arouca.html"
+    },
+    {
+      "title": "Harlequins vs Northampton Saints",
+      "category_hint": "English Premiership Rugby 18:00",
+      "url": "http://www.fawanews.sc/Harlequins vs Northampton Saints.html"
+    },
+    {
+      "title": "IF Bjorkloven vs Malmo",
+      "category_hint": "Sweden Hockey SHL 19:00",
+      "url": "http://www.fawanews.sc/IF Bjorkloven vs Malmo.html"
+    },
+    {
+      "title": "Linkoping vs Lulea",
+      "category_hint": "Sweden Hockey SHL 19:00",
+      "url": "http://www.fawanews.sc/Linkoping vs Lulea.html"
+    },
+    {
+      "title": "Maritimo vs Sporting Braga",
+      "category_hint": "Portugal Primeira Liga 19:00",
+      "url": "http://www.fawanews.sc/Maritimo vs Sporting Braga.html"
+    },
+    {
+      "title": "Minnesota Wild vs Vegas Golden Knights",
+      "category_hint": "NHL Hockey 20:00",
+      "url": "http://www.fawanews.sc/Minnesota Wild vs Vegas Golden Knights.html"
+    },
+    {
+      "title": "Rogle vs Farjestad",
+      "category_hint": "Sweden Hockey SHL 19:00",
+      "url": "http://www.fawanews.sc/Rogle vs Farjestad.html"
+    },
+    {
+      "title": "Slovakia U20 vs USA U20",
+      "category_hint": "Hockey World Cup U20 21:30",
+      "url": "http://www.fawanews.sc/Slovakia U20 vs USA U20.html"
+    },
+    {
+      "title": "Timra vs Skelleftea",
+      "category_hint": "Sweden Hockey SHL 19:00",
+      "url": "http://www.fawanews.sc/Timra vs Skelleftea.html"
+    },
+    {
+      "title": "Vaxjo vs Brynas",
+      "category_hint": "Sweden Hockey SHL 19:00",
+      "url": "http://www.fawanews.sc/Vaxjo vs Brynas.html"
+    },
+    {
+      "title": "Virginia Tech vs Army",
+      "category_hint": "NCAA American Football 20:00",
+      "url": "http://www.fawanews.sc/Virginia Tech vs Army.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
