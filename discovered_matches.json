@@ -2,87 +2,117 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 16,
+  "candidate_count": 22,
   "candidates": [
-    {
-      "title": "Al Ahly vs Al Ittihad",
-      "category_hint": "Egypt Premier League 19:00",
-      "url": "http://www.fawanews.sc/Al Ahly vs Al Ittihad.html"
-    },
-    {
-      "title": "Al Qanah vs Petrojet",
-      "category_hint": "Egypt Premier League 19:00",
-      "url": "http://www.fawanews.sc/Al Qanah vs Petrojet.html"
-    },
     {
       "title": "Arizona vs Duke",
       "category_hint": "NCAA American Football 23:00",
       "url": "http://www.fawanews.sc/Arizona vs Duke.html"
     },
     {
-      "title": "Djurgarden vs HV 71",
-      "category_hint": "Sweden Hockey SHL 19:00",
-      "url": "http://www.fawanews.sc/Djurgarden vs HV 71.html"
+      "title": "Australia vs New Zealand 2",
+      "category_hint": "Cricket 00:30",
+      "url": "http://www.fawanews.sc/Australia vs New Zealand_2.html"
     },
     {
-      "title": "FC Porto vs Nacional",
-      "category_hint": "Portugal Primeira Liga 21:45",
-      "url": "http://www.fawanews.sc/FC Porto vs Nacional.html"
+      "title": "Boston Celtics vs Cleveland Cavaliers --- CH 2",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Boston Celtics vs Cleveland Cavaliers --- CH 2.html"
     },
     {
-      "title": "Gil Vicente vs Arouca",
-      "category_hint": "Portugal Primeira Liga 19:45",
-      "url": "http://www.fawanews.sc/Gil Vicente vs Arouca.html"
+      "title": "Boston Celtics vs Cleveland Cavaliers",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Boston Celtics vs Cleveland Cavaliers.html"
     },
     {
-      "title": "Harlequins vs Northampton Saints",
-      "category_hint": "English Premiership Rugby 18:00",
-      "url": "http://www.fawanews.sc/Harlequins vs Northampton Saints.html"
+      "title": "Buffalo Sabres vs Detroit Red Wings",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Buffalo Sabres vs Detroit Red Wings.html"
     },
     {
-      "title": "IF Bjorkloven vs Malmo",
-      "category_hint": "Sweden Hockey SHL 19:00",
-      "url": "http://www.fawanews.sc/IF Bjorkloven vs Malmo.html"
+      "title": "Canada U20 vs Latvia U20 --- CH 2",
+      "category_hint": "Hockey World Cup U20 00:00",
+      "url": "http://www.fawanews.sc/Canada U20 vs Latvia U20 --- CH 2.html"
     },
     {
-      "title": "Linkoping vs Lulea",
-      "category_hint": "Sweden Hockey SHL 19:00",
-      "url": "http://www.fawanews.sc/Linkoping vs Lulea.html"
+      "title": "Canada U20 vs Latvia U20",
+      "category_hint": "Hockey World Cup U20 00:00",
+      "url": "http://www.fawanews.sc/Canada U20 vs Latvia U20.html"
     },
     {
-      "title": "Maritimo vs Sporting Braga",
-      "category_hint": "Portugal Primeira Liga 19:00",
-      "url": "http://www.fawanews.sc/Maritimo vs Sporting Braga.html"
+      "title": "Carolina Hurricanes vs Tampa Bay Lightning",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Carolina Hurricanes vs Tampa Bay Lightning.html"
     },
     {
-      "title": "Minnesota Wild vs Vegas Golden Knights",
-      "category_hint": "NHL Hockey 20:00",
-      "url": "http://www.fawanews.sc/Minnesota Wild vs Vegas Golden Knights.html"
+      "title": "Denver Nuggets vs Minnesota Timberwolves --- CH 2",
+      "category_hint": "NBA Basketball 04:30",
+      "url": "http://www.fawanews.sc/Denver Nuggets vs Minnesota Timberwolves --- CH 2.html"
     },
     {
-      "title": "Rogle vs Farjestad",
-      "category_hint": "Sweden Hockey SHL 19:00",
-      "url": "http://www.fawanews.sc/Rogle vs Farjestad.html"
+      "title": "Denver Nuggets vs Minnesota Timberwolves",
+      "category_hint": "NBA Basketball 04:30",
+      "url": "http://www.fawanews.sc/Denver Nuggets vs Minnesota Timberwolves.html"
     },
     {
-      "title": "Slovakia U20 vs USA U20",
-      "category_hint": "Hockey World Cup U20 21:30",
-      "url": "http://www.fawanews.sc/Slovakia U20 vs USA U20.html"
+      "title": "Florida Panthers vs Nashville Predators",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Florida Panthers vs Nashville Predators.html"
     },
     {
-      "title": "Timra vs Skelleftea",
-      "category_hint": "Sweden Hockey SHL 19:00",
-      "url": "http://www.fawanews.sc/Timra vs Skelleftea.html"
+      "title": "NFL Detroit Lions vs New York Giants",
+      "category_hint": "NFL American Football 02:15",
+      "url": "http://www.fawanews.sc/NFL_Detroit Lions vs New York Giants.html"
     },
     {
-      "title": "Vaxjo vs Brynas",
-      "category_hint": "Sweden Hockey SHL 19:00",
-      "url": "http://www.fawanews.sc/Vaxjo vs Brynas.html"
+      "title": "NFL Detroit Lions vs New York Giants 2",
+      "category_hint": "NFL American Football 02:15",
+      "url": "http://www.fawanews.sc/NFL_Detroit Lions vs New York Giants_2.html"
     },
     {
-      "title": "Virginia Tech vs Army",
-      "category_hint": "NCAA American Football 20:00",
-      "url": "http://www.fawanews.sc/Virginia Tech vs Army.html"
+      "title": "NFL Detroit Lions vs New York Giants 3",
+      "category_hint": "NFL American Football 02:15",
+      "url": "http://www.fawanews.sc/NFL_Detroit Lions vs New York Giants_3.html"
+    },
+    {
+      "title": "Phoenix Suns vs Golden State Warriors --- CH 2",
+      "category_hint": "NBA Basketball 03:00",
+      "url": "http://www.fawanews.sc/Phoenix Suns vs Golden State Warriors --- CH 2.html"
+    },
+    {
+      "title": "Phoenix Suns vs Golden State Warriors",
+      "category_hint": "NBA Basketball 03:00",
+      "url": "http://www.fawanews.sc/Phoenix Suns vs Golden State Warriors.html"
+    },
+    {
+      "title": "South Africa vs England 2",
+      "category_hint": "Cricket 08:30",
+      "url": "http://www.fawanews.sc/South Africa vs England_2.html"
+    },
+    {
+      "title": "Toronto Raptors vs New Orleans Pelicans --- CH 2",
+      "category_hint": "NBA Basketball 01:00",
+      "url": "http://www.fawanews.sc/Toronto Raptors vs New Orleans Pelicans --- CH 2.html"
+    },
+    {
+      "title": "Toronto Raptors vs New Orleans Pelicans",
+      "category_hint": "NBA Basketball 01:00",
+      "url": "http://www.fawanews.sc/Toronto Raptors vs New Orleans Pelicans.html"
+    },
+    {
+      "title": "Vancouver Canucks vs Los Angeles Kings",
+      "category_hint": "NHL Hockey 03:30",
+      "url": "http://www.fawanews.sc/Vancouver Canucks vs Los Angeles Kings.html"
+    },
+    {
+      "title": "Washington Capitals vs Edmonton Oilers",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Washington Capitals vs Edmonton Oilers.html"
+    },
+    {
+      "title": "Winnipeg Jets vs San Jose Sharks",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Winnipeg Jets vs San Jose Sharks.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
