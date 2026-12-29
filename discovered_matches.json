@@ -2,117 +2,62 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 22,
+  "candidate_count": 11,
   "candidates": [
     {
-      "title": "Arizona vs Duke",
-      "category_hint": "NCAA American Football 23:00",
-      "url": "http://www.fawanews.sc/Arizona vs Duke.html"
+      "title": "Al Ain vs Ajman",
+      "category_hint": "UAE League 16:45",
+      "url": "http://www.fawanews.sc/Al Ain vs Ajman.html"
     },
     {
-      "title": "Australia vs New Zealand 2",
-      "category_hint": "Cricket 00:30",
-      "url": "http://www.fawanews.sc/Australia vs New Zealand_2.html"
+      "title": "Al Bukiryah vs Al Najma",
+      "category_hint": "Saudi Division 1 13:25",
+      "url": "http://www.fawanews.sc/Al Bukiryah vs Al Najma.html"
     },
     {
-      "title": "Boston Celtics vs Cleveland Cavaliers --- CH 2",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Boston Celtics vs Cleveland Cavaliers --- CH 2.html"
+      "title": "Al Okhdood vs Al Orubah",
+      "category_hint": "Saudi Division 1 13:45",
+      "url": "http://www.fawanews.sc/Al Okhdood vs Al Orubah.html"
     },
     {
-      "title": "Boston Celtics vs Cleveland Cavaliers",
-      "category_hint": "NBA Basketball 02:00",
-      "url": "http://www.fawanews.sc/Boston Celtics vs Cleveland Cavaliers.html"
+      "title": "Al Sharjah vs Al Nasr",
+      "category_hint": "UAE League 13:55",
+      "url": "http://www.fawanews.sc/Al Sharjah vs Al Nasr.html"
     },
     {
-      "title": "Buffalo Sabres vs Detroit Red Wings",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Buffalo Sabres vs Detroit Red Wings.html"
+      "title": "Al Wehda vs Jeddah",
+      "category_hint": "Saudi Division 1 16:25",
+      "url": "http://www.fawanews.sc/Al Wehda vs Jeddah.html"
     },
     {
-      "title": "Canada U20 vs Latvia U20 --- CH 2",
-      "category_hint": "Hockey World Cup U20 00:00",
-      "url": "http://www.fawanews.sc/Canada U20 vs Latvia U20 --- CH 2.html"
+      "title": "El Gaish vs Ceramica Cleopatra",
+      "category_hint": "Egypt Premier League 16:00",
+      "url": "http://www.fawanews.sc/El Gaish vs Ceramica Cleopatra.html"
     },
     {
-      "title": "Canada U20 vs Latvia U20",
-      "category_hint": "Hockey World Cup U20 00:00",
-      "url": "http://www.fawanews.sc/Canada U20 vs Latvia U20.html"
+      "title": "Ilves vs Davos",
+      "category_hint": "Hockey Spengler Cup 15:10",
+      "url": "http://www.fawanews.sc/Ilves vs Davos.html"
     },
     {
-      "title": "Carolina Hurricanes vs Tampa Bay Lightning",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Carolina Hurricanes vs Tampa Bay Lightning.html"
-    },
-    {
-      "title": "Denver Nuggets vs Minnesota Timberwolves --- CH 2",
-      "category_hint": "NBA Basketball 04:30",
-      "url": "http://www.fawanews.sc/Denver Nuggets vs Minnesota Timberwolves --- CH 2.html"
-    },
-    {
-      "title": "Denver Nuggets vs Minnesota Timberwolves",
-      "category_hint": "NBA Basketball 04:30",
-      "url": "http://www.fawanews.sc/Denver Nuggets vs Minnesota Timberwolves.html"
-    },
-    {
-      "title": "Florida Panthers vs Nashville Predators",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Florida Panthers vs Nashville Predators.html"
-    },
-    {
-      "title": "NFL Detroit Lions vs New York Giants",
-      "category_hint": "NFL American Football 02:15",
-      "url": "http://www.fawanews.sc/NFL_Detroit Lions vs New York Giants.html"
-    },
-    {
-      "title": "NFL Detroit Lions vs New York Giants 2",
-      "category_hint": "NFL American Football 02:15",
-      "url": "http://www.fawanews.sc/NFL_Detroit Lions vs New York Giants_2.html"
-    },
-    {
-      "title": "NFL Detroit Lions vs New York Giants 3",
-      "category_hint": "NFL American Football 02:15",
-      "url": "http://www.fawanews.sc/NFL_Detroit Lions vs New York Giants_3.html"
-    },
-    {
-      "title": "Phoenix Suns vs Golden State Warriors --- CH 2",
-      "category_hint": "NBA Basketball 03:00",
-      "url": "http://www.fawanews.sc/Phoenix Suns vs Golden State Warriors --- CH 2.html"
-    },
-    {
-      "title": "Phoenix Suns vs Golden State Warriors",
-      "category_hint": "NBA Basketball 03:00",
-      "url": "http://www.fawanews.sc/Phoenix Suns vs Golden State Warriors.html"
+      "title": "Kagera Sugar vs Pamba",
+      "category_hint": "Tanzania Ligi Kuu Bara 16:30",
+      "url": "http://www.fawanews.sc/Kagera Sugar vs Pamba.html"
     },
     {
       "title": "South Africa vs England 2",
-      "category_hint": "Cricket 08:30",
+      "category_hint": "Cricket --:--",
       "url": "http://www.fawanews.sc/South Africa vs England_2.html"
     },
     {
-      "title": "Toronto Raptors vs New Orleans Pelicans --- CH 2",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Toronto Raptors vs New Orleans Pelicans --- CH 2.html"
+      "title": "United FC vs Khorfakkan",
+      "category_hint": "UAE League 13:55",
+      "url": "http://www.fawanews.sc/United FC vs Khorfakkan.html"
     },
     {
-      "title": "Toronto Raptors vs New Orleans Pelicans",
-      "category_hint": "NBA Basketball 01:00",
-      "url": "http://www.fawanews.sc/Toronto Raptors vs New Orleans Pelicans.html"
-    },
-    {
-      "title": "Vancouver Canucks vs Los Angeles Kings",
-      "category_hint": "NHL Hockey 03:30",
-      "url": "http://www.fawanews.sc/Vancouver Canucks vs Los Angeles Kings.html"
-    },
-    {
-      "title": "Washington Capitals vs Edmonton Oilers",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Washington Capitals vs Edmonton Oilers.html"
-    },
-    {
-      "title": "Winnipeg Jets vs San Jose Sharks",
-      "category_hint": "NHL Hockey 01:00",
-      "url": "http://www.fawanews.sc/Winnipeg Jets vs San Jose Sharks.html"
+      "title": "Wadi Degla vs Asyut Petroleum",
+      "category_hint": "Egypt Premier League 16:00",
+      "url": "http://www.fawanews.sc/Wadi Degla vs Asyut Petroleum.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
