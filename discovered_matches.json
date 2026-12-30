@@ -2,27 +2,52 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 4,
+  "candidate_count": 9,
   "candidates": [
     {
-      "title": "Brisbane Roar W vs Perth W",
-      "category_hint": "Australia A-League 06:50",
-      "url": "http://www.fawanews.sc/Brisbane Roar W vs Perth W.html"
+      "title": "Al Adalah vs Al Zulfi",
+      "category_hint": "Saudi Division 1 15:40",
+      "url": "http://www.fawanews.sc/Al Adalah vs Al Zulfi.html"
     },
     {
-      "title": "Brisbane Roar vs Perth Glory",
-      "category_hint": "Australia A-League 09:40",
-      "url": "http://www.fawanews.sc/Brisbane Roar vs Perth Glory.html"
+      "title": "Al Faisaly Amman vs Al Salt",
+      "category_hint": "Jordan Premier League 17:00",
+      "url": "http://www.fawanews.sc/Al Faisaly Amman vs Al Salt.html"
     },
     {
-      "title": "Oklahoma State vs Clemson",
-      "category_hint": "NCAA American Football 23:30",
-      "url": "http://www.fawanews.sc/Oklahoma State vs Clemson.html"
+      "title": "Al Jazira vs Bani Yas",
+      "category_hint": "UAE League 16:45",
+      "url": "http://www.fawanews.sc/Al Jazira vs Bani Yas.html"
     },
     {
-      "title": "Perth Scorchers vs Sydney Thunder",
-      "category_hint": "Cricket BBL 09:15",
-      "url": "http://www.fawanews.sc/Perth Scorchers vs Sydney Thunder.html"
+      "title": "Al Quwa Al Jawiya vs Al Golan",
+      "category_hint": "Iraq Stars League 17:00",
+      "url": "http://www.fawanews.sc/Al Quwa Al Jawiya vs Al Golan.html"
+    },
+    {
+      "title": "Auburn vs Louisville",
+      "category_hint": "NCAA American Football 17:30",
+      "url": "http://www.fawanews.sc/Auburn vs Louisville.html"
+    },
+    {
+      "title": "Frolunda vs Ilves",
+      "category_hint": "Hockey Spengler Cup 15:30",
+      "url": "http://www.fawanews.sc/Frolunda vs Ilves.html"
+    },
+    {
+      "title": "Newroz vs Erbil",
+      "category_hint": "Iraq Stars League 17:00",
+      "url": "http://www.fawanews.sc/Newroz vs Erbil.html"
+    },
+    {
+      "title": "Widad Temara vs Raja Casablanca",
+      "category_hint": "Morocco Botola Pro 17:00",
+      "url": "http://www.fawanews.sc/Widad Temara vs Raja Casablanca.html"
+    },
+    {
+      "title": "Young Africans vs Azam",
+      "category_hint": "Tanzania Ligi Kuu Bara 17:00",
+      "url": "http://www.fawanews.sc/Young Africans vs Azam.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
