@@ -2,412 +2,217 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 81,
+  "candidate_count": 42,
   "candidates": [
     {
-      "title": "AFC Wimbledon vs Luton",
-      "category_hint": "English League One 20:45",
-      "url": "http://www.fawanews.sc/AFC Wimbledon vs Luton.html"
+      "title": "Anaheim Ducks vs Toronto Maple Leafs",
+      "category_hint": "NHL Hockey 04:00",
+      "url": "http://www.fawanews.sc/Anaheim Ducks vs Toronto Maple Leafs.html"
     },
     {
-      "title": "Accrington vs Rotherham",
-      "category_hint": "English League Two 20:45",
-      "url": "http://www.fawanews.sc/Accrington vs Rotherham.html"
+      "title": "Atlanta Hawks vs Chicago Bulls --- CH 2",
+      "category_hint": "NBA Basketball 01:00",
+      "url": "http://www.fawanews.sc/Atlanta Hawks vs Chicago Bulls --- CH 2.html"
     },
     {
-      "title": "Almtuna vs Modo",
-      "category_hint": "Sweden HockeyAllsvenskan 19:00",
-      "url": "http://www.fawanews.sc/Almtuna vs Modo.html"
+      "title": "Atlanta Hawks vs Chicago Bulls",
+      "category_hint": "NBA Basketball 01:00",
+      "url": "http://www.fawanews.sc/Atlanta Hawks vs Chicago Bulls.html"
     },
     {
-      "title": "BIK Karlskoga vs Kalmar",
-      "category_hint": "Sweden HockeyAllsvenskan 19:00",
-      "url": "http://www.fawanews.sc/BIK Karlskoga vs Kalmar.html"
+      "title": "Australia vs New Zealand 2",
+      "category_hint": "Cricket 00:00",
+      "url": "http://www.fawanews.sc/Australia vs New Zealand_2.html"
     },
     {
-      "title": "Barnsley vs Burton",
-      "category_hint": "English League One 20:45",
-      "url": "http://www.fawanews.sc/Barnsley vs Burton.html"
+      "title": "Brisbane Roar W vs Perth W",
+      "category_hint": "Australia A-League 06:50",
+      "url": "http://www.fawanews.sc/Brisbane Roar W vs Perth W.html"
     },
     {
-      "title": "Baskonia vs Valencia",
-      "category_hint": "Basketball Euroleague 20:30",
-      "url": "http://www.fawanews.sc/Baskonia vs Valencia.html"
+      "title": "Brisbane Roar vs Perth Glory",
+      "category_hint": "Australia A-League 09:40",
+      "url": "http://www.fawanews.sc/Brisbane Roar vs Perth Glory.html"
     },
     {
-      "title": "Beitar Jerusalem vs Sakhnin",
-      "category_hint": "Israel Ligat ha'Al 19:00",
-      "url": "http://www.fawanews.sc/Beitar Jerusalem vs Sakhnin.html"
+      "title": "Calgary Flames vs San Jose Sharks",
+      "category_hint": "NHL Hockey 02:00",
+      "url": "http://www.fawanews.sc/Calgary Flames vs San Jose Sharks.html"
     },
     {
-      "title": "Benfica vs Sporting Lisbon",
-      "category_hint": "Portugal Primeira Liga 21:45",
-      "url": "http://www.fawanews.sc/Benfica vs Sporting Lisbon.html"
+      "title": "Charlotte Hornets vs Orlando Magic --- CH 2",
+      "category_hint": "NBA Basketball 01:00",
+      "url": "http://www.fawanews.sc/Charlotte Hornets vs Orlando Magic --- CH 2.html"
     },
     {
-      "title": "Birmingham vs Cardiff City --- CH 2",
-      "category_hint": "English Championship 21:00",
-      "url": "http://www.fawanews.sc/Birmingham vs Cardiff City --- CH 2.html"
+      "title": "Charlotte Hornets vs Orlando Magic",
+      "category_hint": "NBA Basketball 01:00",
+      "url": "http://www.fawanews.sc/Charlotte Hornets vs Orlando Magic.html"
     },
     {
-      "title": "Birmingham vs Cardiff City",
-      "category_hint": "English Championship 21:00",
-      "url": "http://www.fawanews.sc/Birmingham vs Cardiff City.html"
+      "title": "Chicago Blackhawks vs Vegas Golden Knights",
+      "category_hint": "NHL Hockey 02:00",
+      "url": "http://www.fawanews.sc/Chicago Blackhawks vs Vegas Golden Knights.html"
     },
     {
-      "title": "Blackpool vs Bradford City",
-      "category_hint": "English League One 20:45",
-      "url": "http://www.fawanews.sc/Blackpool vs Bradford City.html"
+      "title": "Colorado Avalanche vs St Louis Blues",
+      "category_hint": "NHL Hockey 03:00",
+      "url": "http://www.fawanews.sc/Colorado Avalanche vs St Louis Blues.html"
     },
     {
-      "title": "Boston Utd vs Harrogate",
-      "category_hint": "English National League 20:45",
-      "url": "http://www.fawanews.sc/Boston Utd vs Harrogate.html"
+      "title": "Dallas Mavericks vs Miami Heat --- CH 2",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Dallas Mavericks vs Miami Heat --- CH 2.html"
     },
     {
-      "title": "Bristol City vs Stoke City --- CH 2",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Bristol City vs Stoke City --- CH 2.html"
+      "title": "Dallas Mavericks vs Miami Heat",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Dallas Mavericks vs Miami Heat.html"
     },
     {
-      "title": "Bristol City vs Stoke City",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Bristol City vs Stoke City.html"
+      "title": "Illinois vs Seattle",
+      "category_hint": "NCAA Basketball 01:00",
+      "url": "http://www.fawanews.sc/Illinois vs Seattle.html"
     },
     {
-      "title": "Bromley vs Oxford Utd",
-      "category_hint": "English League One 20:45",
-      "url": "http://www.fawanews.sc/Bromley vs Oxford Utd.html"
+      "title": "Indiana Pacers vs Los Angeles Clippers --- CH 2",
+      "category_hint": "NBA Basketball 01:00",
+      "url": "http://www.fawanews.sc/Indiana Pacers vs Los Angeles Clippers --- CH 2.html"
     },
     {
-      "title": "Burnley vs Lincoln --- CH 2",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Burnley vs Lincoln --- CH 2.html"
+      "title": "Indiana Pacers vs Los Angeles Clippers",
+      "category_hint": "NBA Basketball 01:00",
+      "url": "http://www.fawanews.sc/Indiana Pacers vs Los Angeles Clippers.html"
     },
     {
-      "title": "Burnley vs Lincoln",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Burnley vs Lincoln.html"
+      "title": "Iowa State vs New Hampshire Wildcats",
+      "category_hint": "NCAA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Iowa State vs New Hampshire Wildcats.html"
     },
     {
-      "title": "Cambridge Utd vs Doncaster",
-      "category_hint": "English League One 20:45",
-      "url": "http://www.fawanews.sc/Cambridge Utd vs Doncaster.html"
+      "title": "Iowa vs South Dakota",
+      "category_hint": "NCAA Basketball 02:30",
+      "url": "http://www.fawanews.sc/Iowa vs South Dakota.html"
     },
     {
-      "title": "Casa Pia vs Famalicao",
-      "category_hint": "Portugal Primeira Liga 19:45",
-      "url": "http://www.fawanews.sc/Casa Pia vs Famalicao.html"
+      "title": "Los Angeles Lakers vs Houston Rockets --- CH 2",
+      "category_hint": "NBA Basketball 04:30",
+      "url": "http://www.fawanews.sc/Los Angeles Lakers vs Houston Rockets --- CH 2.html"
     },
     {
-      "title": "Colchester vs Crawley",
-      "category_hint": "English League Two 20:45",
-      "url": "http://www.fawanews.sc/Colchester vs Crawley.html"
+      "title": "Los Angeles Lakers vs Houston Rockets",
+      "category_hint": "NBA Basketball 04:30",
+      "url": "http://www.fawanews.sc/Los Angeles Lakers vs Houston Rockets.html"
     },
     {
-      "title": "Crewe vs Tranmere",
-      "category_hint": "English League Two 20:45",
-      "url": "http://www.fawanews.sc/Crewe vs Tranmere.html"
+      "title": "Memphis Grizzlies vs San Antonio Spurs --- CH 2",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Memphis Grizzlies vs San Antonio Spurs --- CH 2.html"
     },
     {
-      "title": "Derby County vs Sheffield United --- CH 2",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Derby County vs Sheffield United --- CH 2.html"
+      "title": "Memphis Grizzlies vs San Antonio Spurs",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Memphis Grizzlies vs San Antonio Spurs.html"
     },
     {
-      "title": "Derby County vs Sheffield United",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Derby County vs Sheffield United.html"
+      "title": "Montreal Canadiens vs Columbus Blue Jackets",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Montreal Canadiens vs Columbus Blue Jackets.html"
     },
     {
-      "title": "Everton vs Manchester City --- CH 2",
-      "category_hint": "English Premier League 21:15",
-      "url": "http://www.fawanews.sc/Everton vs Manchester City --- CH 2.html"
+      "title": "New York Rangers vs Detroit Red Wings",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/New York Rangers vs Detroit Red Wings.html"
     },
     {
-      "title": "Everton vs Manchester City",
-      "category_hint": "English Premier League 21:15",
-      "url": "http://www.fawanews.sc/Everton vs Manchester City.html"
+      "title": "Norway U20 vs Canada U20 --- CH 2",
+      "category_hint": "Hockey World Cup U20 00:00",
+      "url": "http://www.fawanews.sc/Norway U20 vs Canada U20 --- CH 2.html"
     },
     {
-      "title": "Fenerbahce vs Panathinaikos",
-      "category_hint": "Basketball Euroleague 18:45",
-      "url": "http://www.fawanews.sc/Fenerbahce vs Panathinaikos.html"
+      "title": "Norway U20 vs Canada U20",
+      "category_hint": "Hockey World Cup U20 00:00",
+      "url": "http://www.fawanews.sc/Norway U20 vs Canada U20.html"
     },
     {
-      "title": "Finland U20 vs USA U20",
-      "category_hint": "Hockey World Cup U20 21:30",
-      "url": "http://www.fawanews.sc/Finland U20 vs USA U20.html"
+      "title": "Oklahoma City Thunder vs Milwaukee Bucks --- CH 2",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Oklahoma City Thunder vs Milwaukee Bucks --- CH 2.html"
     },
     {
-      "title": "Forest Green vs Solihull Moors",
-      "category_hint": "English National League 20:00",
-      "url": "http://www.fawanews.sc/Forest Green vs Solihull Moors.html"
+      "title": "Oklahoma City Thunder vs Milwaukee Bucks",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Oklahoma City Thunder vs Milwaukee Bucks.html"
     },
     {
-      "title": "Gillingham vs Barnet",
-      "category_hint": "English League Two 20:45",
-      "url": "http://www.fawanews.sc/Gillingham vs Barnet.html"
+      "title": "Oklahoma State vs Clemson",
+      "category_hint": "NCAA American Football 23:30",
+      "url": "http://www.fawanews.sc/Oklahoma State vs Clemson.html"
     },
     {
-      "title": "Grimsby vs Oldham",
-      "category_hint": "English League Two 20:45",
-      "url": "http://www.fawanews.sc/Grimsby vs Oldham.html"
+      "title": "Oregon vs Houston",
+      "category_hint": "NCAA American Football 03:00",
+      "url": "http://www.fawanews.sc/Oregon vs Houston.html"
     },
     {
-      "title": "Hapoel Petah Tikva vs Maccabi Haifa",
-      "category_hint": "Israel Ligat ha'Al 18:45",
-      "url": "http://www.fawanews.sc/Hapoel Petah Tikva vs Maccabi Haifa.html"
+      "title": "Ottawa Senators vs Dallas Stars",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Ottawa Senators vs Dallas Stars.html"
     },
     {
-      "title": "Hapoel Tel Aviv vs Maccabi Tel Aviv",
-      "category_hint": "Basketball Euroleague 20:00",
-      "url": "http://www.fawanews.sc/Hapoel Tel Aviv vs Maccabi Tel Aviv.html"
+      "title": "Perth Scorchers vs Sydney Thunder",
+      "category_hint": "Cricket BBL 09:15",
+      "url": "http://www.fawanews.sc/Perth Scorchers vs Sydney Thunder.html"
     },
     {
-      "title": "Hull City vs Leeds United --- CH 2",
-      "category_hint": "English Premier League 20:30",
-      "url": "http://www.fawanews.sc/Hull City vs Leeds United --- CH 2.html"
+      "title": "Pittsburgh Penguins vs Carolina Hurricanes",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Pittsburgh Penguins vs Carolina Hurricanes.html"
     },
     {
-      "title": "Hull City vs Leeds United1",
-      "category_hint": "English Premier League 20:30",
-      "url": "http://www.fawanews.sc/Hull City vs Leeds United1.html"
+      "title": "Portland Trail Blazers vs Brooklyn Nets --- CH 2",
+      "category_hint": "NBA Basketball 04:00",
+      "url": "http://www.fawanews.sc/Portland Trail Blazers vs Brooklyn Nets --- CH 2.html"
     },
     {
-      "title": "India W vs South Africa W",
-      "category_hint": "Cricket 17:00",
-      "url": "http://www.fawanews.sc/India W vs South Africa W.html"
+      "title": "Portland Trail Blazers vs Brooklyn Nets",
+      "category_hint": "NBA Basketball 04:00",
+      "url": "http://www.fawanews.sc/Portland Trail Blazers vs Brooklyn Nets.html"
     },
     {
-      "title": "Ironi Tiberias vs Maccabi Petah Tikva",
-      "category_hint": "Israel Ligat ha'Al 18:30",
-      "url": "http://www.fawanews.sc/Ironi Tiberias vs Maccabi Petah Tikva.html"
+      "title": "Sacramento Kings vs Philadelphia 76ers --- CH 2",
+      "category_hint": "NBA Basketball 04:00",
+      "url": "http://www.fawanews.sc/Sacramento Kings vs Philadelphia 76ers --- CH 2.html"
     },
     {
-      "title": "Kiryat Shmona vs Hapoel Jerusalem",
-      "category_hint": "Israel Ligat ha'Al 18:30",
-      "url": "http://www.fawanews.sc/Kiryat Shmona vs Hapoel Jerusalem.html"
+      "title": "Sacramento Kings vs Philadelphia 76ers",
+      "category_hint": "NBA Basketball 04:00",
+      "url": "http://www.fawanews.sc/Sacramento Kings vs Philadelphia 76ers.html"
     },
     {
-      "title": "Leksand vs Vasteras",
-      "category_hint": "Sweden HockeyAllsvenskan 19:00",
-      "url": "http://www.fawanews.sc/Leksand vs Vasteras.html"
+      "title": "Seattle Kraken vs Philadelphia Flyers",
+      "category_hint": "NHL Hockey 03:40",
+      "url": "http://www.fawanews.sc/Seattle Kraken vs Philadelphia Flyers.html"
     },
     {
-      "title": "Leyton Orient vs Leicester City",
-      "category_hint": "English League One 20:45",
-      "url": "http://www.fawanews.sc/Leyton Orient vs Leicester City.html"
+      "title": "Sweden U20 vs Germany U20 --- CH 2",
+      "category_hint": "Hockey World Cup U20 02:30",
+      "url": "http://www.fawanews.sc/Sweden U20 vs Germany U20 --- CH 2.html"
     },
     {
-      "title": "Middlesbrough vs Bolton --- CH 2",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Middlesbrough vs Bolton --- CH 2.html"
+      "title": "Sweden U20 vs Germany U20",
+      "category_hint": "Hockey World Cup U20 02:30",
+      "url": "http://www.fawanews.sc/Sweden U20 vs Germany U20.html"
     },
     {
-      "title": "Middlesbrough vs Bolton",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Middlesbrough vs Bolton.html"
+      "title": "Tampa Bay Lightning vs Nashville Predators",
+      "category_hint": "NHL Hockey 01:00",
+      "url": "http://www.fawanews.sc/Tampa Bay Lightning vs Nashville Predators.html"
     },
     {
-      "title": "Millwall vs Portsmouth --- CH 2",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Millwall vs Portsmouth --- CH 2.html"
-    },
-    {
-      "title": "Millwall vs Portsmouth",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Millwall vs Portsmouth.html"
-    },
-    {
-      "title": "Modern Sport vs Al Masry",
-      "category_hint": "Egypt Premier League 19:00",
-      "url": "http://www.fawanews.sc/Modern Sport vs Al Masry.html"
-    },
-    {
-      "title": "Newport vs Shrewsbury",
-      "category_hint": "English League Two 20:45",
-      "url": "http://www.fawanews.sc/Newport vs Shrewsbury.html"
-    },
-    {
-      "title": "Northampton vs Cheltenham",
-      "category_hint": "English League Two 20:45",
-      "url": "http://www.fawanews.sc/Northampton vs Cheltenham.html"
-    },
-    {
-      "title": "Norwich City vs Charlton --- CH 2",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Norwich City vs Charlton --- CH 2.html"
-    },
-    {
-      "title": "Norwich City vs Charlton",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Norwich City vs Charlton.html"
-    },
-    {
-      "title": "Oskarshamn vs Nybro",
-      "category_hint": "Sweden HockeyAllsvenskan 19:00",
-      "url": "http://www.fawanews.sc/Oskarshamn vs Nybro.html"
-    },
-    {
-      "title": "Ostersund vs Mora",
-      "category_hint": "Sweden HockeyAllsvenskan 19:00",
-      "url": "http://www.fawanews.sc/Ostersund vs Mora.html"
-    },
-    {
-      "title": "PAOK vs Bahcesehir Kol",
-      "category_hint": "Basketball Eurocup 19:30",
-      "url": "http://www.fawanews.sc/PAOK vs Bahcesehir Kol.html"
-    },
-    {
-      "title": "Partizan vs Zalgiris Kaunas",
-      "category_hint": "Basketball Euroleague 20:45",
-      "url": "http://www.fawanews.sc/Partizan vs Zalgiris Kaunas.html"
-    },
-    {
-      "title": "Penafiel vs Amarante",
-      "category_hint": "Portugal Liga 2 19:00",
-      "url": "http://www.fawanews.sc/Penafiel vs Amarante.html"
-    },
-    {
-      "title": "Plymouth vs MK Dons",
-      "category_hint": "English League One 20:45",
-      "url": "http://www.fawanews.sc/Plymouth vs MK Dons.html"
-    },
-    {
-      "title": "Port Vale vs Bristol Rovers",
-      "category_hint": "English League Two 20:45",
-      "url": "http://www.fawanews.sc/Port Vale vs Bristol Rovers.html"
-    },
-    {
-      "title": "Reading vs Peterborough",
-      "category_hint": "English League One 21:00",
-      "url": "http://www.fawanews.sc/Reading vs Peterborough.html"
-    },
-    {
-      "title": "Real Madrid vs Dubai",
-      "category_hint": "Basketball Euroleague 21:00",
-      "url": "http://www.fawanews.sc/Real Madrid vs Dubai.html"
-    },
-    {
-      "title": "Rochdale vs Salford",
-      "category_hint": "English League Two 20:45",
-      "url": "http://www.fawanews.sc/Rochdale vs Salford.html"
-    },
-    {
-      "title": "Sheffield Wednesday vs Mansfield",
-      "category_hint": "English League One 20:45",
-      "url": "http://www.fawanews.sc/Sheffield Wednesday vs Mansfield.html"
-    },
-    {
-      "title": "South Carolina vs East Carolina",
-      "category_hint": "NCAA American Football 20:30",
-      "url": "http://www.fawanews.sc/South Carolina vs East Carolina.html"
-    },
-    {
-      "title": "Southampton vs West Ham --- CH 2",
-      "category_hint": "English Championship 21:15",
-      "url": "http://www.fawanews.sc/Southampton vs West Ham --- CH 2.html"
-    },
-    {
-      "title": "Southampton vs West Ham",
-      "category_hint": "English Championship 21:15",
-      "url": "http://www.fawanews.sc/Southampton vs West Ham.html"
-    },
-    {
-      "title": "Stockport County vs Huddersfield",
-      "category_hint": "English League One 20:45",
-      "url": "http://www.fawanews.sc/Stockport County vs Huddersfield.html"
-    },
-    {
-      "title": "Swansea City vs QPR --- CH 2",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Swansea City vs QPR --- CH 2.html"
-    },
-    {
-      "title": "Swansea City vs QPR",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Swansea City vs QPR.html"
-    },
-    {
-      "title": "Swindon vs Exeter",
-      "category_hint": "English League Two 20:45",
-      "url": "http://www.fawanews.sc/Swindon vs Exeter.html"
-    },
-    {
-      "title": "Switzerland U20 vs Czech Republic U20",
-      "category_hint": "Hockey World Cup U20 19:00",
-      "url": "http://www.fawanews.sc/Switzerland U20 vs Czech Republic U20.html"
-    },
-    {
-      "title": "Tottenham vs Brighton --- CH 2",
-      "category_hint": "English Premier League 20:30",
-      "url": "http://www.fawanews.sc/Tottenham vs Brighton --- CH 2.html"
-    },
-    {
-      "title": "Tottenham vs Brighton1",
-      "category_hint": "English Premier League 20:30",
-      "url": "http://www.fawanews.sc/Tottenham vs Brighton1.html"
-    },
-    {
-      "title": "Vimmerby vs AIK",
-      "category_hint": "Sweden HockeyAllsvenskan 19:00",
-      "url": "http://www.fawanews.sc/Vimmerby vs AIK.html"
-    },
-    {
-      "title": "Visby Roma vs Sodertalje",
-      "category_hint": "Sweden HockeyAllsvenskan 19:00",
-      "url": "http://www.fawanews.sc/Visby Roma vs Sodertalje.html"
-    },
-    {
-      "title": "Walsall vs Chesterfield",
-      "category_hint": "English League Two 20:45",
-      "url": "http://www.fawanews.sc/Walsall vs Chesterfield.html"
-    },
-    {
-      "title": "Watford vs Wolves --- CH 2",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Watford vs Wolves --- CH 2.html"
-    },
-    {
-      "title": "Watford vs Wolves",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/Watford vs Wolves.html"
-    },
-    {
-      "title": "Wealdstone vs Eastleigh",
-      "category_hint": "English National League 20:45",
-      "url": "http://www.fawanews.sc/Wealdstone vs Eastleigh.html"
-    },
-    {
-      "title": "West Bromwich vs Preston --- CH 2",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/West Bromwich vs Preston --- CH 2.html"
-    },
-    {
-      "title": "West Bromwich vs Preston",
-      "category_hint": "English Championship 20:45",
-      "url": "http://www.fawanews.sc/West Bromwich vs Preston.html"
-    },
-    {
-      "title": "Wigan vs Notts County",
-      "category_hint": "English League One 20:45",
-      "url": "http://www.fawanews.sc/Wigan vs Notts County.html"
-    },
-    {
-      "title": "Wycombe vs Stevenage",
-      "category_hint": "English League One 20:45",
-      "url": "http://www.fawanews.sc/Wycombe vs Stevenage.html"
-    },
-    {
-      "title": "York City vs Fleetwood",
-      "category_hint": "English League Two 20:45",
-      "url": "http://www.fawanews.sc/York City vs Fleetwood.html"
-    },
-    {
-      "title": "ZED vs Smouha",
-      "category_hint": "Egypt Premier League 19:00",
-      "url": "http://www.fawanews.sc/ZED vs Smouha.html"
+      "title": "Utah Mammoth vs New Jersey Devils",
+      "category_hint": "NHL Hockey 03:00",
+      "url": "http://www.fawanews.sc/Utah Mammoth vs New Jersey Devils.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
