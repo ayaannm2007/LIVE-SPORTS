@@ -2,72 +2,42 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 13,
+  "candidate_count": 7,
   "candidates": [
     {
-      "title": "Adelaide Strikers vs Melbourne Stars",
-      "category_hint": "Cricket BBL 09:15",
-      "url": "http://www.fawanews.sc/Adelaide Strikers vs Melbourne Stars.html"
+      "title": "Al Ittihad vs Al Taawon",
+      "category_hint": "Saudi Premier League 18:00",
+      "url": "http://www.fawanews.sc/Al Ittihad vs Al Taawon.html"
     },
     {
-      "title": "Al Ettifaq vs Al Fayha",
-      "category_hint": "Saudi Premier League 14:10",
-      "url": "http://www.fawanews.sc/Al Ettifaq vs Al Fayha.html"
+      "title": "Charlotte Hornets vs San Antonio Spurs --- CH 2",
+      "category_hint": "NBA Basketball 19:00",
+      "url": "http://www.fawanews.sc/Charlotte Hornets vs San Antonio Spurs --- CH 2.html"
     },
     {
-      "title": "Al Gharraf vs Al Karma",
-      "category_hint": "Iraq Stars League 14:30",
-      "url": "http://www.fawanews.sc/Al Gharraf vs Al Karma.html"
+      "title": "Charlotte Hornets vs San Antonio Spurs",
+      "category_hint": "NBA Basketball 19:00",
+      "url": "http://www.fawanews.sc/Charlotte Hornets vs San Antonio Spurs.html"
     },
     {
-      "title": "Al Karkh vs Zakho",
-      "category_hint": "Iraq Stars League 12:15",
-      "url": "http://www.fawanews.sc/Al Karkh vs Zakho.html"
+      "title": "JKT Tanzania vs Mashujaa",
+      "category_hint": "Tanzania Federation Cup 18:15",
+      "url": "http://www.fawanews.sc/JKT Tanzania vs Mashujaa.html"
     },
     {
-      "title": "Cairns Taipans vs New Zealand Breakers",
-      "category_hint": "Basketball NBL 09:30",
-      "url": "http://www.fawanews.sc/Cairns Taipans vs New Zealand Breakers.html"
-    },
-    {
-      "title": "Damac vs Al Jabalain",
-      "category_hint": "Saudi Division 1 13:40",
-      "url": "http://www.fawanews.sc/Damac vs Al Jabalain.html"
-    },
-    {
-      "title": "Doqarah vs Al Ramtha",
-      "category_hint": "Jordan Premier League 13:00",
-      "url": "http://www.fawanews.sc/Doqarah vs Al Ramtha.html"
-    },
-    {
-      "title": "Felgueiras vs Estrela",
-      "category_hint": "Portugal Cup 12:00",
-      "url": "http://www.fawanews.sc/Felgueiras vs Estrela.html"
-    },
-    {
-      "title": "Frolunda vs Collegiate Selects",
-      "category_hint": "Hockey Spengler Cup 12:15",
-      "url": "http://www.fawanews.sc/Frolunda vs Collegiate Selects.html"
+      "title": "Latvia U20 vs Switzerland U20",
+      "category_hint": "Hockey World Cup U20 19:00",
+      "url": "http://www.fawanews.sc/Latvia U20 vs Switzerland U20.html"
     },
     {
       "title": "Naft Missan vs Karbala",
-      "category_hint": "Iraq Stars League 12:15",
+      "category_hint": "Iraq Stars League 17:00",
       "url": "http://www.fawanews.sc/Naft Missan vs Karbala.html"
     },
     {
-      "title": "Polisi Tanzania vs Simba",
-      "category_hint": "Tanzania Ligi Kuu Bara 14:00",
-      "url": "http://www.fawanews.sc/Polisi Tanzania vs Simba.html"
-    },
-    {
-      "title": "Pyramids vs National Bank Egypt",
-      "category_hint": "Egypt Cup 14:00",
-      "url": "http://www.fawanews.sc/Pyramids vs National Bank Egypt.html"
-    },
-    {
-      "title": "Zamalek vs Enppi",
-      "category_hint": "Egypt Cup 14:00",
-      "url": "http://www.fawanews.sc/Zamalek vs Enppi.html"
+      "title": "Nebraska vs Florida Gators",
+      "category_hint": "NCAA American Football 18:00",
+      "url": "http://www.fawanews.sc/Nebraska vs Florida Gators.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
