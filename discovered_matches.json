@@ -2,42 +2,117 @@
   "source_url": "http://www.fawanews.sc/",
   "http_status": 200,
   "page_title": "FawaNews - Your Home of Sport",
-  "candidate_count": 7,
+  "candidate_count": 22,
   "candidates": [
     {
-      "title": "Al Ittihad vs Al Taawon",
-      "category_hint": "Saudi Premier League 18:00",
-      "url": "http://www.fawanews.sc/Al Ittihad vs Al Taawon.html"
+      "title": "Calgary Flames vs Winnipeg Jets",
+      "category_hint": "NHL Hockey 02:00",
+      "url": "http://www.fawanews.sc/Calgary Flames vs Winnipeg Jets.html"
     },
     {
-      "title": "Charlotte Hornets vs San Antonio Spurs --- CH 2",
-      "category_hint": "NBA Basketball 19:00",
-      "url": "http://www.fawanews.sc/Charlotte Hornets vs San Antonio Spurs --- CH 2.html"
+      "title": "Czech Republic U20 vs Canada U20 --- CH 2",
+      "category_hint": "Hockey World Cup U20 00:00",
+      "url": "http://www.fawanews.sc/Czech Republic U20 vs Canada U20 --- CH 2.html"
     },
     {
-      "title": "Charlotte Hornets vs San Antonio Spurs",
-      "category_hint": "NBA Basketball 19:00",
-      "url": "http://www.fawanews.sc/Charlotte Hornets vs San Antonio Spurs.html"
+      "title": "Czech Republic U20 vs Canada U20",
+      "category_hint": "Hockey World Cup U20 00:00",
+      "url": "http://www.fawanews.sc/Czech Republic U20 vs Canada U20.html"
     },
     {
-      "title": "JKT Tanzania vs Mashujaa",
-      "category_hint": "Tanzania Federation Cup 18:15",
-      "url": "http://www.fawanews.sc/JKT Tanzania vs Mashujaa.html"
+      "title": "Dallas Stars vs New York Rangers",
+      "category_hint": "NHL Hockey 03:00",
+      "url": "http://www.fawanews.sc/Dallas Stars vs New York Rangers.html"
     },
     {
-      "title": "Latvia U20 vs Switzerland U20",
-      "category_hint": "Hockey World Cup U20 19:00",
-      "url": "http://www.fawanews.sc/Latvia U20 vs Switzerland U20.html"
+      "title": "Finland U20 vs Slovakia U20 --- CH 2",
+      "category_hint": "Hockey World Cup U20 21:30",
+      "url": "http://www.fawanews.sc/Finland U20 vs Slovakia U20 --- CH 2.html"
     },
     {
-      "title": "Naft Missan vs Karbala",
-      "category_hint": "Iraq Stars League 17:00",
-      "url": "http://www.fawanews.sc/Naft Missan vs Karbala.html"
+      "title": "Finland U20 vs Slovakia U20",
+      "category_hint": "Hockey World Cup U20 21:30",
+      "url": "http://www.fawanews.sc/Finland U20 vs Slovakia U20.html"
     },
     {
-      "title": "Nebraska vs Florida Gators",
-      "category_hint": "NCAA American Football 18:00",
-      "url": "http://www.fawanews.sc/Nebraska vs Florida Gators.html"
+      "title": "Missouri vs Baylor",
+      "category_hint": "NCAA American Football 01:30",
+      "url": "http://www.fawanews.sc/Missouri vs Baylor.html"
+    },
+    {
+      "title": "NFL Cincinnati Bengals vs Baltimore Ravens",
+      "category_hint": "NFL American Football 02:15",
+      "url": "http://www.fawanews.sc/NFL_Cincinnati Bengals vs Baltimore Ravens.html"
+    },
+    {
+      "title": "NFL Cincinnati Bengals vs Baltimore Ravens 2",
+      "category_hint": "NFL American Football 02:15",
+      "url": "http://www.fawanews.sc/NFL_Cincinnati Bengals vs Baltimore Ravens_2.html"
+    },
+    {
+      "title": "New Orleans Pelicans vs Los Angeles Lakers --- CH 2",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/New Orleans Pelicans vs Los Angeles Lakers --- CH 2.html"
+    },
+    {
+      "title": "New Orleans Pelicans vs Los Angeles Lakers",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/New Orleans Pelicans vs Los Angeles Lakers.html"
+    },
+    {
+      "title": "Oklahoma City Thunder vs Miami Heat --- CH 2",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Oklahoma City Thunder vs Miami Heat --- CH 2.html"
+    },
+    {
+      "title": "Oklahoma City Thunder vs Miami Heat",
+      "category_hint": "NBA Basketball 02:00",
+      "url": "http://www.fawanews.sc/Oklahoma City Thunder vs Miami Heat.html"
+    },
+    {
+      "title": "Ole Miss vs USC",
+      "category_hint": "NCAA American Football 21:45",
+      "url": "http://www.fawanews.sc/Ole Miss vs USC.html"
+    },
+    {
+      "title": "Phoenix Suns vs New York Knicks --- CH 2",
+      "category_hint": "NBA Basketball 03:00",
+      "url": "http://www.fawanews.sc/Phoenix Suns vs New York Knicks --- CH 2.html"
+    },
+    {
+      "title": "Phoenix Suns vs New York Knicks",
+      "category_hint": "NBA Basketball 03:00",
+      "url": "http://www.fawanews.sc/Phoenix Suns vs New York Knicks.html"
+    },
+    {
+      "title": "Sacramento Kings vs Brooklyn Nets --- CH 2",
+      "category_hint": "NBA Basketball 00:00",
+      "url": "http://www.fawanews.sc/Sacramento Kings vs Brooklyn Nets --- CH 2.html"
+    },
+    {
+      "title": "Sacramento Kings vs Brooklyn Nets",
+      "category_hint": "NBA Basketball 00:00",
+      "url": "http://www.fawanews.sc/Sacramento Kings vs Brooklyn Nets.html"
+    },
+    {
+      "title": "USA U20 vs Sweden U20 --- CH 2",
+      "category_hint": "Hockey World Cup U20 02:30",
+      "url": "http://www.fawanews.sc/USA U20 vs Sweden U20 --- CH 2.html"
+    },
+    {
+      "title": "USA U20 vs Sweden U20",
+      "category_hint": "Hockey World Cup U20 02:30",
+      "url": "http://www.fawanews.sc/USA U20 vs Sweden U20.html"
+    },
+    {
+      "title": "Utah Mammoth vs Colorado Avalanche",
+      "category_hint": "NHL Hockey 00:00",
+      "url": "http://www.fawanews.sc/Utah Mammoth vs Colorado Avalanche.html"
+    },
+    {
+      "title": "Vegas Golden Knights vs St Louis Blues",
+      "category_hint": "NHL Hockey 21:00",
+      "url": "http://www.fawanews.sc/Vegas Golden Knights vs St Louis Blues.html"
     }
   ],
   "note": "Candidate links only; verify titles and permissions before use."
